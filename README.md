@@ -55,3 +55,31 @@ python3 scripts/scrape_amazon.py --headful --query "magnesium glycinate for seni
 
 Headful mode is currently more reliable for Amazon. If headless mode fails, the
 script writes debug HTML and screenshots under `data/debug/`.
+
+## Scrape Rufus answers
+
+Put Amazon India cookies in `scripts/auth.json`, then run:
+
+```bash
+python3 scripts/rufus_scraper.py --limit 3
+```
+
+For the full benchmark, use a cooldown between queries:
+
+```bash
+python3 scripts/rufus_scraper.py --limit 50 --cooldown-seconds 20
+```
+
+Output is written incrementally to `data/rufus_answers.json`:
+
+```json
+{
+  "query_id": "audience_01",
+  "question": "best magnesium for seniors",
+  "intent": "audience",
+  "rufus_answer": "...",
+  "mentioned_products": [],
+  "status": "ok",
+  "captured_at": "..."
+}
+```
