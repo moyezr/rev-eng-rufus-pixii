@@ -1,0 +1,4796 @@
+{
+  "summary": {
+    "total_queries": 50,
+    "avg_answer_length": 2428.7,
+    "avg_estimated_product_count": 4.5,
+    "top_forms": [
+      [
+        "glycinate",
+        49
+      ],
+      [
+        "oxide",
+        25
+      ],
+      [
+        "citrate",
+        24
+      ],
+      [
+        "complex",
+        19
+      ],
+      [
+        "bisglycinate",
+        19
+      ],
+      [
+        "malate",
+        9
+      ],
+      [
+        "threonate",
+        5
+      ],
+      [
+        "taurate",
+        2
+      ],
+      [
+        "chloride",
+        1
+      ]
+    ],
+    "top_brands": [
+      [
+        "healthyhey",
+        29
+      ],
+      [
+        "carbamide forte",
+        20
+      ],
+      [
+        "tata 1mg",
+        11
+      ],
+      [
+        "zeroharm",
+        11
+      ],
+      [
+        "hk vitals",
+        9
+      ],
+      [
+        "doctor's best",
+        8
+      ],
+      [
+        "vlado",
+        5
+      ],
+      [
+        "yourhappylife",
+        4
+      ],
+      [
+        "nature made",
+        3
+      ],
+      [
+        "now",
+        3
+      ],
+      [
+        "pure nutrition",
+        1
+      ]
+    ],
+    "safety_counts": [
+      [
+        "dosage",
+        27
+      ],
+      [
+        "doctor",
+        14
+      ],
+      [
+        "kidney",
+        5
+      ],
+      [
+        "medication",
+        5
+      ]
+    ],
+    "structure_counts": [
+      [
+        "has_intro",
+        50
+      ],
+      [
+        "has_more_details",
+        38
+      ],
+      [
+        "has_see_more",
+        37
+      ],
+      [
+        "has_followups",
+        29
+      ],
+      [
+        "has_key_considerations",
+        3
+      ]
+    ],
+    "signal_totals": {
+      "ratings": 186,
+      "review_counts": 157,
+      "bought_past_month": 160,
+      "prices": 703,
+      "mrp": 177
+    },
+    "intent_summary": {
+      "anxiety_stress": {
+        "queries": 5,
+        "avg_answer_length": 3325,
+        "avg_estimated_product_count": 5,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "complex",
+            5
+          ],
+          [
+            "bisglycinate",
+            4
+          ],
+          [
+            "malate",
+            3
+          ],
+          [
+            "citrate",
+            2
+          ]
+        ],
+        "top_brands": [
+          [
+            "healthyhey",
+            4
+          ],
+          [
+            "yourhappylife",
+            3
+          ],
+          [
+            "carbamide forte",
+            2
+          ],
+          [
+            "zeroharm",
+            1
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "dosage",
+            5
+          ]
+        ]
+      },
+      "audience": {
+        "queries": 5,
+        "avg_answer_length": 2489.2,
+        "avg_estimated_product_count": 4.8,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "oxide",
+            4
+          ],
+          [
+            "citrate",
+            2
+          ],
+          [
+            "complex",
+            2
+          ]
+        ],
+        "top_brands": [
+          [
+            "healthyhey",
+            3
+          ],
+          [
+            "hk vitals",
+            3
+          ],
+          [
+            "tata 1mg",
+            2
+          ],
+          [
+            "carbamide forte",
+            2
+          ],
+          [
+            "vlado",
+            2
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "dosage",
+            4
+          ],
+          [
+            "doctor",
+            2
+          ],
+          [
+            "kidney",
+            1
+          ],
+          [
+            "medication",
+            1
+          ]
+        ]
+      },
+      "budget": {
+        "queries": 5,
+        "avg_answer_length": 2245,
+        "avg_estimated_product_count": 3.6,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "bisglycinate",
+            3
+          ],
+          [
+            "complex",
+            2
+          ],
+          [
+            "oxide",
+            2
+          ],
+          [
+            "citrate",
+            1
+          ]
+        ],
+        "top_brands": [
+          [
+            "carbamide forte",
+            2
+          ],
+          [
+            "tata 1mg",
+            2
+          ],
+          [
+            "healthyhey",
+            1
+          ],
+          [
+            "vlado",
+            1
+          ],
+          [
+            "zeroharm",
+            1
+          ]
+        ],
+        "safety_mentions": []
+      },
+      "comparison": {
+        "queries": 5,
+        "avg_answer_length": 1464.6,
+        "avg_estimated_product_count": 6.4,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "oxide",
+            4
+          ],
+          [
+            "citrate",
+            3
+          ],
+          [
+            "malate",
+            1
+          ]
+        ],
+        "top_brands": [
+          [
+            "doctor's best",
+            2
+          ],
+          [
+            "nature made",
+            2
+          ],
+          [
+            "now",
+            1
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "doctor",
+            2
+          ],
+          [
+            "dosage",
+            2
+          ]
+        ]
+      },
+      "constraints": {
+        "queries": 5,
+        "avg_answer_length": 2428,
+        "avg_estimated_product_count": 5.4,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "citrate",
+            3
+          ],
+          [
+            "malate",
+            2
+          ],
+          [
+            "oxide",
+            2
+          ],
+          [
+            "complex",
+            2
+          ]
+        ],
+        "top_brands": [
+          [
+            "doctor's best",
+            5
+          ],
+          [
+            "healthyhey",
+            4
+          ],
+          [
+            "tata 1mg",
+            2
+          ],
+          [
+            "carbamide forte",
+            2
+          ],
+          [
+            "yourhappylife",
+            1
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "doctor",
+            5
+          ]
+        ]
+      },
+      "digestion": {
+        "queries": 5,
+        "avg_answer_length": 2573.4,
+        "avg_estimated_product_count": 4.4,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "citrate",
+            5
+          ],
+          [
+            "oxide",
+            4
+          ],
+          [
+            "bisglycinate",
+            3
+          ],
+          [
+            "complex",
+            2
+          ]
+        ],
+        "top_brands": [
+          [
+            "healthyhey",
+            4
+          ],
+          [
+            "carbamide forte",
+            4
+          ],
+          [
+            "pure nutrition",
+            1
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "dosage",
+            4
+          ]
+        ]
+      },
+      "form_factor": {
+        "queries": 5,
+        "avg_answer_length": 2437.6,
+        "avg_estimated_product_count": 4,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "bisglycinate",
+            4
+          ],
+          [
+            "citrate",
+            3
+          ],
+          [
+            "complex",
+            2
+          ],
+          [
+            "oxide",
+            2
+          ]
+        ],
+        "top_brands": [
+          [
+            "zeroharm",
+            2
+          ],
+          [
+            "tata 1mg",
+            1
+          ],
+          [
+            "healthyhey",
+            1
+          ],
+          [
+            "now",
+            1
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "dosage",
+            1
+          ]
+        ]
+      },
+      "muscles": {
+        "queries": 5,
+        "avg_answer_length": 3123.6,
+        "avg_estimated_product_count": 5,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "bisglycinate",
+            4
+          ],
+          [
+            "complex",
+            4
+          ],
+          [
+            "citrate",
+            3
+          ],
+          [
+            "malate",
+            2
+          ]
+        ],
+        "top_brands": [
+          [
+            "carbamide forte",
+            4
+          ],
+          [
+            "healthyhey",
+            3
+          ],
+          [
+            "zeroharm",
+            1
+          ],
+          [
+            "vlado",
+            1
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "dosage",
+            2
+          ]
+        ]
+      },
+      "safety": {
+        "queries": 5,
+        "avg_answer_length": 1450.8,
+        "avg_estimated_product_count": 1.2,
+        "top_forms": [
+          [
+            "glycinate",
+            4
+          ],
+          [
+            "oxide",
+            2
+          ]
+        ],
+        "top_brands": [
+          [
+            "healthyhey",
+            4
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "doctor",
+            5
+          ],
+          [
+            "kidney",
+            4
+          ],
+          [
+            "medication",
+            4
+          ],
+          [
+            "dosage",
+            4
+          ]
+        ]
+      },
+      "sleep": {
+        "queries": 5,
+        "avg_answer_length": 2750,
+        "avg_estimated_product_count": 5,
+        "top_forms": [
+          [
+            "glycinate",
+            5
+          ],
+          [
+            "citrate",
+            2
+          ],
+          [
+            "oxide",
+            2
+          ],
+          [
+            "chloride",
+            1
+          ],
+          [
+            "threonate",
+            1
+          ]
+        ],
+        "top_brands": [
+          [
+            "healthyhey",
+            5
+          ],
+          [
+            "hk vitals",
+            5
+          ],
+          [
+            "tata 1mg",
+            4
+          ],
+          [
+            "carbamide forte",
+            4
+          ],
+          [
+            "zeroharm",
+            4
+          ]
+        ],
+        "safety_mentions": [
+          [
+            "dosage",
+            5
+          ]
+        ]
+      }
+    }
+  },
+  "answers": [
+    {
+      "query_id": "audience_01",
+      "question": "best magnesium for seniors",
+      "intent": "audience",
+      "status": "ok",
+      "answer_length": 897,
+      "line_count": 31,
+      "intro": "Magnesium is particularly important for seniors as our bodies absorb less efficiently with age. Here are excellent options across different forms and price points:",
+      "estimated_product_count": 1,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "tata 1mg",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 2,
+        "review_counts": 2,
+        "bought_past_month": 2,
+        "prices": 6,
+        "mrp": 2
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+        "High-potency magnesium glycinate with excellent absorption and minimal digestive upset",
+        "Tata 1mg Magnesium Glycinate Tablets |2000mg | High Absorption Chelated form for Muscle Recovery, Sleep & Nerve Health | 2000mg Per Serving – 120 Veg Tablets"
+      ],
+      "catalog_overlap": {
+        "count": 58,
+        "matches": [
+          {
+            "asin": "B0FBX7G1JB",
+            "title": "VITBOOST Magnesium Glycinate 500mg - High Absorption Chelated Supplement - Supports Sleep, Muscle Recovery & Heart Health - Non-GMO, Vegan - 120 Capsules - Made in USA",
+            "score": 0.647
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.625
+          },
+          {
+            "asin": "B09L96GQQJ",
+            "title": "New Chapter Magnesium + Ashwagandha Supplement, 325 mg with Magnesium Glycinate for Muscle Relaxation & Recovery, Heart, Nerve & Bone Health, 2.5X Absorption, Non-GMO - 60 ct (2 Month Supply)",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "audience_02",
+      "question": "best magnesium supplement for women over 50",
+      "intent": "audience",
+      "status": "ok",
+      "answer_length": 2986,
+      "line_count": 116,
+      "intro": "For women over 50, magnesium is essential for bone health, muscle function, and sleep quality. Here are top-rated options across different forms and absorption types:",
+      "estimated_product_count": 7,
+      "forms": [
+        "glycinate",
+        "oxide"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey",
+        "hk vitals",
+        "nature made"
+      ],
+      "signals": {
+        "ratings": 7,
+        "review_counts": 7,
+        "bought_past_month": 6,
+        "prices": 23,
+        "mrp": 7
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": true,
+        "has_followups": false
+      },
+      "followups": [
+        "Magnesium dosage for women over 50",
+        "Compare absorption rates",
+        "Best time to take magnesium"
+      ],
+      "product_like_lines": [
+        "Tata 1mg Women's Magnesium Glycinate Advanced–High Absorption Tablets for Muscle Recovery & Sleep | 60 Veg Tablets",
+        "Specifically formulated for women with advanced magnesium glycinate for superior absorption and muscle recovery",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "100% unbuffered magnesium glycinate with 220mg elemental magnesium for sleep and recovery",
+        "Nature Made Calcium Magnesium Zinc Tablets with Vitamin D, 300 Count",
+        "Nature Made MAGNESIUM 250 mg 100 Tablets",
+        "Nature Made 250mg magnesium oxide tablets, USP verified for quality and purity",
+        "Nature Made High Potency Magnesium 400 Mg, 60-Count - Tablet",
+        "High-potency 400mg Nature Made softgels for maximum magnesium support"
+      ],
+      "catalog_overlap": {
+        "count": 113,
+        "matches": [
+          {
+            "asin": "B0002VG3QC",
+            "title": "Nature Made Magnesium Oxide 250 mg, Magnesium Supplements for Men and Women, Support for Muscle, Heart, Bone and Nerve Health, 200 Tablets, 200 Day Supply",
+            "score": 0.857
+          },
+          {
+            "asin": "B01CJGXMU2",
+            "title": "Nature Made Magnesium Oxide 250 mg, Magnesium Supplements for Men and Women, Support for Muscle, Heart, Bone and Nerve Health, 100 Tablets, 100 Day Supply",
+            "score": 0.857
+          },
+          {
+            "asin": "B008PQD65M",
+            "title": "Nature Made Magnesium 250 mg, Magnesium Supplements for Men and Women, Support for Muscle, Heart, Bone and Nerve Health, 90 Softgels, 90 Day Supply",
+            "score": 0.846
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.789
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "audience_03",
+      "question": "best magnesium for men over 60",
+      "intent": "audience",
+      "status": "ok",
+      "answer_length": 4220,
+      "line_count": 137,
+      "intro": "For men over 60, magnesium is crucial for heart health, bone strength, muscle function, and sleep quality. Here are excellent options tailored for age-related needs:",
+      "estimated_product_count": 8,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "vlado",
+        "hk vitals",
+        "carbamide forte",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 8,
+        "review_counts": 7,
+        "bought_past_month": 7,
+        "prices": 27,
+        "mrp": 8
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": true,
+        "has_followups": false
+      },
+      "followups": [
+        "Dosage: 300-420mg elemental magnesium daily (upper recommended limit for men)",
+        "Magnesium for heart health benefits",
+        "Magnesium dosage for seniors"
+      ],
+      "product_like_lines": [
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "Nutrabud Magnesium Glycinate Supplement - 120 Vegetable Capsules - 550mg for Men, Women | High Absorption Chelated Form for Healthy Muscles, Nerves & Better Sleep (120 Count (Pack of 1))",
+        "Vlado’s Himalayan Organics Magnesium Citrate + Glycinate + Oxide Complex 1660 mg - Triple Magnesium Complex Supplement For Men And Women I Clinically Proven tablets For Sleep, Cramps, Recovery, Nerve & Muscle Function - 120 Vegetarian Tablets",
+        "Triple magnesium complex combining glycinate, citrate, and oxide for comprehensive cardiovascular and bone benefits",
+        "Carbamide Forte Veg Calcium And Vitamin D3 Tablets | Calcium Tablets for Women & Men | Magnesium Zinc Supplement With Vitamin D3 + K2 MK7 To Support Bones health, Joints & Immunity - 120 Tablets",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "Pure unbuffered magnesium glycinate with 220mg elemental magnesium for better sleep and muscle recovery",
+        "End2End Nutrition Magnesium Glycinate with Chamomile, Tagar, Beta Carotine and Vitamin B6 | High Absorption Magnesium Supplement Supports Better Sleep & Muscle Recovery - 60 Tablets",
+        "Heart Health: Choose magnesium glycinate or citrate forms for cardiovascular support"
+      ],
+      "catalog_overlap": {
+        "count": 143,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CKGDP313",
+            "title": "Qunol Magnesium Capsules 420mg, 100% DV, High Absorption Magnesium Supplement, Extra Strength, Bone and Muscle Health Supplement, 180 Count",
+            "score": 0.923
+          },
+          {
+            "asin": "B0CTJ5K5GQ",
+            "title": "Organics Ocean Pure Magnesium Glycinate with Zinc - Maximum Strength Chelated Magnesium Supplement for Women and Men for Muscle Cramps and Sleep Support - 90 Capsule",
+            "score": 0.882
+          },
+          {
+            "asin": "B0CWM5K6W6",
+            "title": "Magnesium Glycinate 500mg | High Absorption | Sleep, Muscle, Bone, Heart Health & Relaxation Support for Women & Men | Chelated Mag Glycinate | Magnesium Supplement | Vegan & Non-GMO | 120 Capsules",
+            "score": 0.882
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.842
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "audience_04",
+      "question": "is magnesium safe for elderly people",
+      "intent": "audience",
+      "status": "ok",
+      "answer_length": 1483,
+      "line_count": 31,
+      "intro": "I can't provide professional medical advice, but magnesium supplements are generally considered safe for elderly people when used appropriately. Here's what you should know:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate",
+        "oxide"
+      ],
+      "brands": [
+        "now"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 0,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": true,
+        "medication": true,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [
+        "Safe dosage for seniors"
+      ],
+      "product_like_lines": [
+        "I can't provide professional medical advice, but magnesium supplements are generally considered safe for elderly people when used appropriately. Here's what you should know:",
+        "Absorption Advantage: Chelated forms like magnesium glycinate are gentler on the stomach and better absorbed, making them ideal for seniors",
+        "Digestive Sensitivity: Some forms (like magnesium oxide) may cause digestive upset; glycinate is gentler"
+      ],
+      "catalog_overlap": {
+        "count": 59,
+        "matches": [
+          {
+            "asin": "B0CWM5K6W6",
+            "title": "Magnesium Glycinate 500mg | High Absorption | Sleep, Muscle, Bone, Heart Health & Relaxation Support for Women & Men | Chelated Mag Glycinate | Magnesium Supplement | Vegan & Non-GMO | 120 Capsules",
+            "score": 0.706
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.667
+          },
+          {
+            "asin": "B0002VG3QC",
+            "title": "Nature Made Magnesium Oxide 250 mg, Magnesium Supplements for Men and Women, Support for Muscle, Heart, Bone and Nerve Health, 200 Tablets, 200 Day Supply",
+            "score": 0.643
+          },
+          {
+            "asin": "B01CJGXMU2",
+            "title": "Nature Made Magnesium Oxide 250 mg, Magnesium Supplements for Men and Women, Support for Muscle, Heart, Bone and Nerve Health, 100 Tablets, 100 Day Supply",
+            "score": 0.643
+          },
+          {
+            "asin": "B0DGYJNBV4",
+            "title": "Magnesium Glycinate 1000mg Per Serving - Chelated Magnesium for Bone, Muscle, Nerves & Heart Health Support - Ultra Absorption - Natures Sleep Support, Best Mag Supplement Pill - 60 Capsules",
+            "score": 0.632
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "audience_05",
+      "question": "which magnesium is best for older adults with sensitive stomach",
+      "intent": "audience",
+      "status": "ok",
+      "answer_length": 2860,
+      "line_count": 88,
+      "intro": "For older adults with sensitive stomachs, magnesium glycinate is the gold standard. Here are the gentlest, most easily absorbed options:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "doctor's best",
+        "vlado",
+        "hk vitals"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 5,
+        "bought_past_month": 5,
+        "prices": 16,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [
+        "Best time to take magnesium",
+        "Magnesium dosage for seniors",
+        "Compare absorption rates"
+      ],
+      "product_like_lines": [
+        "For older adults with sensitive stomachs, magnesium glycinate is the gold standard. Here are the gentlest, most easily absorbed options:",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Premium chelated magnesium glycinate with 121mg elemental magnesium - specifically designed to be gentle on stomach with zero digestive upset",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "100% unbuffered magnesium glycinate providing 220mg elemental magnesium - purest form with no fillers or additives",
+        "Doctor's Best, High Absorption Magnesium, 100% Chelated, 240 Tablets",
+        "Doctor's Best high absorption formula - 100% chelated and fully reacted for maximum gentleness and bioavailability",
+        "Vlado’s Himalayan Organics Magnesium Citrate + Glycinate + Oxide Complex 1660 mg - Triple Magnesium Complex Supplement For Men And Women I Clinically Proven tablets For Sleep, Cramps, Recovery, Nerve & Muscle Function - 120 Vegetarian Tablets",
+        "Triple magnesium complex combining glycinate, citrate, and oxide forms - offers flexibility for absorption whilst remaining gentle",
+        "Magnesium Glycinate: Chelated form that's bound to amino acids for gentle absorption"
+      ],
+      "catalog_overlap": {
+        "count": 126,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CTJ5K5GQ",
+            "title": "Organics Ocean Pure Magnesium Glycinate with Zinc - Maximum Strength Chelated Magnesium Supplement for Women and Men for Muscle Cramps and Sleep Support - 90 Capsule",
+            "score": 0.882
+          },
+          {
+            "asin": "B0DGK8XPM8",
+            "title": "Organics Ocean Pure Magnesium Glycinate with Zinc - Maximum Strength Chelated Magnesium Supplement for Women and Men for Muscle Cramps and Sleep Support - 6 Bottles",
+            "score": 0.824
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.786
+          },
+          {
+            "asin": "B0014M1VII",
+            "title": "NOW Supplements, Magnesium Citrate, Enzyme Function*, Nervous System Support*, 120 Veg Capsules",
+            "score": 0.778
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "sleep_01",
+      "question": "best magnesium for sleep",
+      "intent": "sleep",
+      "status": "ok",
+      "answer_length": 3598,
+      "line_count": 120,
+      "intro": "For sleep support, magnesium glycinate is the gold standard. It's the most calming, non-laxative form that promotes relaxation and better sleep quality naturally:",
+      "estimated_product_count": 7,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "chloride"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey",
+        "hk vitals",
+        "carbamide forte",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 7,
+        "review_counts": 7,
+        "bought_past_month": 7,
+        "prices": 25,
+        "mrp": 7
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [
+        "Take 1-2 hours before bedtime with or without food for optimal sleep benefits.",
+        "Best dosage for sleep"
+      ],
+      "product_like_lines": [
+        "For sleep support, magnesium glycinate is the gold standard. It's the most calming, non-laxative form that promotes relaxation and better sleep quality naturally:",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "100% unbuffered magnesium glycinate with 220mg elemental magnesium - pure, single-source formula for superior sleep quality",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Tata 1mg Women's Magnesium Glycinate Advanced–High Absorption Tablets for Muscle Recovery & Sleep | 60 Veg Tablets",
+        "Advanced women's formula with high absorption magnesium glycinate specifically designed for sleep cycle support",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 60 Veg Tablets",
+        "Nutrabud Magnesium Sleep Body Lotion - 250ml | Topical Magnesium Chloride Supplement for Muscle Recovery, Better Sleep | Magnesium Oil Supports Deep Sleep, Recovery from Cramps, Fitness (250ml (Pack of 1))",
+        "Transdermal magnesium chloride with jasmine aromatherapy - non-greasy formula for better sleep quality"
+      ],
+      "catalog_overlap": {
+        "count": 137,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          },
+          {
+            "asin": "B0DSPY1SW6",
+            "title": "Magnesium Glycinate 400mg High Absorption Capsules with Quercetin | Quality Sleep, Relaxation & Muscle Health Supplement for Women and Men | Chelated Magnesium 120 Count (Pack of 1) | Easy to Swallow",
+            "score": 0.85
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "sleep_02",
+      "question": "magnesium glycinate for sleep",
+      "intent": "sleep",
+      "status": "ok",
+      "answer_length": 2620,
+      "line_count": 89,
+      "intro": "Magnesium glycinate is the premier choice for sleep support because it's chelated to glycine, an amino acid that naturally promotes relaxation and calm. Here are the best options:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey",
+        "hk vitals",
+        "carbamide forte",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 5,
+        "bought_past_month": 5,
+        "prices": 17,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [
+        "Take 200-400mg about 1-2 hours before bedtime for optimal sleep benefits.",
+        "Best dosage for sleep quality",
+        "Compare with melatonin"
+      ],
+      "product_like_lines": [
+        "Magnesium glycinate is the premier choice for sleep support because it's chelated to glycine, an amino acid that naturally promotes relaxation and calm. Here are the best options:",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "100% unbuffered magnesium glycinate with 220mg elemental magnesium - highest purity for deep sleep",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Tata 1mg Women's Magnesium Glycinate Advanced–High Absorption Tablets for Muscle Recovery & Sleep | 60 Veg Tablets",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 60 Veg Tablets",
+        "Why magnesium glycinate works best for sleep:"
+      ],
+      "catalog_overlap": {
+        "count": 109,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.842
+          },
+          {
+            "asin": "B07ZD7R4RF",
+            "title": "Magnesium Glycinate 400mg | 4+ Month Supply | Sleep, Relaxation & Muscle Support | High Absorption Chelated Magnesium Supplement for Women & Men | Gentle on Digestion | Vegan | 270 Tablets",
+            "score": 0.833
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "sleep_03",
+      "question": "best magnesium supplement to take at night",
+      "intent": "sleep",
+      "status": "ok",
+      "answer_length": 2561,
+      "line_count": 89,
+      "intro": "For nighttime use, magnesium glycinate is ideal because it promotes sleep without the laxative effects of other forms. Here are the top options for bedtime:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey",
+        "hk vitals",
+        "carbamide forte",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 5,
+        "bought_past_month": 5,
+        "prices": 17,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "How long before bedtime to take?",
+        "Best dosage for sleep quality"
+      ],
+      "product_like_lines": [
+        "For nighttime use, magnesium glycinate is ideal because it promotes sleep without the laxative effects of other forms. Here are the top options for bedtime:",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "100% pure unbuffered magnesium glycinate with 220mg elemental magnesium - gentle on stomach, perfect evening dose",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Tata 1mg Women's Magnesium Glycinate Advanced–High Absorption Tablets for Muscle Recovery & Sleep | 60 Veg Tablets",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 60 Veg Tablets",
+        "Avoid magnesium oxide or citrate at night as they can cause digestive upset",
+        "Magnesium glycinate is the gentlest form that won't disrupt sleep with bathroom trips."
+      ],
+      "catalog_overlap": {
+        "count": 123,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.789
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "sleep_04",
+      "question": "magnesium glycinate vs magnesium threonate for sleep",
+      "intent": "sleep",
+      "status": "ok",
+      "answer_length": 2758,
+      "line_count": 88,
+      "intro": "Both forms offer unique benefits, with key differences in their primary functions and how they work in your body:",
+      "estimated_product_count": 4,
+      "forms": [
+        "glycinate",
+        "threonate"
+      ],
+      "brands": [
+        "healthyhey",
+        "hk vitals",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 4,
+        "review_counts": 4,
+        "bought_past_month": 4,
+        "prices": 12,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Can I take both forms together?",
+        "Which works faster for sleep?",
+        "Best dosage for each type"
+      ],
+      "product_like_lines": [
+        "Magnesium Glycinate for Sleep:",
+        "Top Magnesium Glycinate Options",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Magnesium L-Threonate for Sleep:",
+        "Top Magnesium L-Threonate Options",
+        "Carbamide Forte L Threonate 2000mg Per Serving | Magnesium Supplement for Memory, Focus & Better Sleep – 60 Veg Magnesium Tablets",
+        "Trexgenics MAGNESIUM L-THREONATE Next Generation Bioavailable Magnesium, Cognitive Function & Brain Health Support (30 Veg. Capsules) (Pack of 1)",
+        "For most people seeking better sleep, magnesium glycinate is the better choice due to its direct relaxation effects and proven sleep benefits. Choose magnesium L-threonate if your sleep issues stem from mental stress, racing thoughts, or you want cognitive benefits alongside sleep improvement."
+      ],
+      "catalog_overlap": {
+        "count": 107,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.789
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.786
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "sleep_05",
+      "question": "which magnesium helps with relaxation before bed",
+      "intent": "sleep",
+      "status": "ok",
+      "answer_length": 2213,
+      "line_count": 75,
+      "intro": "For bedtime relaxation, magnesium glycinate is the gold standard. It's uniquely effective because it's bound to glycine, an amino acid that naturally calms your nervous system and promotes relaxation:",
+      "estimated_product_count": 4,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey",
+        "hk vitals",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 4,
+        "review_counts": 4,
+        "bought_past_month": 4,
+        "prices": 13,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best bedtime dosage",
+        "How quickly does it work?",
+        "Combine with chamomile tea?"
+      ],
+      "product_like_lines": [
+        "For bedtime relaxation, magnesium glycinate is the gold standard. It's uniquely effective because it's bound to glycine, an amino acid that naturally calms your nervous system and promotes relaxation:",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "Tata 1mg Women's Magnesium Glycinate Advanced–High Absorption Tablets for Muscle Recovery & Sleep | 60 Veg Tablets",
+        "Why magnesium glycinate excels for relaxation:"
+      ],
+      "catalog_overlap": {
+        "count": 102,
+        "matches": [
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          },
+          {
+            "asin": "B0FK5PFJZ8",
+            "title": "Magnesium Glycinate - Sleep & Relaxation Support - Extra Strength Glycinate, Glycine & Taurine 1500 mg - Magnesium Supplement for Women & Men - Chelated & High Absorption - Made in USA - 120 Capsules",
+            "score": 0.824
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.789
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.789
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.786
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "digestion_01",
+      "question": "best magnesium for constipation",
+      "intent": "digestion",
+      "status": "ok",
+      "answer_length": 2636,
+      "line_count": 88,
+      "intro": "For constipation relief, magnesium citrate is the most effective form because it draws water into the intestines, naturally softening stools and promoting gentle bowel movements:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 4,
+        "bought_past_month": 4,
+        "prices": 16,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "How quickly does it work?",
+        "Safe dosage for daily use?",
+        "Best time to take for constipation"
+      ],
+      "product_like_lines": [
+        "For constipation relief, magnesium citrate is the most effective form because it draws water into the intestines, naturally softening stools and promoting gentle bowel movements:",
+        "Top Magnesium Citrate Options",
+        "Carbamide Forte Magnesium Citrate Tablets 2400mg Per Serving | Magnesium citrate Supplement Supports Muscle Recovery & Energy Levels - 120 Tablets",
+        "Zenith Nutrition Magnesium Citrate 330mg – 60 Veg capsules | Nutritive Support for Healthy Heart, Muscle, Nerve & Circulatory Function",
+        "Pure 330mg elemental magnesium citrate - clinical strength for effective constipation relief",
+        "HealthyHey Nutrition Magnesium Citrate-120 Vegetable Capsules",
+        "Multi-Form Magnesium Complexes",
+        "Carbamide Forte Chelated Magnesium Citrate Oxide Supplement | Triple Magnesium Supplement Supports Bones Muscles & Nerves 1382.91mg Per Serving - 60 Veg Tablets",
+        "Triple magnesium complex with citrate, glycinate and oxide - comprehensive digestive support with 440mg elemental magnesium",
+        "Simply Earth Magnesium Complex supplements - 120 Veg Tablets with Magnesium Glycinate; Citrate; Oxide & added Zinc - Promotes Healthy Bones; Supports Nerve & Muscle Function"
+      ],
+      "catalog_overlap": {
+        "count": 125,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0BB4MP7WF",
+            "title": "Magnesium Citrate 1000mg Per Serving - Max Absorption Magnesium Powder Capsules for Muscle, Nerve, Bone and Heart Health Support, High Absorption Citrate Complex, Gluten Free, Non-GMO - 240 Capsules",
+            "score": 0.765
+          },
+          {
+            "asin": "B0F1ZFFQC3",
+            "title": "Magnesium Glycinate 1160mg + Aloe Vera, D3 & K2 Complex 90 Capsules - High Absorption, Non-Laxative - Supports, Muscle Function & Healthy Metabolism Chelated Formula",
+            "score": 0.765
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "digestion_02",
+      "question": "magnesium citrate vs glycinate for constipation",
+      "intent": "digestion",
+      "status": "ok",
+      "answer_length": 1833,
+      "line_count": 53,
+      "intro": "For constipation relief, there's a clear winner between these two forms based on their different mechanisms of action:",
+      "estimated_product_count": 2,
+      "forms": [
+        "glycinate",
+        "citrate"
+      ],
+      "brands": [
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 2,
+        "review_counts": 1,
+        "bought_past_month": 1,
+        "prices": 6,
+        "mrp": 2
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "How quickly does citrate work?",
+        "Can I use both forms together?",
+        "Safe daily dosage for constipation",
+        "Best time to take citrate"
+      ],
+      "product_like_lines": [
+        "Magnesium Citrate - Best for Constipation:",
+        "Carbamide Forte Magnesium Citrate Tablets 2400mg Per Serving | Magnesium citrate Supplement Supports Muscle Recovery & Energy Levels - 120 Tablets",
+        "Zenith Nutrition Magnesium Citrate 330mg – 60 Veg capsules | Nutritive Support for Healthy Heart, Muscle, Nerve & Circulatory Function",
+        "Pure 330mg elemental magnesium citrate - clinical strength for effective relief",
+        "Magnesium Glycinate - Limited for Constipation:",
+        "For constipation, magnesium citrate is significantly more effective because it's specifically designed to work in your digestive system. Magnesium glycinate is formulated to avoid digestive effects, making it poor for constipation relief.",
+        "How quickly does citrate work?",
+        "Best time to take citrate"
+      ],
+      "catalog_overlap": {
+        "count": 130,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.789
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.786
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "digestion_03",
+      "question": "which magnesium is gentle on the stomach",
+      "intent": "digestion",
+      "status": "ok",
+      "answer_length": 2788,
+      "line_count": 89,
+      "intro": "For stomach sensitivity, magnesium glycinate (bisglycinate) is the gentlest form because it's chelated to amino acids, which prevents digestive upset and eliminates the laxative effect common with other magnesium forms:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "oxide"
+      ],
+      "brands": [
+        "healthyhey",
+        "pure nutrition"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 3,
+        "bought_past_month": 4,
+        "prices": 15,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for sensitive stomachs",
+        "Take with or without food?",
+        "Compare powder vs capsule forms"
+      ],
+      "product_like_lines": [
+        "For stomach sensitivity, magnesium glycinate (bisglycinate) is the gentlest form because it's chelated to amino acids, which prevents digestive upset and eliminates the laxative effect common with other magnesium forms:",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "Pure Nutrition Magnesium Glycinate + Zinc - 120 Veg Tablets | Boosts Bone, Muscle & Nerve Health | Enhances Relaxation & Sleep Quality | Relieves Period Cramps| Gentle on Stomach",
+        "Nutrova Magnesium+D3 | With Magnesium Bisglycinate & Vitamin D3 | Supports Better Sleep, Mood, Energy & Muscle Recovery | High Absorption Formula | Gentle on Stomach | 60 Veg Tablets",
+        "VITAONE Ionic Magnesium Bisglycinate Powder – 140g | Elemental Magnesium | Water-Soluble & Gentle on Digestive System | 4 g Servings – 275 mg Clean Formula",
+        "NutritJet Magnesium Glycinate 550mg – 120 Veg Capsules | High Absorption Chelated Magnesium for Sleep, Muscle Cramps, Relaxation & Nerve Health | Gentle on Stomach",
+        "Why magnesium glycinate is stomach-friendly:",
+        "No laxative effect - unlike citrate or oxide forms that can cause digestive upset",
+        "Avoid these forms if you have a sensitive stomach: magnesium oxide, citrate, or sulphate as they commonly cause digestive discomfort."
+      ],
+      "catalog_overlap": {
+        "count": 127,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CVZ6QFBZ",
+            "title": "Magnesium Glycinate 400mg per Serving – High Absorption – Gentle on Stomach – Supports Sleep, Relaxation, Muscle, Bone & Immune Health – Non-GMO, Vegan, 180 Capsules",
+            "score": 0.824
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.786
+          },
+          {
+            "asin": "B0DLLLZD5K",
+            "title": "Pure Magnesium Glycinate 1,000mg, 300 Capsules | 100% Chelated for Max Absorption | Enhanced with Vitamin C | Only Uses Active Ingredients",
+            "score": 0.786
+          },
+          {
+            "asin": "B0DGYQ9W2P",
+            "title": "Jarrow Formulas Magnesium Glycinate Veggie Capsules - 360 mg Magnesium per Serving, Supports Relaxation and Healthy Sleep, 90 Count, 30 Day Supply",
+            "score": 0.769
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "digestion_04",
+      "question": "magnesium supplement that does not cause diarrhea",
+      "intent": "digestion",
+      "status": "ok",
+      "answer_length": 2826,
+      "line_count": 89,
+      "intro": "Magnesium bisglycinate (also called magnesium glycinate) is the top choice for avoiding diarrhea because it's chelated to amino acids, which prevents the laxative effect that causes digestive upset with other magnesium forms:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "oxide"
+      ],
+      "brands": [
+        "healthyhey",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 5,
+        "bought_past_month": 5,
+        "prices": 15,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for sensitive digestion",
+        "Take with or without food?",
+        "How quickly does glycinate absorb?"
+      ],
+      "product_like_lines": [
+        "Magnesium bisglycinate (also called magnesium glycinate) is the top choice for avoiding diarrhea because it's chelated to amino acids, which prevents the laxative effect that causes digestive upset with other magnesium forms:",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "Trexgenics MegaMAG 785mg Magnesium Bisglycinate - Most Bioavailable Magnesium for Sleep, Muscle, Bone & Heart Support (60 Veg. Capsules) (Pack of 1)",
+        "MegaMAG 785mg bisglycinate - explicitly marketed as having \"no diarrhoea like other forms\"",
+        "Miduty Chelated Magnesium Bisglycinate (Glycinate) | 1000mg Supplement For Sleep, Stress, Muscle Recovery & Cramps | 400mg Elemental Magnesium | High Absorption with Vitamin B6 |  60 Veg Capsules",
+        "NutritJet Magnesium Glycinate 550mg – 120 Veg Capsules | High Absorption Chelated Magnesium for Sleep, Muscle Cramps, Relaxation & Nerve Health | Gentle on Stomach",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+        "Why magnesium bisglycinate won't cause diarrhea:",
+        "No osmotic effect - unlike citrate or oxide forms that draw water into intestines",
+        "Avoid these forms if prone to diarrhea: magnesium citrate, oxide, or sulphate as they commonly cause loose stools."
+      ],
+      "catalog_overlap": {
+        "count": 132,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CVZ6QFBZ",
+            "title": "Magnesium Glycinate 400mg per Serving – High Absorption – Gentle on Stomach – Supports Sleep, Relaxation, Muscle, Bone & Immune Health – Non-GMO, Vegan, 180 Capsules",
+            "score": 0.882
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.842
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "digestion_05",
+      "question": "best magnesium for regular bowel movements",
+      "intent": "digestion",
+      "status": "ok",
+      "answer_length": 2784,
+      "line_count": 88,
+      "intro": "For regular bowel movements, magnesium citrate is the ideal choice because it gently draws water into the intestines, naturally promoting consistent, comfortable bowel movements without harsh effects:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "oxide",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 5,
+        "bought_past_month": 4,
+        "prices": 15,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best time to take for regularity?",
+        "How quickly does it work?",
+        "Compare citrate vs oxide effectiveness",
+        "Safe for daily long-term use?"
+      ],
+      "product_like_lines": [
+        "For regular bowel movements, magnesium citrate is the ideal choice because it gently draws water into the intestines, naturally promoting consistent, comfortable bowel movements without harsh effects:",
+        "Pure Magnesium Citrate for Regularity",
+        "Zenith Nutrition Magnesium Citrate 330mg – 60 Veg capsules | Nutritive Support for Healthy Heart, Muscle, Nerve & Circulatory Function",
+        "HealthyHey Nutrition Magnesium Citrate-120 Vegetable Capsules",
+        "Premium 140mg elemental magnesium citrate in convenient capsules for daily digestive wellness",
+        "NutritJet Magnesium Citrate Powder Capsules 400mg [120 Caps] Pure Non-GMO Supplements, Natural Sleep Calm Relax",
+        "400mg pure magnesium citrate powder capsules for natural constipation relief and digestive health",
+        "Carbamide Forte Chelated Magnesium Citrate Oxide Supplement | Triple Magnesium Supplement Supports Bones Muscles & Nerves 1382.91mg Per Serving - 60 Veg Tablets",
+        "Triple magnesium complex with citrate, glycinate and oxide - combines digestive support with gentle absorption",
+        "Miduty Chelated Magnesium Bisglycinate (Glycinate) | 1000mg Supplement For Sleep, Stress, Muscle Recovery & Cramps | 400mg Elemental Magnesium | High Absorption with Vitamin B6 |  60 Veg Capsules"
+      ],
+      "catalog_overlap": {
+        "count": 140,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0BB4MP7WF",
+            "title": "Magnesium Citrate 1000mg Per Serving - Max Absorption Magnesium Powder Capsules for Muscle, Nerve, Bone and Heart Health Support, High Absorption Citrate Complex, Gluten Free, Non-GMO - 240 Capsules",
+            "score": 0.941
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "muscles_01",
+      "question": "best magnesium for muscle cramps",
+      "intent": "muscles",
+      "status": "ok",
+      "answer_length": 3074,
+      "line_count": 91,
+      "intro": "For muscle cramps, magnesium glycinate (bisglycinate) is the most effective form because it provides superior absorption whilst being gentle on the stomach, directly targeting muscle function without digestive upset:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "oxide",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 3,
+        "bought_past_month": 5,
+        "prices": 16,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for severe cramps?",
+        "Take before or after workouts?",
+        "Compare glycinate vs citrate effectiveness",
+        "How quickly does it work?"
+      ],
+      "product_like_lines": [
+        "For muscle cramps, magnesium glycinate (bisglycinate) is the most effective form because it provides superior absorption whilst being gentle on the stomach, directly targeting muscle function without digestive upset:",
+        "Top Magnesium Glycinate Options for Muscle Cramps",
+        "Beautywise TriTab Magnesium Complex | 6-in-1 High-Absorption Magnesium (Aquamin, Lipoza Bisglycinate) 355 mg & Co-Actives | Smart Timed-Release for Sleep, Muscle Recovery & Nerve Health | 30 Capsules",
+        "iThrive Essentials Magnesium Bisglycinate Powder for Sleep, Stress & Muscle Recovery | 440mg magnesium per scoop, Chelated for High Absorption, 100% RDA, 40 Servings, No Fillers",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Why magnesium glycinate works best for muscle cramps:",
+        "No laxative effect - unlike citrate or oxide forms that can cause digestive upset",
+        "Compare glycinate vs citrate effectiveness"
+      ],
+      "catalog_overlap": {
+        "count": 138,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CVZ6QFBZ",
+            "title": "Magnesium Glycinate 400mg per Serving – High Absorption – Gentle on Stomach – Supports Sleep, Relaxation, Muscle, Bone & Immune Health – Non-GMO, Vegan, 180 Capsules",
+            "score": 0.824
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.789
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "muscles_02",
+      "question": "magnesium for leg cramps at night",
+      "intent": "muscles",
+      "status": "ok",
+      "answer_length": 2937,
+      "line_count": 86,
+      "intro": "For nighttime leg cramps, magnesium glycinate taken before bed is the most effective approach because it provides superior muscle relaxation without causing digestive upset that could disrupt your sleep:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "threonate",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 4,
+        "bought_past_month": 4,
+        "prices": 17,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best time to take before bed?",
+        "Can I use oral and topical together?",
+        "How quickly does it work?",
+        "Safe for nightly use?"
+      ],
+      "product_like_lines": [
+        "For nighttime leg cramps, magnesium glycinate taken before bed is the most effective approach because it provides superior muscle relaxation without causing digestive upset that could disrupt your sleep:",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "Wellbeing Nutrition Triple Magnesium Complex 1000 mg Chelated Magnesium Glycinate, Citrate & Threonate| For Sleep, Cramps, Recovery, Nerve & Muscle Function, Clinically Proven, 60 Capsules",
+        "Triple magnesium complex with slow-release technology - 8-hour sustained absorption for all-night protection",
+        "Magnesium Glycinate + Moringa Extract | 1360 mg Per Serving | Muscle, Sleep Support | Promotes Joint Mobility | No Additives, Preservatives for Men & Women | Nano Formulated 60 Capsules By ZEROHARM",
+        "Why magnesium glycinate works best for night cramps:"
+      ],
+      "catalog_overlap": {
+        "count": 134,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0DSPY1SW6",
+            "title": "Magnesium Glycinate 400mg High Absorption Capsules with Quercetin | Quality Sleep, Relaxation & Muscle Health Supplement for Women and Men | Chelated Magnesium 120 Count (Pack of 1) | Easy to Swallow",
+            "score": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "muscles_03",
+      "question": "best magnesium for athletes",
+      "intent": "muscles",
+      "status": "ok",
+      "answer_length": 3739,
+      "line_count": 107,
+      "intro": "For athletes, ZMA (Zinc Magnesium Aspartate) supplements combined with magnesium bisglycinate provide the best overall performance support because they address both muscle recovery and athletic-specific nutritional deficiencies:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "bisglycinate"
+      ],
+      "brands": [
+        "vlado",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 6,
+        "review_counts": 6,
+        "bought_past_month": 4,
+        "prices": 19,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best timing for ZMA vs regular magnesium?",
+        "Pre-workout vs post-workout benefits?",
+        "ZMA with protein supplements safe?",
+        "Compare ZMA vs creatine effectiveness"
+      ],
+      "product_like_lines": [
+        "For athletes, ZMA (Zinc Magnesium Aspartate) supplements combined with magnesium bisglycinate provide the best overall performance support because they address both muscle recovery and athletic-specific nutritional deficiencies:",
+        "Vlado’s Himalayan Organics ZMA (Zinc Magnesium Aspartate ) Zinc Supplement For Men And Women - Zinc Tablets and Magnesium Supplements with Vitamin B6 - Support Muscle Recovery and Sleep Quality I Sports Recovery -Boost Muscle And Bone Strength - 120 Veg Tablets",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+        "Miduty Chelated Magnesium Bisglycinate (Glycinate) | 1000mg Supplement For Sleep, Stress, Muscle Recovery & Cramps | 400mg Elemental Magnesium | High Absorption with Vitamin B6 |  60 Veg Capsules",
+        "Chelated bisglycinate with vitamin B6 - gentle on stomach with zero laxative effects",
+        "Take ZMA 30 minutes before bed on an empty stomach for optimal absorption, and use pure magnesium bisglycinate for daily muscle support without digestive upset."
+      ],
+      "catalog_overlap": {
+        "count": 120,
+        "matches": [
+          {
+            "asin": "B0CTJ5K5GQ",
+            "title": "Organics Ocean Pure Magnesium Glycinate with Zinc - Maximum Strength Chelated Magnesium Supplement for Women and Men for Muscle Cramps and Sleep Support - 90 Capsule",
+            "score": 0.882
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.842
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "muscles_04",
+      "question": "magnesium glycinate vs malate for muscle cramps",
+      "intent": "muscles",
+      "status": "ok",
+      "answer_length": 2871,
+      "line_count": 86,
+      "intro": "For muscle cramps, both magnesium glycinate and magnesium malate are excellent, but they work through different mechanisms and offer unique advantages:",
+      "estimated_product_count": 4,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "malate",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 4,
+        "review_counts": 4,
+        "bought_past_month": 3,
+        "prices": 13,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Can I take both forms together?",
+        "Best dosage for severe cramps?",
+        "Which works faster for relief?",
+        "Compare combination formulas"
+      ],
+      "product_like_lines": [
+        "For muscle cramps, both magnesium glycinate and magnesium malate are excellent, but they work through different mechanisms and offer unique advantages:",
+        "Magnesium Glycinate (Bisglycinate):",
+        "Top Magnesium Glycinate for Muscle Cramps",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+        "Best Magnesium Malate for Active Recovery",
+        "Source Naturals Magnesium Malate 625mg, 100 Capsules",
+        "Decode Age Mag7 | Magnesium Glycinate with Citrate & Malate | Chelated for High Absorption | Magnesium Complex Supplement - Supports Sleep, Mood, Muscle Recovery & Bone Health",
+        "Advanced 7-form complex including malate - comprehensive formula for athletes and active individuals",
+        "For most muscle cramps: Magnesium glycinate is the better choice due to superior absorption and gentleness. For exercise-related cramps: Magnesium malate offers specific energy benefits. Many advanced formulas combine both forms for comprehensive muscle support."
+      ],
+      "catalog_overlap": {
+        "count": 129,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          },
+          {
+            "asin": "B0C2SLBPRK",
+            "title": "Magnesium Complex 500mg, 300 Capsules | 10-in-1 Magnesium Glycinate, Citrate, Malate & More | Chelated Form for Easy Absorption | Non-GMO",
+            "score": 0.833
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "muscles_05",
+      "question": "which magnesium is best after workouts",
+      "intent": "muscles",
+      "status": "ok",
+      "answer_length": 2997,
+      "line_count": 91,
+      "intro": "For post-workout recovery, ZMA (Zinc Magnesium Aspartate) and magnesium malate are the most effective choices because they specifically target muscle recovery, reduce post-exercise fatigue, and support the increased nutritional demands of training:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "malate",
+        "complex"
+      ],
+      "brands": [
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 3,
+        "bought_past_month": 5,
+        "prices": 15,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best timing for post-workout magnesium?",
+        "Can I take with protein powder?",
+        "Compare ZMA brands for athletes"
+      ],
+      "product_like_lines": [
+        "For post-workout recovery, ZMA (Zinc Magnesium Aspartate) and magnesium malate are the most effective choices because they specifically target muscle recovery, reduce post-exercise fatigue, and support the increased nutritional demands of training:",
+        "Carbamide Forte ZMA and Zinc Supplement for Men | Zinc and Magnesium Supplements with Vitamin B6 | Zinc tablets May Support Muscle Recovery and Sleep Quality | 60 Tablets",
+        "Beautywise TriTab Magnesium Complex | 6-in-1 High-Absorption Magnesium (Aquamin, Lipoza Bisglycinate) 355 mg & Co-Actives | Smart Timed-Release for Sleep, Muscle Recovery & Nerve Health | 30 Capsules",
+        "Happy Cultures 5X Total Magnesium Glycinate | 1400mg Blend of 5x Mg Complex | 440mg Elemental Magnesium | Vitamin D3, K2, B6, B12 | Promotes Deep Sleep, Muscle Recovery & Heart Health | 60 Tablets",
+        "India's first 3-in-1 complex with marine magnesium plus D3, K2 and B vitamins for comprehensive muscle recovery"
+      ],
+      "catalog_overlap": {
+        "count": 114,
+        "matches": [
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B084TQZ2WQ",
+            "title": "Magnesium Glycinate 400mg | 200 Tablets | High Absorption Mag Supplements for Sleep, Leg Cramps, Heart, Muscle, Calm | Non Buffered Bisglycinate, Extra Strength for Women and Men, Tablets Not Capsules",
+            "score": 0.722
+          },
+          {
+            "asin": "B0D5R614PL",
+            "title": "Magnesium 7 Complex Supplement Advanced with 7 Forms of Magnesium (Glycinate, Malate, Chelate, Aspartate, Orotate, Taurine, Citrate), Zinc, Vitamin D3 & Vitamin B6 for Sleep & Muscle, 60 Capsules",
+            "score": 0.722
+          },
+          {
+            "asin": "B08ZBGPGZ9",
+            "title": "Organixx Magnesium Glycinate Supplement for Support Sleep, Muscle & Heart Health, 7 Type Magnesium Complex with Vitamin B6, Manganese Citrate, Gluten Free, Vegan, Non GMO, High Absorption, 60 Capsules",
+            "score": 0.714
+          },
+          {
+            "asin": "B0BB4MP7WF",
+            "title": "Magnesium Citrate 1000mg Per Serving - Max Absorption Magnesium Powder Capsules for Muscle, Nerve, Bone and Heart Health Support, High Absorption Citrate Complex, Gluten Free, Non-GMO - 240 Capsules",
+            "score": 0.706
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "anxiety_stress_01",
+      "question": "best magnesium for anxiety",
+      "intent": "anxiety_stress",
+      "status": "ok",
+      "answer_length": 3296,
+      "line_count": 97,
+      "intro": "For anxiety, magnesium glycinate (bisglycinate) is the most effective form because it crosses the blood-brain barrier efficiently, calms the nervous system, and promotes GABA production without digestive upset:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "oxide",
+        "malate",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "yourhappylife"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 4,
+        "bought_past_month": 5,
+        "prices": 18,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for anxiety relief?",
+        "How quickly does it work?",
+        "Safe with anxiety medications?",
+        "Compare with L-theanine effectiveness"
+      ],
+      "product_like_lines": [
+        "For anxiety, magnesium glycinate (bisglycinate) is the most effective form because it crosses the blood-brain barrier efficiently, calms the nervous system, and promotes GABA production without digestive upset:",
+        "Best Pure Magnesium Glycinate for Anxiety",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -60 Vegetable Capsules",
+        "Nutrabud Magnesium Glycinate Supplement - 120 Vegetable Capsules - 550mg for Men, Women | High Absorption Chelated Form for Healthy Muscles, Nerves & Better Sleep (120 Count (Pack of 1))",
+        "Arth Chelated Magnesium Bisglycinate Supplement | With Vitamin D2 & B6 | High Absorption 1000mg Magnesium Bisglycinate complex for Muscle Recovery, Relaxation & Better Sleep | Stress & Anxiety Support | 30 Veg Tablets | For Men & Women",
+        "YourHappyLife 5X Magnesium Glycinate Supplement With Zinc, D3 & K2-60 Vegan Capsules| 330 mg Elemental Magnesium with Malate, Liposomal, Phosphate, Aquamin| Sleep, Muscles Recovery & Stress Relief",
+        "Revolutionary 5-form complex with D3, K2 and zinc for enhanced anxiety relief and mood support",
+        "Beautywise TriTab Magnesium Complex | 6-in-1 High-Absorption Magnesium (Aquamin, Lipoza Bisglycinate) 355 mg & Co-Actives | Smart Timed-Release for Sleep, Muscle Recovery & Nerve Health | 30 Capsules",
+        "Why magnesium glycinate is ideal for anxiety:",
+        "No digestive issues - gentle on stomach unlike citrate or oxide forms"
+      ],
+      "catalog_overlap": {
+        "count": 146,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.929
+          },
+          {
+            "asin": "B07ZD7R4RF",
+            "title": "Magnesium Glycinate 400mg | 4+ Month Supply | Sleep, Relaxation & Muscle Support | High Absorption Chelated Magnesium Supplement for Women & Men | Gentle on Digestion | Vegan | 270 Tablets",
+            "score": 0.889
+          },
+          {
+            "asin": "B07XPGMNBW",
+            "title": "Smarter Nutrition Magnesium Complex - Chelated Magnesium Glycinate with Citrate, Malate and L-Theanine for Sleep, Muscle Relaxation and Stress Support - Non-GMO - 60 Tablets[30DaySupply]",
+            "score": 0.882
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.857
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "anxiety_stress_02",
+      "question": "magnesium glycinate for stress",
+      "intent": "anxiety_stress",
+      "status": "ok",
+      "answer_length": 3268,
+      "line_count": 97,
+      "intro": "Magnesium glycinate is highly effective for stress management because it uniquely combines magnesium's nervous system benefits with glycine's natural calming properties, creating a powerful stress-relief supplement:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "malate",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "yourhappylife"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 4,
+        "bought_past_month": 5,
+        "prices": 18,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for chronic stress?",
+        "How quickly does it work?",
+        "Can I take during the day?",
+        "Compare with ashwagandha effectiveness"
+      ],
+      "product_like_lines": [
+        "Magnesium glycinate is highly effective for stress management because it uniquely combines magnesium's nervous system benefits with glycine's natural calming properties, creating a powerful stress-relief supplement:",
+        "Best Pure Magnesium Glycinate for Stress Relief",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -60 Vegetable Capsules",
+        "Nutrabud Magnesium Glycinate Supplement - 120 Vegetable Capsules - 550mg for Men, Women | High Absorption Chelated Form for Healthy Muscles, Nerves & Better Sleep (120 Count (Pack of 1))",
+        "Arth Chelated Magnesium Bisglycinate Supplement | With Vitamin D2 & B6 | High Absorption 1000mg Magnesium Bisglycinate complex for Muscle Recovery, Relaxation & Better Sleep | Stress & Anxiety Support | 30 Veg Tablets | For Men & Women",
+        "YourHappyLife 5X Magnesium Glycinate Supplement With Zinc, D3 & K2-60 Vegan Capsules| 330 mg Elemental Magnesium with Malate, Liposomal, Phosphate, Aquamin| Sleep, Muscles Recovery & Stress Relief",
+        "5-form magnesium complex with zinc, D3 and K2 for comprehensive stress and sleep support",
+        "Beautywise TriTab Magnesium Complex | 6-in-1 High-Absorption Magnesium (Aquamin, Lipoza Bisglycinate) 355 mg & Co-Actives | Smart Timed-Release for Sleep, Muscle Recovery & Nerve Health | 30 Capsules",
+        "How magnesium glycinate specifically helps stress:"
+      ],
+      "catalog_overlap": {
+        "count": 134,
+        "matches": [
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.929
+          },
+          {
+            "asin": "B07ZD7R4RF",
+            "title": "Magnesium Glycinate 400mg | 4+ Month Supply | Sleep, Relaxation & Muscle Support | High Absorption Chelated Magnesium Supplement for Women & Men | Gentle on Digestion | Vegan | 270 Tablets",
+            "score": 0.889
+          },
+          {
+            "asin": "B0DSPY1SW6",
+            "title": "Magnesium Glycinate 400mg High Absorption Capsules with Quercetin | Quality Sleep, Relaxation & Muscle Health Supplement for Women and Men | Chelated Magnesium 120 Count (Pack of 1) | Easy to Swallow",
+            "score": 0.85
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.842
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.842
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "anxiety_stress_03",
+      "question": "magnesium threonate vs glycinate for anxiety",
+      "intent": "anxiety_stress",
+      "status": "ok",
+      "answer_length": 3696,
+      "line_count": 106,
+      "intro": "For anxiety, magnesium glycinate (bisglycinate) is significantly more effective than magnesium L-threonate because they serve different primary functions in brain health:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "threonate",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 5,
+        "bought_past_month": 5,
+        "prices": 18,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for anxiety relief?",
+        "Can I combine both forms?",
+        "How quickly does glycinate work?",
+        "Compare with other anxiety supplements"
+      ],
+      "product_like_lines": [
+        "For anxiety, magnesium glycinate (bisglycinate) is significantly more effective than magnesium L-threonate because they serve different primary functions in brain health:",
+        "Magnesium Glycinate for Anxiety:",
+        "Magnesium L-Threonate for Cognitive Function:",
+        "Limited anxiety evidence - less research supporting direct anxiety relief compared to glycinate",
+        "Best Magnesium Glycinate for Anxiety Relief",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "Arth Chelated Magnesium Bisglycinate Supplement | With Vitamin D2 & B6 | High Absorption 1000mg Magnesium Bisglycinate complex for Muscle Recovery, Relaxation & Better Sleep | Stress & Anxiety Support | 30 Veg Tablets | For Men & Women",
+        "Nutrabud Magnesium Glycinate Supplement - 120 Vegetable Capsules - 550mg for Men, Women | High Absorption Chelated Form for Healthy Muscles, Nerves & Better Sleep (120 Count (Pack of 1))",
+        "Premium Magnesium L-Threonate (If Cognitive Support Needed)",
+        "Trexgenics MAGNESIUM L-THREONATE Next Generation Bioavailable Magnesium, Cognitive Function & Brain Health Support (30 Veg. Capsules) (Pack of 1)"
+      ],
+      "catalog_overlap": {
+        "count": 129,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.857
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.842
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "anxiety_stress_04",
+      "question": "which magnesium is calming without making me sleepy",
+      "intent": "anxiety_stress",
+      "status": "ok",
+      "answer_length": 3110,
+      "line_count": 98,
+      "intro": "For calming without drowsiness, magnesium malate and magnesium taurate are your best choices because they provide nervous system benefits whilst actually supporting energy production and alertness:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "malate",
+        "taurate",
+        "complex"
+      ],
+      "brands": [
+        "yourhappylife",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 4,
+        "bought_past_month": 5,
+        "prices": 17,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for daytime calm?",
+        "How quickly does malate work?",
+        "Can I take with coffee?",
+        "Compare malate vs taurate effectiveness"
+      ],
+      "product_like_lines": [
+        "For calming without drowsiness, magnesium malate and magnesium taurate are your best choices because they provide nervous system benefits whilst actually supporting energy production and alertness:",
+        "Magnesium Malate - combines with malic acid to boost cellular energy production whilst reducing stress",
+        "Magnesium Taurate - calms the nervous system without sedating effects, supports heart rhythm",
+        "Multi-form complexes - balanced blends that provide calm alertness throughout the day",
+        "Magnesium Glycinate - specifically promotes sleep and relaxation",
+        "YourHappyLife 5X Magnesium Glycinate Supplement With Zinc, D3 & K2-60 Vegan Capsules| 330 mg Elemental Magnesium with Malate, Liposomal, Phosphate, Aquamin| Sleep, Muscles Recovery & Stress Relief",
+        "5-form complex with malate and taurate - designed for all-day calm without drowsiness",
+        "Happy Cultures 5X Total Magnesium Glycinate | 1400mg Blend of 5x Mg Complex | 440mg Elemental Magnesium | Vitamin D3, K2, B6, B12 | Promotes Deep Sleep, Muscle Recovery & Heart Health | 60 Tablets",
+        "Carbamide Forte Chelated Magnesium Citrate Oxide Supplement | Triple Magnesium Supplement Supports Bones Muscles & Nerves 1382.91mg Per Serving - 60 Veg Tablets",
+        "Triple magnesium complex with citrate and malate for gentle energy support"
+      ],
+      "catalog_overlap": {
+        "count": 148,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0GFW59VND",
+            "title": "Magnesium Complex 700mg, 12 in 1 Magnesium Supplement with Glycinate, Citrate, Malate, Oxide, Taurate & Orotate, High Absorption Magnesium for Sleep, Muscle, Nerve & Heart Support, Vegan, 120 Capsules",
+            "score": 0.9
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.895
+          },
+          {
+            "asin": "B0FWT1H4SF",
+            "title": "12-in-1 Magnesium Complex for Women Men: Magnesium Glycinate 700mg with Citrate, Malate Taurate Chelated Forms - High Absorption Magnesium Supplement for Relaxation Muscle Heart - 120 Vegan Capsules",
+            "score": 0.895
+          },
+          {
+            "asin": "B0014M1VII",
+            "title": "NOW Supplements, Magnesium Citrate, Enzyme Function*, Nervous System Support*, 120 Veg Capsules",
+            "score": 0.889
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "anxiety_stress_05",
+      "question": "best magnesium supplement for mood support",
+      "intent": "anxiety_stress",
+      "status": "ok",
+      "answer_length": 3255,
+      "line_count": 93,
+      "intro": "For mood support, magnesium glycinate combined with B vitamins is the most effective choice because it directly supports serotonin production, calms the nervous system, and helps regulate mood-related neurotransmitters:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 3,
+        "bought_past_month": 3,
+        "prices": 18,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best dosage for mood support?",
+        "How quickly does it help mood?",
+        "Can I take with antidepressants?",
+        "Compare with 5-HTP effectiveness"
+      ],
+      "product_like_lines": [
+        "For mood support, magnesium glycinate combined with B vitamins is the most effective choice because it directly supports serotonin production, calms the nervous system, and helps regulate mood-related neurotransmitters:",
+        "Arth Chelated Magnesium Bisglycinate Supplement | With Vitamin D2 & B6 | High Absorption 1000mg Magnesium Bisglycinate complex for Muscle Recovery, Relaxation & Better Sleep | Stress & Anxiety Support | 30 Veg Tablets | For Men & Women",
+        "End2End Nutrition Magnesium Glycinate with Chamomile, Tagar, Beta Carotine and Vitamin B6 | High Absorption Magnesium Supplement Supports Better Sleep & Muscle Recovery - 60 Tablets",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "Magnesium Glycinate + Moringa Extract | 1360 mg Per Serving | Muscle, Sleep Support | Promotes Joint Mobility | No Additives, Preservatives for Men & Women | Nano Formulated 60 Capsules By ZEROHARM",
+        "Why magnesium glycinate excels for mood support:"
+      ],
+      "catalog_overlap": {
+        "count": 129,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.857
+          },
+          {
+            "asin": "B000BD0RT0",
+            "title": "Doctor's Best High Absorption Magnesium Glycinate Lysinate Supplement for Sleep Support - Chelated Magnesium Tablets for Women & Men, 200mg per Serving, Supports Calm & Relaxation, Vegan - 240 Count",
+            "score": 0.85
+          },
+          {
+            "asin": "B00151G8L8",
+            "title": "Doctor's Best High Absorption Magnesium Glycinate Lysinate Supplement for Sleep Support - Chelated Magnesium Tablets for Women & Men, 200mg per Serving, Supports Calm & Relaxation, Vegan - 120 Count",
+            "score": 0.85
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "budget_01",
+      "question": "best budget magnesium supplement",
+      "intent": "budget",
+      "status": "ok",
+      "answer_length": 2778,
+      "line_count": 82,
+      "intro": "For budget-conscious buyers, these magnesium supplements offer excellent value without compromising on quality:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "complex"
+      ],
+      "brands": [
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 4,
+        "bought_past_month": 4,
+        "prices": 31,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Which form absorbs best?",
+        "Compare 10-tablet vs 30-tablet value",
+        "Best time to take magnesium?",
+        "Do I need additional vitamins?"
+      ],
+      "product_like_lines": [
+        "Miduty Chelated Magnesium Bisglycinate (Glycinate) | 1000mg Supplement For Sleep, Stress, Muscle Recovery & Cramps | 400mg Elemental Magnesium | High Absorption with Vitamin B6 |  60 Veg Capsules",
+        "Pure chelated bisglycinate with B6 for muscle recovery and sleep at just ₹59 for trial pack",
+        "Carbamide Forte Chelated Magnesium Glycinate 2000mg Per Serving Supplement - 10 Veg Tablets",
+        "Carbamide Forte Chelated Magnesium Glycinate 2000mg Per Serving Supplement - 10 Veg Tablets (Pack of 2)",
+        "Double pack offering 20 tablets of pure chelated magnesium glycinate for ₹165",
+        "Arth Chelated Magnesium Bisglycinate Supplement | With Vitamin D2 & B6 | High Absorption 1000mg Magnesium Bisglycinate complex for Muscle Recovery, Relaxation & Better Sleep | Stress & Anxiety Support | 30 Veg Tablets | For Men & Women",
+        "Best budget choice: The Carbamide Forte chelated magnesium glycinate at ₹120 delivers 340mg elemental magnesium per serving - excellent bioavailability for the price. For comprehensive support, the Arth formula at ₹248 includes mood-supporting vitamins B6 and D2."
+      ],
+      "catalog_overlap": {
+        "count": 110,
+        "matches": [
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0DSPY1SW6",
+            "title": "Magnesium Glycinate 400mg High Absorption Capsules with Quercetin | Quality Sleep, Relaxation & Muscle Health Supplement for Women and Men | Chelated Magnesium 120 Count (Pack of 1) | Easy to Swallow",
+            "score": 0.8
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.786
+          },
+          {
+            "asin": "B0FBVWS7MT",
+            "title": "Magnesium Glycinate Gummies 400mg, Sugar Free Magnesium Gummies for Sleep, Muscle Support and Relaxation, Calm Magnesium Supplements for Women and Men, 90 Count",
+            "score": 0.786
+          },
+          {
+            "asin": "B07ZD7R4RF",
+            "title": "Magnesium Glycinate 400mg | 4+ Month Supply | Sleep, Relaxation & Muscle Support | High Absorption Chelated Magnesium Supplement for Women & Men | Gentle on Digestion | Vegan | 270 Tablets",
+            "score": 0.778
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "budget_02",
+      "question": "best magnesium under 20 dollars",
+      "intent": "budget",
+      "status": "ok",
+      "answer_length": 950,
+      "line_count": 31,
+      "intro": "Here are the best magnesium supplements under $20 (approximately ₹1,600):",
+      "estimated_product_count": 1,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "tata 1mg"
+      ],
+      "signals": {
+        "ratings": 2,
+        "review_counts": 2,
+        "bought_past_month": 2,
+        "prices": 12,
+        "mrp": 2
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Naturaltein Magnesium Glycinate 1200mg (150mg Elemental) | Chelated High Absorption Magnesium | Supports Sleep Quality & Normal Muscle Function | Glyphosate Tested | 30 Tablets",
+        "Chelated glycinate delivering 150mg elemental magnesium - excellent absorption at just ₹279",
+        "Tata 1mg Magnesium Glycinate Tablets |2000mg | High Absorption Chelated form for Muscle Recovery, Sleep & Nerve Health | 2000mg Per Serving – 60 Veg Tablets"
+      ],
+      "catalog_overlap": {
+        "count": 69,
+        "matches": [
+          {
+            "asin": "B000BD0RT0",
+            "title": "Doctor's Best High Absorption Magnesium Glycinate Lysinate Supplement for Sleep Support - Chelated Magnesium Tablets for Women & Men, 200mg per Serving, Supports Calm & Relaxation, Vegan - 240 Count",
+            "score": 0.7
+          },
+          {
+            "asin": "B00151G8L8",
+            "title": "Doctor's Best High Absorption Magnesium Glycinate Lysinate Supplement for Sleep Support - Chelated Magnesium Tablets for Women & Men, 200mg per Serving, Supports Calm & Relaxation, Vegan - 120 Count",
+            "score": 0.7
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.667
+          },
+          {
+            "asin": "B0FBX7G1JB",
+            "title": "VITBOOST Magnesium Glycinate 500mg - High Absorption Chelated Supplement - Supports Sleep, Muscle Recovery & Heart Health - Non-GMO, Vegan - 120 Capsules - Made in USA",
+            "score": 0.647
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.632
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "budget_03",
+      "question": "best value magnesium glycinate",
+      "intent": "budget",
+      "status": "ok",
+      "answer_length": 1860,
+      "line_count": 65,
+      "intro": "For the best value in magnesium glycinate, these options deliver excellent quality per rupee spent:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey"
+      ],
+      "signals": {
+        "ratings": 4,
+        "review_counts": 4,
+        "bought_past_month": 4,
+        "prices": 19,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "For the best value in magnesium glycinate, these options deliver excellent quality per rupee spent:",
+        "Nutrabud Magnesium Glycinate Supplement - 120 Vegetable Capsules - 550mg for Men, Women | High Absorption Chelated Form for Healthy Muscles, Nerves & Better Sleep (120 Count (Pack of 1))",
+        "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+        "The Body Reserve Magnesium Glycinate Supplement | 2000mg Per Serving High-Absorption Chelated Form | Magnesium Supplement for Muscle & Nerve Relaxation | Sleeping Tablets for Deep Sleep | For Men & Women | 120 Veg Tablets",
+        "Tata 1mg Magnesium Glycinate Tablets |2000mg | High Absorption Chelated form for Muscle Recovery, Sleep & Nerve Health | 2000mg Per Serving – 60 Veg Tablets"
+      ],
+      "catalog_overlap": {
+        "count": 79,
+        "matches": [
+          {
+            "asin": "B0DSPY1SW6",
+            "title": "Magnesium Glycinate 400mg High Absorption Capsules with Quercetin | Quality Sleep, Relaxation & Muscle Health Supplement for Women and Men | Chelated Magnesium 120 Count (Pack of 1) | Easy to Swallow",
+            "score": 0.8
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0CWM5K6W6",
+            "title": "Magnesium Glycinate 500mg | High Absorption | Sleep, Muscle, Bone, Heart Health & Relaxation Support for Women & Men | Chelated Mag Glycinate | Magnesium Supplement | Vegan & Non-GMO | 120 Capsules",
+            "score": 0.706
+          },
+          {
+            "asin": "B09L96GQQJ",
+            "title": "New Chapter Magnesium + Ashwagandha Supplement, 325 mg with Magnesium Glycinate for Muscle Relaxation & Recovery, Heart, Nerve & Bone Health, 2.5X Absorption, Non-GMO - 60 ct (2 Month Supply)",
+            "score": 0.688
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "budget_04",
+      "question": "cheap magnesium supplement with good reviews",
+      "intent": "budget",
+      "status": "ok",
+      "answer_length": 1912,
+      "line_count": 56,
+      "intro": "Based on customer reviews and value for money, here are the most highly-rated budget magnesium supplements:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "oxide"
+      ],
+      "brands": [
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 3,
+        "review_counts": 2,
+        "bought_past_month": 2,
+        "prices": 18,
+        "mrp": 2
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Which has better absorption?",
+        "Side effects of cheap supplements?",
+        "Best time to take magnesium?"
+      ],
+      "product_like_lines": [
+        "Miduty Chelated Magnesium Bisglycinate (Glycinate) | 1000mg Supplement For Sleep, Stress, Muscle Recovery & Cramps | 400mg Elemental Magnesium | High Absorption with Vitamin B6 |  60 Veg Capsules",
+        "Carbamide Forte Chelated Magnesium Glycinate 2000mg Per Serving Supplement - 10 Veg Tablets",
+        "Carbamide Forte Chelated Magnesium Glycinate 2000mg Per Serving Supplement - 10 Veg Tablets (Pack of 2)",
+        "Carbamide Forte at ₹120 - consistently rated for high potency (340mg elemental magnesium) and gentle on stomach",
+        "Both brands use chelated forms which customers report cause less digestive upset compared to oxide forms",
+        "Best value winner: Carbamide Forte offers the highest elemental magnesium content per rupee, whilst Miduty provides the most affordable entry point with excellent customer satisfaction."
+      ],
+      "catalog_overlap": {
+        "count": 69,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.75
+          },
+          {
+            "asin": "B08C21DD3G",
+            "title": "BulkSupplements.com Magnesium Citrate Capsules - Magnesium Supplement, Magnesium Citrate 400mg - Gluten Free, 4 Capsules per Serving, 360 Count (Pack of 1)",
+            "score": 0.727
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "budget_05",
+      "question": "best high absorption magnesium for the price",
+      "intent": "budget",
+      "status": "ok",
+      "answer_length": 3725,
+      "line_count": 111,
+      "intro": "For the best high-absorption magnesium at excellent price points, here are the top performers based on bioavailability technology and value:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "oxide",
+        "complex"
+      ],
+      "brands": [
+        "vlado",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 6,
+        "review_counts": 4,
+        "bought_past_month": 5,
+        "prices": 35,
+        "mrp": 6
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Compare chelated vs liposomal absorption",
+        "Best time to take for absorption?",
+        "Do I need vitamin cofactors?",
+        "Which form works fastest?"
+      ],
+      "product_like_lines": [
+        "Naturaltein Magnesium Glycinate 1200mg (150mg Elemental) | Chelated High Absorption Magnesium | Supports Sleep Quality & Normal Muscle Function | Glyphosate Tested | 30 Tablets",
+        "The Body Reserve Magnesium Glycinate Supplement - 120 Vegetable Capsules, 550mg Per Serving, High Absorption Chelated Form - Supports Muscle & Nerve Health, Aids Relaxation for Men & Women",
+        "The Body Reserve Magnesium Glycinate Supplement | 2000mg Per Serving High-Absorption Chelated Form | Magnesium Supplement for Muscle & Nerve Relaxation | Sleeping Tablets for Deep Sleep | For Men & Women | 120 Veg Tablets",
+        "Beautywise TriTab Magnesium Complex | 6-in-1 High-Absorption Magnesium (Aquamin, Lipoza Bisglycinate) 355 mg & Co-Actives | Smart Timed-Release for Sleep, Muscle Recovery & Nerve Health | 30 Capsules",
+        "Vlado's Himalayan Organics 5X Strength Liposomal Magnesium Supplement - 2100mg+ with Chelated Magnesium Glycinate, Citrate, Oxide | For Sleep, Cramps, Recovery, Nerve & Muscle Function - 10 Tablets",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "ZEROHARM Nano at ₹749 - uses advanced nano technology plus Moringa for enhanced absorption and added nutrition",
+        "Chelated forms bypass stomach acid breakdown for 4x better absorption than oxide",
+        "All offer significantly better cost-per-absorbed-milligram compared to basic magnesium oxide supplements."
+      ],
+      "catalog_overlap": {
+        "count": 144,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.875
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0CTJ5K5GQ",
+            "title": "Organics Ocean Pure Magnesium Glycinate with Zinc - Maximum Strength Chelated Magnesium Supplement for Women and Men for Muscle Cramps and Sleep Support - 90 Capsule",
+            "score": 0.824
+          },
+          {
+            "asin": "B000BD0RT0",
+            "title": "Doctor's Best High Absorption Magnesium Glycinate Lysinate Supplement for Sleep Support - Chelated Magnesium Tablets for Women & Men, 200mg per Serving, Supports Calm & Relaxation, Vegan - 240 Count",
+            "score": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "form_factor_01",
+      "question": "best magnesium gummies",
+      "intent": "form_factor",
+      "status": "ok",
+      "answer_length": 2435,
+      "line_count": 61,
+      "intro": "Here are the best magnesium gummies available, combining convenience, taste and effective absorption:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "malate",
+        "taurate",
+        "threonate",
+        "complex"
+      ],
+      "brands": [],
+      "signals": {
+        "ratings": 3,
+        "review_counts": 1,
+        "bought_past_month": 2,
+        "prices": 15,
+        "mrp": 3
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Compare gummy vs tablet absorption",
+        "Best time to take magnesium gummies?",
+        "Do gummies work as well as capsules?",
+        "Which helps most with sleep?"
+      ],
+      "product_like_lines": [
+        "Man Matters Advanced Zinc Magnesium Supplement Gummies with 400mg Magnesium Glycinate, Citrate & Other salts | 30 Days Pack | Supports Sleep, Stress & Muscle Recovery | No Added Sugar | Non Habit Forming",
+        "Advanced 5-form magnesium complex with B6, D3 & zinc - zero added sugar at ₹949",
+        "Be Bodywise 5 in 1 Magnesium Glycinate Supplement Gummies For Improved Sleep | 30 Days Pack | 360 mg Magnesium Glycinate with Malate and other Salts Complex | Higher Absorption Relieves Stress, Supports Muscle Recovery & Bone Health | Non Habit Forming",
+        "5-in-1 magnesium glycinate gummies with 400mg potency - higher absorption at ₹949",
+        "Tryptobal -Mg Multi Magnesium Complex (Magnesium L threonate, Magnesium Glycinate, Magnesium Taurate, Magnesium Malate) with Vitamin B6 for Nerve, Muscle, Bone Health -60 Sugar-Free Chewable Tablets",
+        "Multi magnesium complex chewable tablets with 4 magnesium forms plus B6 - sugar-free at ₹680",
+        "Man Matters & Be Bodywise gummies both feature 5 different magnesium forms (glycinate, citrate, malate, taurate) for comprehensive coverage and superior absorption"
+      ],
+      "catalog_overlap": {
+        "count": 119,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0C2SLBPRK",
+            "title": "Magnesium Complex 500mg, 300 Capsules | 10-in-1 Magnesium Glycinate, Citrate, Malate & More | Chelated Form for Easy Absorption | Non-GMO",
+            "score": 0.833
+          },
+          {
+            "asin": "B00H5PJ0HW",
+            "title": "Nature's Bounty Magnesium 500 mg Tablets, High Potency Magnesium Supplement for Bone & Muscle Health, Whole Body Support, 200 Count (Pack of 1)",
+            "score": 0.8
+          },
+          {
+            "asin": "B0D5R614PL",
+            "title": "Magnesium 7 Complex Supplement Advanced with 7 Forms of Magnesium (Glycinate, Malate, Chelate, Aspartate, Orotate, Taurine, Citrate), Zinc, Vitamin D3 & Vitamin B6 for Sleep & Muscle, 60 Capsules",
+            "score": 0.778
+          },
+          {
+            "asin": "B0CVZ6QFBZ",
+            "title": "Magnesium Glycinate 400mg per Serving – High Absorption – Gentle on Stomach – Supports Sleep, Relaxation, Muscle, Bone & Immune Health – Non-GMO, Vegan, 180 Capsules",
+            "score": 0.765
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "form_factor_02",
+      "question": "best magnesium capsules",
+      "intent": "form_factor",
+      "status": "ok",
+      "answer_length": 1738,
+      "line_count": 60,
+      "intro": "Here are the best magnesium capsules combining superior absorption, potency, and value for your health needs:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "complex"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 4,
+        "review_counts": 3,
+        "bought_past_month": 4,
+        "prices": 20,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Beautywise TriTab Magnesium Complex | 6-in-1 High-Absorption Magnesium (Aquamin, Lipoza Bisglycinate) 355 mg & Co-Actives | Smart Timed-Release for Sleep, Muscle Recovery & Nerve Health | 30 Capsules",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Pure glycinate with 121mg elemental magnesium - trusted formula with excellent reviews at ₹721",
+        "Tata 1mg Magnesium Glycinate Tablets |2000mg | High Absorption Chelated form for Muscle Recovery, Sleep & Nerve Health | 2000mg Per Serving – 60 Veg Tablets"
+      ],
+      "catalog_overlap": {
+        "count": 85,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.737
+          },
+          {
+            "asin": "B0DLLLZD5K",
+            "title": "Pure Magnesium Glycinate 1,000mg, 300 Capsules | 100% Chelated for Max Absorption | Enhanced with Vitamin C | Only Uses Active Ingredients",
+            "score": 0.714
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.714
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "form_factor_03",
+      "question": "best liquid magnesium supplement",
+      "intent": "form_factor",
+      "status": "ok",
+      "answer_length": 3236,
+      "line_count": 105,
+      "intro": "Here are the best liquid magnesium supplements available, offering superior absorption and convenience:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "oxide"
+      ],
+      "brands": [],
+      "signals": {
+        "ratings": 6,
+        "review_counts": 4,
+        "bought_past_month": 3,
+        "prices": 27,
+        "mrp": 5
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Which liquid absorbs fastest?",
+        "Best liquid for sensitive stomachs?",
+        "How to take liquid magnesium?"
+      ],
+      "product_like_lines": [
+        "VITAONE Ionic Magnesium Bisglycinate Powder – 140g | Elemental Magnesium | Water-Soluble & Gentle on Digestive System | 4 g Servings – 275 mg Clean Formula",
+        "Water-soluble magnesium bisglycinate powder - 275mg elemental magnesium, gentle on stomach",
+        "Nature's Answer Liquid Magnesium Glycinate",
+        "Liquid magnesium glycinate - 16 fl oz, chelated form for superior absorption",
+        "Gentle on stomach: No gastrointestinal upset or laxative effects common with magnesium oxide pills",
+        "VITAONE Ionic powder at ₹889 offers pharmaceutical-grade magnesium bisglycinate in convenient powder form"
+      ],
+      "catalog_overlap": {
+        "count": 75,
+        "matches": [
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.75
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0DBMX2YPV",
+            "title": "Qunol Magnesium Glycinate 300mg, 100% Glycinate Chelated Magnesium Supplement, 90ct Tablets",
+            "score": 0.75
+          },
+          {
+            "asin": "B0DNV31VXS",
+            "title": "Qunol Magnesium Glycinate 300mg, 100% Glycinate Chelated Magnesium Supplement, 150ct Tablets",
+            "score": 0.75
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "form_factor_04",
+      "question": "best powder magnesium supplement",
+      "intent": "form_factor",
+      "status": "ok",
+      "answer_length": 2924,
+      "line_count": 91,
+      "intro": "Here are the best magnesium powder supplements offering superior absorption and convenience:",
+      "estimated_product_count": 5,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate",
+        "oxide"
+      ],
+      "brands": [
+        "now"
+      ],
+      "signals": {
+        "ratings": 5,
+        "review_counts": 1,
+        "bought_past_month": 2,
+        "prices": 20,
+        "mrp": 3
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Compare bisglycinate vs citrate absorption",
+        "Best time to take magnesium powder?",
+        "How to mix powder properly?",
+        "Which helps most with sleep?"
+      ],
+      "product_like_lines": [
+        "VITAONE Ionic Magnesium Bisglycinate Powder – 140g | Elemental Magnesium | Water-Soluble & Gentle on Digestive System | 4 g Servings – 275 mg Clean Formula",
+        "Water-soluble bisglycinate powder with 275mg elemental magnesium - gentle on digestive system",
+        "iThrive Essentials Magnesium Bisglycinate Powder for Sleep, Stress & Muscle Recovery | 440mg magnesium per scoop, Chelated for High Absorption, 100% RDA, 40 Servings, No Fillers",
+        "Chelated bisglycinate powder with 440mg elemental magnesium - 100% RDA in one scoop",
+        "Safetime MagActiv MAGNESIUM GLYCINATE PURE POWDER 250 GRAM, 22% Magnesium 78% Glycine, Heart, Sleep, Bone,Metabolism, Migraine, Relaxation, Stress Support (250 gram) (Pack of 1)",
+        "Pure magnesium glycinate powder with 22% elemental magnesium - 250g pack for extended use",
+        "Popular Citrate Powders (₹1,072-₹1,738)",
+        "Ionic magnesium citrate powder with excellent absorption - 240g, 60 servings",
+        "Now Foods, Magnesium Citrate, 100% Pure Powder, 8 Oz (227 G)",
+        "NOW Foods 100% pure magnesium citrate powder - pharmaceutical-grade 8oz formula"
+      ],
+      "catalog_overlap": {
+        "count": 125,
+        "matches": [
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 1.0
+          },
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B09K4H6H96",
+            "title": "KAL Magnesium Glycinate, New & Improved Fully Chelated High Absorption Formula with BioPerine, Bisglycinate Chelate for Stress, Relaxation, Muscle & Bone Health Support, 60 Servings, 240 VegCaps",
+            "score": 0.8
+          },
+          {
+            "asin": "B0CWM5K6W6",
+            "title": "Magnesium Glycinate 500mg | High Absorption | Sleep, Muscle, Bone, Heart Health & Relaxation Support for Women & Men | Chelated Mag Glycinate | Magnesium Supplement | Vegan & Non-GMO | 120 Capsules",
+            "score": 0.765
+          },
+          {
+            "asin": "B004189JCW",
+            "title": "NOW Foods Supplements, Magnesium Citrate Pure Powder, Enzyme Function*, Nervous System Support*, 8-Ounce",
+            "score": 0.75
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "form_factor_05",
+      "question": "magnesium gummies vs capsules",
+      "intent": "form_factor",
+      "status": "ok",
+      "answer_length": 1855,
+      "line_count": 36,
+      "intro": "Here's a comprehensive comparison between magnesium gummies and capsules to help you choose the best form for your needs:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate"
+      ],
+      "brands": [
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 4,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Which absorbs faster?",
+        "Best gummies for sleep support?",
+        "Most cost-effective capsules?"
+      ],
+      "product_like_lines": [
+        "Capsules: Superior absorption overall - chelated forms like bisglycinate bypass digestive breakdown for 3-4x better bioavailability",
+        "Capsules: Chelated forms (glycinate) are exceptionally gentle with zero laxative effects; citrate forms may have mild digestive benefits",
+        "Capsules: ₹319-750 for 60-120 servings (Health Veda Organics at ₹320 or ZEROHARM at ₹749) - pure formulations with superior cost-per-dose"
+      ],
+      "catalog_overlap": {
+        "count": 81,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.875
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.714
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "comparison_01",
+      "question": "Doctor's Best magnesium vs Nature Made magnesium",
+      "intent": "comparison",
+      "status": "ok",
+      "answer_length": 1558,
+      "line_count": 46,
+      "intro": "Both Doctor's Best and Nature Made are established brands, but they differ significantly in form, absorption, and value:",
+      "estimated_product_count": 9,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide"
+      ],
+      "brands": [
+        "doctor's best",
+        "nature made"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 4,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Which form absorbs fastest?",
+        "Best value for money option?",
+        "Which is gentler on stomach?"
+      ],
+      "product_like_lines": [
+        "Both Doctor's Best and Nature Made are established brands, but they differ significantly in form, absorption, and value:",
+        "Doctor's Best excels in superior absorption and form:",
+        "Uses 100% chelated magnesium glycinate lysinate - the most bioavailable form with up to 4x better absorption than magnesium oxide",
+        "Nature Made offers reliable mainstream options:",
+        "Uses magnesium oxide (least absorbable form) and magnesium citrate (moderate absorption)",
+        "Doctor's Best High Absorption",
+        "Chelated Glycinate/Lysinate",
+        "Verdict: Doctor's Best provides superior bioavailability and gentleness at a premium price, whilst Nature Made offers budget-friendly options with established quality standards but lower absorption rates.",
+        "Choose Doctor's Best if absorption and digestive comfort are priorities; choose Nature Made for reliable, affordable magnesium supplementation."
+      ],
+      "catalog_overlap": {
+        "count": 21,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0DBMX2YPV",
+            "title": "Qunol Magnesium Glycinate 300mg, 100% Glycinate Chelated Magnesium Supplement, 90ct Tablets",
+            "score": 0.625
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "comparison_02",
+      "question": "Nature Made magnesium vs Pure Encapsulations magnesium",
+      "intent": "comparison",
+      "status": "ok",
+      "answer_length": 1931,
+      "line_count": 55,
+      "intro": "Both Nature Made and Pure Encapsulations are highly regarded brands, but they represent different approaches to magnesium supplementation with significant differences in form, purity, and pricing:",
+      "estimated_product_count": 10,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "malate"
+      ],
+      "brands": [
+        "nature made"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 7,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Which form is gentlest on stomach?",
+        "Best value per mg absorbed?",
+        "Compare citrate vs glycinate effects"
+      ],
+      "product_like_lines": [
+        "Both Nature Made and Pure Encapsulations are highly regarded brands, but they represent different approaches to magnesium supplementation with significant differences in form, purity, and pricing:",
+        "Uses chelated magnesium glycinate - the most bioavailable form with 3-4x better absorption than oxide",
+        "Nature Made offers reliable, budget-friendly options:",
+        "Uses magnesium oxide (lowest absorption) and magnesium citrate (moderate absorption)",
+        "May cause digestive upset due to oxide form's laxative properties",
+        "Pure Encapsulations Glycinate 90C",
+        "Pure Encapsulations Glycinate 180C",
+        "Pure Encapsulations Citrate/Malate",
+        "Verdict: Pure Encapsulations offers superior bioavailability, purity, and gentleness at a premium price (₹50-100 per serving), whilst Nature Made provides affordable, USP-verified options at ₹6-28 per serving but with lower absorption rates.",
+        "Choose Pure Encapsulations if absorption efficiency and purity are priorities; choose Nature Made for reliable, budget-conscious supplementation."
+      ],
+      "catalog_overlap": {
+        "count": 30,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.75
+          },
+          {
+            "asin": "B0C2SLBPRK",
+            "title": "Magnesium Complex 500mg, 300 Capsules | 10-in-1 Magnesium Glycinate, Citrate, Malate & More | Chelated Form for Easy Absorption | Non-GMO",
+            "score": 0.667
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.625
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "comparison_03",
+      "question": "Qunol magnesium vs Doctor's Best magnesium",
+      "intent": "comparison",
+      "status": "ok",
+      "answer_length": 873,
+      "line_count": 27,
+      "intro": "Unfortunately, Qunol magnesium supplements are not readily available on Amazon India. However, here's how Doctor's Best compares to similar high-quality magnesium supplements available in India:",
+      "estimated_product_count": 4,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "doctor's best"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 2,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Unfortunately, Qunol magnesium supplements are not readily available on Amazon India. However, here's how Doctor's Best compares to similar high-quality magnesium supplements available in India:",
+        "Doctor's Best stands out for premium absorption and pharmaceutical-grade quality:",
+        "Uses 100% chelated magnesium glycinate lysinate with patented Albion TRAACS technology",
+        "Chelated Glycinate/Lysinate"
+      ],
+      "catalog_overlap": {
+        "count": 13,
+        "matches": [
+          {
+            "asin": "B0DBMX2YPV",
+            "title": "Qunol Magnesium Glycinate 300mg, 100% Glycinate Chelated Magnesium Supplement, 90ct Tablets",
+            "score": 0.75
+          },
+          {
+            "asin": "B0DNV31VXS",
+            "title": "Qunol Magnesium Glycinate 300mg, 100% Glycinate Chelated Magnesium Supplement, 150ct Tablets",
+            "score": 0.75
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.667
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "comparison_04",
+      "question": "magnesium glycinate vs citrate",
+      "intent": "comparison",
+      "status": "ok",
+      "answer_length": 1801,
+      "line_count": 55,
+      "intro": "Magnesium glycinate and citrate are both superior to oxide, but each offers distinct benefits depending on your primary health goals:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide"
+      ],
+      "brands": [
+        "now"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 4,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "Best timing for each form?",
+        "Can I take both together?",
+        "Which helps most with sleep?"
+      ],
+      "product_like_lines": [
+        "Magnesium glycinate and citrate are both superior to oxide, but each offers distinct benefits depending on your primary health goals:",
+        "Magnesium Glycinate - The Gentle Powerhouse:",
+        "Magnesium Citrate - The Dual-Action Choice:",
+        "Absorption: 60-70% bioavailability - significantly better than oxide but lower than glycinate",
+        "Choose glycinate if: You prioritise sleep quality, have a sensitive stomach, or take magnesium primarily for relaxation and stress relief.",
+        "Choose citrate if: You need digestive support, prefer morning supplementation, or want an affordable option with good absorption for general health maintenance."
+      ],
+      "catalog_overlap": {
+        "count": 44,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.714
+          },
+          {
+            "asin": "B0DQ2VCWD5",
+            "title": "Organics Ocean Real Magnesium Citrate - High Absorption Magnesium Supplement - Chelated Magnesium to Support Energy, Relaxation, and Regularity",
+            "score": 0.692
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.643
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "comparison_05",
+      "question": "magnesium oxide vs glycinate",
+      "intent": "comparison",
+      "status": "ok",
+      "answer_length": 1160,
+      "line_count": 29,
+      "intro": "Magnesium oxide and glycinate represent two very different approaches to magnesium supplementation, with significant differences in absorption, digestive tolerance, and effectiveness:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate",
+        "oxide"
+      ],
+      "brands": [],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 2,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": false,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Magnesium oxide and glycinate represent two very different approaches to magnesium supplementation, with significant differences in absorption, digestive tolerance, and effectiveness:",
+        "Magnesium Glycinate - The Superior Choice:",
+        "Magnesium Oxide - The Basic Option:"
+      ],
+      "catalog_overlap": {
+        "count": 44,
+        "matches": [
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.786
+          },
+          {
+            "asin": "B0B4PRL1SK",
+            "title": "tnvitamins Magnesium Glycinate 300mg, 90 Capsules | High Absorption Chelated Magnesium for Sleep, Calm & Muscle Support* | Non-GMO, Gentle, Non-Laxative | TNVitamins",
+            "score": 0.714
+          },
+          {
+            "asin": "B0DZS2QSH9",
+            "title": "NatureWise Magnesium Glycinate 625 mg - High Absorption Chelated Magnesium Glycinate for Sleep, Relaxation, Muscle & Bones* - Gentle on Stomach, Vegan, Non-GMO - 30 Capsules[30-Day Supply]",
+            "score": 0.667
+          },
+          {
+            "asin": "B0CWM5K6W6",
+            "title": "Magnesium Glycinate 500mg | High Absorption | Sleep, Muscle, Bone, Heart Health & Relaxation Support for Women & Men | Chelated Mag Glycinate | Magnesium Supplement | Vegan & Non-GMO | 120 Capsules",
+            "score": 0.647
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.632
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "constraints_01",
+      "question": "best vegan magnesium supplement",
+      "intent": "constraints",
+      "status": "ok",
+      "answer_length": 2583,
+      "line_count": 104,
+      "intro": "Here are the best vegan magnesium supplements available, featuring high-absorption forms and plant-based formulations:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "malate"
+      ],
+      "brands": [
+        "tata 1mg",
+        "healthyhey",
+        "doctor's best",
+        "yourhappylife",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 7,
+        "review_counts": 7,
+        "bought_past_month": 6,
+        "prices": 22,
+        "mrp": 7
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Doctor's Best High Absorption Magnesium Glycinate Lysinate, 100% Chelated, Non-GMO, Vegan, Gluten Free, Soy Free, 200 Grams",
+        "Doctor's Best powder with 100% chelated magnesium glycinate lysinate for maximum absorption",
+        "Doctor's Best, High Absorption Magnesium, 100% Chelated, 240 Tablets",
+        "Doctor's Best tablets with patented Albion chelation technology, highly rated by customers",
+        "Pure Encapsulations Pure Encapsulations Magnesium (Glycinate) 180 Caps",
+        "Pure Encapsulations premium glycinate formula, hypoallergenic and third-party tested",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "HealthyHey glycinate capsules offering 22% elemental magnesium with high absorption",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+        "Carbamide Forte chelated glycinate providing 440mg elemental magnesium per serving"
+      ],
+      "catalog_overlap": {
+        "count": 120,
+        "matches": [
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B000BD0RT0",
+            "title": "Doctor's Best High Absorption Magnesium Glycinate Lysinate Supplement for Sleep Support - Chelated Magnesium Tablets for Women & Men, 200mg per Serving, Supports Calm & Relaxation, Vegan - 240 Count",
+            "score": 0.8
+          },
+          {
+            "asin": "B00151G8L8",
+            "title": "Doctor's Best High Absorption Magnesium Glycinate Lysinate Supplement for Sleep Support - Chelated Magnesium Tablets for Women & Men, 200mg per Serving, Supports Calm & Relaxation, Vegan - 120 Count",
+            "score": 0.8
+          },
+          {
+            "asin": "B0B1CHKM4S",
+            "title": "Luma Nutrition Magnesium Glycinate 1000mg - Support Stress, Sleep, Nerve & Muscle Health - 500mg Pure Magnesium Supplement Capsules - Chelated for High Absorption - 60 Veggie Capsules",
+            "score": 0.789
+          },
+          {
+            "asin": "B0DW5MW29K",
+            "title": "Magnesium Glycinate 1000mg Capsules – Chelated High Absorption Magnesium to Support Relaxation, Stress Relief & Muscle Comfort – Vegan, Non-GMO – 120 Capsules*",
+            "score": 0.786
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "constraints_02",
+      "question": "best non GMO magnesium supplement",
+      "intent": "constraints",
+      "status": "ok",
+      "answer_length": 2881,
+      "line_count": 102,
+      "intro": "Here are the top non-GMO magnesium supplements that prioritise purity and clean formulations:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "doctor's best",
+        "vlado",
+        "hk vitals",
+        "zeroharm"
+      ],
+      "signals": {
+        "ratings": 6,
+        "review_counts": 6,
+        "bought_past_month": 6,
+        "prices": 20,
+        "mrp": 6
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [
+        "Compare glycinate vs citrate forms"
+      ],
+      "product_like_lines": [
+        "Pure Encapsulations Pure Encapsulations Magnesium (Glycinate) 180 Caps",
+        "Doctor's Best, High Absorption Magnesium, 100% Chelated, 240 Tablets",
+        "Doctor's Best chelated form with Albion minerals for superior absorption",
+        "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+        "ZEROHARM nano technology formula with added Moringa extract",
+        "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+        "HK Vitals 100% unbuffered glycinate with no magnesium oxide fillers",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "HealthyHey high absorption glycinate with vegetarian capsules",
+        "Vlado’s Himalayan Organics Magnesium Citrate + Glycinate + Oxide Complex 1660 mg - Triple Magnesium Complex Supplement For Men And Women I Clinically Proven tablets For Sleep, Cramps, Recovery, Nerve & Muscle Function - 120 Vegetarian Tablets"
+      ],
+      "catalog_overlap": {
+        "count": 122,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0CTJ5K5GQ",
+            "title": "Organics Ocean Pure Magnesium Glycinate with Zinc - Maximum Strength Chelated Magnesium Supplement for Women and Men for Muscle Cramps and Sleep Support - 90 Capsule",
+            "score": 0.824
+          },
+          {
+            "asin": "B084TQZ2WQ",
+            "title": "Magnesium Glycinate 400mg | 200 Tablets | High Absorption Mag Supplements for Sleep, Leg Cramps, Heart, Muscle, Calm | Non Buffered Bisglycinate, Extra Strength for Women and Men, Tablets Not Capsules",
+            "score": 0.778
+          },
+          {
+            "asin": "B08776VBQ2",
+            "title": "Horbaach Magnesium Glycinate 1330mg | 250 Capsules | Buffered with Chelated Minerals | 240 mg per Serving | Non-GMO, Gluten Free Supplement",
+            "score": 0.769
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "constraints_03",
+      "question": "best gluten free magnesium supplement",
+      "intent": "constraints",
+      "status": "ok",
+      "answer_length": 2440,
+      "line_count": 93,
+      "intro": "Here are the top gluten-free magnesium supplements with certified clean formulations for those with celiac disease or gluten sensitivity:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "citrate",
+        "oxide",
+        "malate",
+        "threonate",
+        "complex"
+      ],
+      "brands": [
+        "healthyhey",
+        "doctor's best"
+      ],
+      "signals": {
+        "ratings": 6,
+        "review_counts": 5,
+        "bought_past_month": 5,
+        "prices": 18,
+        "mrp": 6
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Pure Encapsulations Pure Encapsulations Magnesium (Glycinate) 180 Caps",
+        "Pure Encapsulations gold standard - hypoallergenic glycinate with verified gluten-free testing",
+        "Doctor's Best, High Absorption Magnesium, 100% Chelated, 240 Tablets",
+        "Doctor's Best chelated magnesium with Albion minerals - certified gluten-free and allergen-tested",
+        "STAY ALIVE Magnesium L-Threonate Supplement w/Citrate, Malate & Glycinate, 120 Chelated Pills, High Absorption Elemental Magnesium for Women and Man, Extra Strength Complex Capsules, Non-GMO & Gluten Free",
+        "StayAlive 4-in-1 complex combining L-threonate, glycinate, citrate and malate forms",
+        "NutritJet Magnesium Glycinate Citrate Malate Complex | Max Absorption, Support Heart, Sleep, Muscle Health, Non-GMO & Gluten Free | 1750mg - For Men & Women 120 Tablets",
+        "NutritJet triple complex with 1750mg potency - certified non-GMO and gluten-free",
+        "Simply Earth Magnesium Complex supplements - 120 Veg Tablets with Magnesium Glycinate; Citrate; Oxide & added Zinc - Promotes Healthy Bones; Supports Nerve & Muscle Function",
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules"
+      ],
+      "catalog_overlap": {
+        "count": 139,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CKGDP313",
+            "title": "Qunol Magnesium Capsules 420mg, 100% DV, High Absorption Magnesium Supplement, Extra Strength, Bone and Muscle Health Supplement, 180 Count",
+            "score": 0.846
+          },
+          {
+            "asin": "B09DM4YQJM",
+            "title": "Nutricost Magnesium Complex Extra Strength 500mg, 240 Capsules - Magnesium Oxide, Citrate, and Glycinate - Gluten Free and Non-GMO",
+            "score": 0.833
+          },
+          {
+            "asin": "B0C2SLBPRK",
+            "title": "Magnesium Complex 500mg, 300 Capsules | 10-in-1 Magnesium Glycinate, Citrate, Malate & More | Chelated Form for Easy Absorption | Non-GMO",
+            "score": 0.833
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "constraints_04",
+      "question": "best magnesium without artificial sweeteners",
+      "intent": "constraints",
+      "status": "ok",
+      "answer_length": 2874,
+      "line_count": 103,
+      "intro": "Here are the best magnesium supplements that are completely free from artificial sweeteners and additives:",
+      "estimated_product_count": 6,
+      "forms": [
+        "glycinate",
+        "bisglycinate",
+        "citrate"
+      ],
+      "brands": [
+        "healthyhey",
+        "doctor's best",
+        "carbamide forte"
+      ],
+      "signals": {
+        "ratings": 6,
+        "review_counts": 6,
+        "bought_past_month": 5,
+        "prices": 18,
+        "mrp": 6
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [
+        "Compare glycinate vs citrate purity"
+      ],
+      "product_like_lines": [
+        "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+        "Pure glycinate formula with no artificial dyes, flavours, or sweeteners - just clean magnesium",
+        "Doctor's Best, High Absorption Magnesium, 100% Chelated, 240 Tablets",
+        "Doctor's Best chelated magnesium with Albion minerals - pharmaceutical grade purity",
+        "Trexgenics MegaMAG 785mg Magnesium Bisglycinate - Most Bioavailable Magnesium for Sleep, Muscle, Bone & Heart Support (60 Veg. Capsules) (Pack of 1)",
+        "Trexgenics bisglycinate - single ingredient formula without any artificial additives",
+        "Zenith Nutrition Magnesium Citrate 330mg – 60 Veg capsules | Nutritive Support for Healthy Heart, Muscle, Nerve & Circulatory Function",
+        "Zenith magnesium citrate - free from artificial flavours, colours, and sweeteners",
+        "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+        "Carbamide Forte chelated glycinate - no artificial additives or sweeteners"
+      ],
+      "catalog_overlap": {
+        "count": 143,
+        "matches": [
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 1.0
+          },
+          {
+            "asin": "B0CCVWW85M",
+            "title": "Magnesium Glycinate 400mg | High Absorption Formula for Sleep, Calm, Muscle Relaxation, Heart, Bone & Nerve Support for Women & Men | Chelated Magnesium Glycinate Supplement | 120 Ct (2 Month Supply)",
+            "score": 0.842
+          },
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.833
+          },
+          {
+            "asin": "B0BB4MP7WF",
+            "title": "Magnesium Citrate 1000mg Per Serving - Max Absorption Magnesium Powder Capsules for Muscle, Nerve, Bone and Heart Health Support, High Absorption Citrate Complex, Gluten Free, Non-GMO - 240 Capsules",
+            "score": 0.824
+          },
+          {
+            "asin": "B08C21DD3G",
+            "title": "BulkSupplements.com Magnesium Citrate Capsules - Magnesium Supplement, Magnesium Citrate 400mg - Gluten Free, 4 Capsules per Serving, 360 Count (Pack of 1)",
+            "score": 0.818
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "constraints_05",
+      "question": "best magnesium supplement with third party testing",
+      "intent": "constraints",
+      "status": "ok",
+      "answer_length": 1362,
+      "line_count": 57,
+      "intro": "Here are the top magnesium supplements that prioritise third-party testing for purity and potency verification:",
+      "estimated_product_count": 3,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "tata 1mg",
+        "doctor's best"
+      ],
+      "signals": {
+        "ratings": 4,
+        "review_counts": 4,
+        "bought_past_month": 3,
+        "prices": 13,
+        "mrp": 4
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": false,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": true,
+        "has_more_details": true,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Pure Encapsulations Pure Encapsulations Magnesium (Glycinate) 180 Caps",
+        "Pure Encapsulations Magnesium (Glycinate) 90C",
+        "Pure Encapsulations glycinate - USP grade testing with pharmaceutical-level quality standards",
+        "Doctor's Best, High Absorption Magnesium, 100% Chelated, 240 Tablets",
+        "Doctor's Best chelated magnesium - patented Albion minerals with independent lab verification",
+        "Tata 1mg Magnesium Glycinate Tablets |2000mg | High Absorption Chelated form for Muscle Recovery, Sleep & Nerve Health | 2000mg Per Serving – 60 Veg Tablets"
+      ],
+      "catalog_overlap": {
+        "count": 49,
+        "matches": [
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.667
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.625
+          },
+          {
+            "asin": "B09L96GQQJ",
+            "title": "New Chapter Magnesium + Ashwagandha Supplement, 325 mg with Magnesium Glycinate for Muscle Relaxation & Recovery, Heart, Nerve & Bone Health, 2.5X Absorption, Non-GMO - 60 ct (2 Month Supply)",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "safety_01",
+      "question": "can seniors take magnesium every day",
+      "intent": "safety",
+      "status": "ok",
+      "answer_length": 1294,
+      "line_count": 28,
+      "intro": "I can't provide professional medical advice, so seniors should consult their doctor before starting any supplement regimen, especially with magnesium.",
+      "estimated_product_count": 1,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "healthyhey"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 0,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": true,
+        "medication": true,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": true,
+        "has_followups": false
+      },
+      "followups": [
+        "Dosage guidelines by age"
+      ],
+      "product_like_lines": [
+        "Better Absorption: The glycinate forms like HealthyHey Magnesium Glycinate are gentler on the digestive system"
+      ],
+      "catalog_overlap": {
+        "count": 34,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CVZ6QFBZ",
+            "title": "Magnesium Glycinate 400mg per Serving – High Absorption – Gentle on Stomach – Supports Sleep, Relaxation, Muscle, Bone & Immune Health – Non-GMO, Vegan, 180 Capsules",
+            "score": 0.588
+          },
+          {
+            "asin": "B0CWM5K6W6",
+            "title": "Magnesium Glycinate 500mg | High Absorption | Sleep, Muscle, Bone, Heart Health & Relaxation Support for Women & Men | Chelated Mag Glycinate | Magnesium Supplement | Vegan & Non-GMO | 120 Capsules",
+            "score": 0.588
+          },
+          {
+            "asin": "B0DGYJNBV4",
+            "title": "Magnesium Glycinate 1000mg Per Serving - Chelated Magnesium for Bone, Muscle, Nerves & Heart Health Support - Ultra Absorption - Natures Sleep Support, Best Mag Supplement Pill - 60 Capsules",
+            "score": 0.579
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "safety_02",
+      "question": "which magnesium should I avoid with kidney problems",
+      "intent": "safety",
+      "status": "ok",
+      "answer_length": 1392,
+      "line_count": 36,
+      "intro": "I can't provide professional medical advice, so please consult your nephrologist or healthcare provider immediately before taking any magnesium supplement with kidney problems.",
+      "estimated_product_count": 2,
+      "forms": [
+        "glycinate",
+        "oxide"
+      ],
+      "brands": [
+        "healthyhey"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 0,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": true,
+        "medication": false,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Magnesium Oxide: Poor absorption means more stays in kidneys",
+        "Lower-dose Glycinate: Like HealthyHey Magnesium Glycinate but at reduced doses"
+      ],
+      "catalog_overlap": {
+        "count": 17,
+        "matches": [
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B07WS2TFP1",
+            "title": "Magnesium Complex 500mg, 240 Veggie Capsules – 10-in-1 Glycinate, Citrate, Malate, Oxide, & More – 100% Chelated for Easy Absorption – Essential Mineral Supplement – Non-GMO",
+            "score": 0.562
+          },
+          {
+            "asin": "B0BKR735X8",
+            "title": "Deal Supplement Magnesium Glycinate 500mg, 240 Veggie Capsules | 100% Chelated for Easy Absorption | Essential Mineral Supplement | Non-GMO, Gluten-Free",
+            "score": 0.5
+          },
+          {
+            "asin": "B0BWZ14SXS",
+            "title": "Nature's Bounty Calm Magnesium Glycinate Supplement - High Absorption Magnesium for Relaxed Mood, Heart & Bone Health, 90 Capsules",
+            "score": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "safety_03",
+      "question": "can magnesium interact with blood pressure medicine",
+      "intent": "safety",
+      "status": "ok",
+      "answer_length": 1476,
+      "line_count": 39,
+      "intro": "I can't provide professional medical advice, so always consult your doctor before combining magnesium with blood pressure medications.",
+      "estimated_product_count": 1,
+      "forms": [
+        "glycinate"
+      ],
+      "brands": [
+        "healthyhey"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 0,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": false,
+        "medication": true,
+        "dosage": false,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [],
+      "product_like_lines": [
+        "Gentle Forms: Chelated options like HealthyHey Magnesium Glycinate may be less likely to cause digestive issues"
+      ],
+      "catalog_overlap": {
+        "count": 8,
+        "matches": [
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.667
+          },
+          {
+            "asin": "B0CV2RSRFX",
+            "title": "Nutricost Magnesium Glycinate Capsules (180 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B0CV2SXX5M",
+            "title": "Nutricost Magnesium Glycinate Capsules (360 Capsules, 210 mg Per Serving) - Magnesium Glycinate Supplement for Gentle Absorption",
+            "score": 0.625
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.5
+          },
+          {
+            "asin": "B0C2SLBPRK",
+            "title": "Magnesium Complex 500mg, 300 Capsules | 10-in-1 Magnesium Glycinate, Citrate, Malate & More | Chelated Form for Easy Absorption | Non-GMO",
+            "score": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "safety_04",
+      "question": "how much magnesium is too much from supplements",
+      "intent": "safety",
+      "status": "ok",
+      "answer_length": 1505,
+      "line_count": 45,
+      "intro": "I can't provide professional medical advice, but here's general guidance on supplement dosing limits that you should discuss with your healthcare provider:",
+      "estimated_product_count": 2,
+      "forms": [
+        "glycinate",
+        "oxide"
+      ],
+      "brands": [
+        "healthyhey"
+      ],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 0,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": true,
+        "medication": true,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": false
+      },
+      "followups": [
+        "Best time to take magnesium"
+      ],
+      "product_like_lines": [
+        "Supplement-Only: Most products like HealthyHey Magnesium Glycinate provide 200-400mg per serving",
+        "Form Matters: Magnesium oxide causes digestive upset faster than glycinate"
+      ],
+      "catalog_overlap": {
+        "count": 17,
+        "matches": [
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.667
+          },
+          {
+            "asin": "B07NWMVMT1",
+            "title": "NOW Foods Supplements, Magnesium Glycinate 100 mg, Highly Absorbable Form, 180 Tablets",
+            "score": 0.625
+          },
+          {
+            "asin": "B0002VG3QC",
+            "title": "Nature Made Magnesium Oxide 250 mg, Magnesium Supplements for Men and Women, Support for Muscle, Heart, Bone and Nerve Health, 200 Tablets, 200 Day Supply",
+            "score": 0.5
+          },
+          {
+            "asin": "B00JEZQAFG",
+            "title": "NOW Foods Supplements, Magtein™ with patented form of Magnesium (Mg), Cognitive Support*, 90 Veg Capsules",
+            "score": 0.5
+          },
+          {
+            "asin": "B01CJGXMU2",
+            "title": "Nature Made Magnesium Oxide 250 mg, Magnesium Supplements for Men and Women, Support for Muscle, Heart, Bone and Nerve Health, 100 Tablets, 100 Day Supply",
+            "score": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "safety_05",
+      "question": "should I ask a doctor before taking magnesium",
+      "intent": "safety",
+      "status": "ok",
+      "answer_length": 1587,
+      "line_count": 40,
+      "intro": "Yes, consulting a doctor before taking magnesium supplements is strongly recommended, especially given the potential interactions and health considerations we've discussed.",
+      "estimated_product_count": 0,
+      "forms": [],
+      "brands": [],
+      "signals": {
+        "ratings": 0,
+        "review_counts": 0,
+        "bought_past_month": 0,
+        "prices": 0,
+        "mrp": 0
+      },
+      "safety": {
+        "doctor": true,
+        "kidney": true,
+        "medication": true,
+        "dosage": true,
+        "pregnancy": false
+      },
+      "structure": {
+        "has_intro": true,
+        "has_see_more": false,
+        "has_more_details": false,
+        "has_key_considerations": false,
+        "has_followups": true
+      },
+      "followups": [
+        "What blood tests show magnesium levels?"
+      ],
+      "product_like_lines": [],
+      "catalog_overlap": {
+        "count": 2,
+        "matches": [
+          {
+            "asin": "B0D7XY7K4T",
+            "title": "Now Supplements, Magnesium Glycinate with BioPerine, 180 Veg Capsules",
+            "score": 0.5
+          },
+          {
+            "asin": "B0DKC5TQKM",
+            "title": "Magnesium Citrate",
+            "score": 0.5
+          }
+        ]
+      }
+    }
+  ]
+}

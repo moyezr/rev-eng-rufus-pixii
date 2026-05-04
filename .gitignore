@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 data/debug/
 scripts/auth.json
+node_modules/
+.next/
+frontend/node_modules/
+frontend/.next/

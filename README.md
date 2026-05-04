@@ -83,3 +83,45 @@ Output is written incrementally to `data/rufus_answers.json`:
   "captured_at": "..."
 }
 ```
+
+## Analyze Rufus answers
+
+```bash
+python3 scripts/analyze_rufus.py
+```
+
+This writes `data/rufus_analysis.json` with answer structure, repeated brands,
+magnesium forms, shopping signals, safety mentions, and catalog overlap.
+
+## Extract Rufus-observed products
+
+```bash
+python3 scripts/extract_rufus_products.py
+```
+
+This writes `data/rufus_products.json`, a product catalog parsed from Rufus
+answers. The twin uses it together with `data/products.json`.
+
+## Ask the twin
+
+```bash
+python3 scripts/ask_twin.py "best magnesium for seniors"
+```
+
+Inspect rankings and score components:
+
+```bash
+python3 scripts/ask_twin.py "best magnesium for sleep" --json
+```
+
+The current ranker is deterministic: intent/form match, query text match,
+rating, review count, price/value, and Rufus brand priors from the analysis.
+
+## Evaluate the twin
+
+```bash
+python3 scripts/evaluate_twin.py
+```
+
+This writes `data/evals.json` with product-token overlap, form overlap, brand
+overlap, safety match, signal match, structure match, and an overall score.
