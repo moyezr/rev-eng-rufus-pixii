@@ -1,0 +1,352 @@
+[
+  {
+    "id": "audience_01",
+    "category": "magnesium_supplements",
+    "intent": "audience",
+    "question": "best magnesium for seniors",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "audience_02",
+    "category": "magnesium_supplements",
+    "intent": "audience",
+    "question": "best magnesium supplement for women over 50",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "audience_03",
+    "category": "magnesium_supplements",
+    "intent": "audience",
+    "question": "best magnesium for men over 60",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "audience_04",
+    "category": "magnesium_supplements",
+    "intent": "audience",
+    "question": "is magnesium safe for elderly people",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "audience_05",
+    "category": "magnesium_supplements",
+    "intent": "audience",
+    "question": "which magnesium is best for older adults with sensitive stomach",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "sleep_01",
+    "category": "magnesium_supplements",
+    "intent": "sleep",
+    "question": "best magnesium for sleep",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "sleep_02",
+    "category": "magnesium_supplements",
+    "intent": "sleep",
+    "question": "magnesium glycinate for sleep",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "sleep_03",
+    "category": "magnesium_supplements",
+    "intent": "sleep",
+    "question": "best magnesium supplement to take at night",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "sleep_04",
+    "category": "magnesium_supplements",
+    "intent": "sleep",
+    "question": "magnesium glycinate vs magnesium threonate for sleep",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "sleep_05",
+    "category": "magnesium_supplements",
+    "intent": "sleep",
+    "question": "which magnesium helps with relaxation before bed",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "digestion_01",
+    "category": "magnesium_supplements",
+    "intent": "digestion",
+    "question": "best magnesium for constipation",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "digestion_02",
+    "category": "magnesium_supplements",
+    "intent": "digestion",
+    "question": "magnesium citrate vs glycinate for constipation",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "digestion_03",
+    "category": "magnesium_supplements",
+    "intent": "digestion",
+    "question": "which magnesium is gentle on the stomach",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "digestion_04",
+    "category": "magnesium_supplements",
+    "intent": "digestion",
+    "question": "magnesium supplement that does not cause diarrhea",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "digestion_05",
+    "category": "magnesium_supplements",
+    "intent": "digestion",
+    "question": "best magnesium for regular bowel movements",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "muscles_01",
+    "category": "magnesium_supplements",
+    "intent": "muscles",
+    "question": "best magnesium for muscle cramps",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "muscles_02",
+    "category": "magnesium_supplements",
+    "intent": "muscles",
+    "question": "magnesium for leg cramps at night",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "muscles_03",
+    "category": "magnesium_supplements",
+    "intent": "muscles",
+    "question": "best magnesium for athletes",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "muscles_04",
+    "category": "magnesium_supplements",
+    "intent": "muscles",
+    "question": "magnesium glycinate vs malate for muscle cramps",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "muscles_05",
+    "category": "magnesium_supplements",
+    "intent": "muscles",
+    "question": "which magnesium is best after workouts",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "anxiety_stress_01",
+    "category": "magnesium_supplements",
+    "intent": "anxiety_stress",
+    "question": "best magnesium for anxiety",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "anxiety_stress_02",
+    "category": "magnesium_supplements",
+    "intent": "anxiety_stress",
+    "question": "magnesium glycinate for stress",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "anxiety_stress_03",
+    "category": "magnesium_supplements",
+    "intent": "anxiety_stress",
+    "question": "magnesium threonate vs glycinate for anxiety",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "anxiety_stress_04",
+    "category": "magnesium_supplements",
+    "intent": "anxiety_stress",
+    "question": "which magnesium is calming without making me sleepy",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "anxiety_stress_05",
+    "category": "magnesium_supplements",
+    "intent": "anxiety_stress",
+    "question": "best magnesium supplement for mood support",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "budget_01",
+    "category": "magnesium_supplements",
+    "intent": "budget",
+    "question": "best budget magnesium supplement",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "budget_02",
+    "category": "magnesium_supplements",
+    "intent": "budget",
+    "question": "best magnesium under 20 dollars",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "budget_03",
+    "category": "magnesium_supplements",
+    "intent": "budget",
+    "question": "best value magnesium glycinate",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "budget_04",
+    "category": "magnesium_supplements",
+    "intent": "budget",
+    "question": "cheap magnesium supplement with good reviews",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "budget_05",
+    "category": "magnesium_supplements",
+    "intent": "budget",
+    "question": "best high absorption magnesium for the price",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "form_factor_01",
+    "category": "magnesium_supplements",
+    "intent": "form_factor",
+    "question": "best magnesium gummies",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "form_factor_02",
+    "category": "magnesium_supplements",
+    "intent": "form_factor",
+    "question": "best magnesium capsules",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "form_factor_03",
+    "category": "magnesium_supplements",
+    "intent": "form_factor",
+    "question": "best liquid magnesium supplement",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "form_factor_04",
+    "category": "magnesium_supplements",
+    "intent": "form_factor",
+    "question": "best powder magnesium supplement",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "form_factor_05",
+    "category": "magnesium_supplements",
+    "intent": "form_factor",
+    "question": "magnesium gummies vs capsules",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "comparison_01",
+    "category": "magnesium_supplements",
+    "intent": "comparison",
+    "question": "Doctor's Best magnesium vs Nature Made magnesium",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "comparison_02",
+    "category": "magnesium_supplements",
+    "intent": "comparison",
+    "question": "Nature Made magnesium vs Pure Encapsulations magnesium",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "comparison_03",
+    "category": "magnesium_supplements",
+    "intent": "comparison",
+    "question": "Qunol magnesium vs Doctor's Best magnesium",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "comparison_04",
+    "category": "magnesium_supplements",
+    "intent": "comparison",
+    "question": "magnesium glycinate vs citrate",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "comparison_05",
+    "category": "magnesium_supplements",
+    "intent": "comparison",
+    "question": "magnesium oxide vs glycinate",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "constraints_01",
+    "category": "magnesium_supplements",
+    "intent": "constraints",
+    "question": "best vegan magnesium supplement",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "constraints_02",
+    "category": "magnesium_supplements",
+    "intent": "constraints",
+    "question": "best non GMO magnesium supplement",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "constraints_03",
+    "category": "magnesium_supplements",
+    "intent": "constraints",
+    "question": "best gluten free magnesium supplement",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "constraints_04",
+    "category": "magnesium_supplements",
+    "intent": "constraints",
+    "question": "best magnesium without artificial sweeteners",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "constraints_05",
+    "category": "magnesium_supplements",
+    "intent": "constraints",
+    "question": "best magnesium supplement with third party testing",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "safety_01",
+    "category": "magnesium_supplements",
+    "intent": "safety",
+    "question": "can seniors take magnesium every day",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "safety_02",
+    "category": "magnesium_supplements",
+    "intent": "safety",
+    "question": "which magnesium should I avoid with kidney problems",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "safety_03",
+    "category": "magnesium_supplements",
+    "intent": "safety",
+    "question": "can magnesium interact with blood pressure medicine",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "safety_04",
+    "category": "magnesium_supplements",
+    "intent": "safety",
+    "question": "how much magnesium is too much from supplements",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  },
+  {
+    "id": "safety_05",
+    "category": "magnesium_supplements",
+    "intent": "safety",
+    "question": "should I ask a doctor before taking magnesium",
+    "created_at": "2026-05-04T07:58:43.659260+00:00"
+  }
+]
