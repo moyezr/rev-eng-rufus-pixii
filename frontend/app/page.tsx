@@ -5,6 +5,7 @@ import { DefaultChatTransport } from "ai";
 import { useChat } from "@ai-sdk/react";
 import { ArrowUp, Bot, ExternalLink, Loader2, Search, ShieldCheck, Sparkles, Star } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
@@ -330,6 +331,9 @@ export default function Home() {
           <div className="hidden items-center gap-2 sm:flex">
             <Badge variant="outline">50-query benchmark</Badge>
             <Badge variant="outline">Rufus-style ranker</Badge>
+            <Button asChild size="sm">
+              <Link href="/audit">Audit listing</Link>
+            </Button>
           </div>
         </div>
       </header>
