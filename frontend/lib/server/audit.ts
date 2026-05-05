@@ -1,7 +1,7 @@
-import fs from "node:fs/promises";
-import path from "node:path";
+import analysis from "@/data/rufus_analysis.json";
+import { getEvidence } from "@/lib/server/twin";
 
-import { PROJECT_ROOT, getEvidence } from "@/lib/server/twin";
+const rufusAnalysis = analysis as any;
 
 type ListingInput = {
   targetQuery: string;
@@ -184,11 +184,7 @@ function topCompetitorPhrases(products: Array<Record<string, unknown>>) {
 }
 
 export async function auditListing(input: ListingInput) {
-  const [analysisRaw, evidence] = await Promise.all([
-    fs.readFile(path.join(PROJECT_ROOT, "data", "rufus_analysis.json"), "utf-8"),
-    getEvidence(input.targetQuery, 5),
-  ]);
-  const analysis = JSON.parse(analysisRaw);
+  const evidence = await getEvidence(input.targetQuery, 5);
   const intent = detectIntent(input.targetQuery);
   const listingText = `${input.title}\n${input.bullets}\n${input.description}`;
   const intentPhrases = Array.from(new Set([...(phraseBank[intent] || phraseBank.audience), ...topCompetitorPhrases(evidence.ranked_products)]));
@@ -243,8 +239,8 @@ export async function auditListing(input: ListingInput) {
     suggestions,
     titleRewrite,
     competitorPatterns: {
-      topForms: analysis.summary.intent_summary?.[intent]?.top_forms || analysis.summary.top_forms.slice(0, 5),
-      topBrands: analysis.summary.intent_summary?.[intent]?.top_brands || analysis.summary.top_brands.slice(0, 5),
+      topForms: rufusAnalysis.summary.intent_summary?.[intent]?.top_forms || rufusAnalysis.summary.top_forms.slice(0, 5),
+      topBrands: rufusAnalysis.summary.intent_summary?.[intent]?.top_brands || rufusAnalysis.summary.top_brands.slice(0, 5),
       rankedProducts: evidence.ranked_products.slice(0, 4),
       closestRufusQuestion: evidence.rufus.question,
       closestRufusAnswer: evidence.rufus.rufus_answer,

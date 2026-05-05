@@ -1,40 +1,25 @@
-import { spawn } from "node:child_process";
-import fs from "node:fs/promises";
-import path from "node:path";
-
-export const PROJECT_ROOT = path.resolve(process.cwd(), "..");
-const PYTHON = path.join(PROJECT_ROOT, ".venv", "bin", "python");
+import evalsData from "@/data/evals.json";
+import productsData from "@/data/products.json";
+import rufusAnalysisData from "@/data/rufus_analysis.json";
+import rufusAnswersData from "@/data/rufus_answers.json";
+import rufusProductsData from "@/data/rufus_products.json";
+import { buildTwinAnswer, loadProductCatalog, rankProducts } from "@/lib/server/twin-engine";
+import type { RankedProduct } from "@/types/twin";
 
 export type TwinContext = {
   query: string;
   answer: string;
-  ranked_products: Array<Record<string, unknown>>;
+  ranked_products: RankedProduct[];
 };
 
 export async function runTwin(query: string, limit = 5): Promise<TwinContext> {
-  return new Promise((resolve, reject) => {
-    const child = spawn(PYTHON, ["scripts/ask_twin.py", query, "--limit", String(limit), "--json"], {
-      cwd: PROJECT_ROOT,
-      env: process.env,
-    });
-    let stdout = "";
-    let stderr = "";
-
-    child.stdout.on("data", (chunk) => {
-      stdout += chunk.toString();
-    });
-    child.stderr.on("data", (chunk) => {
-      stderr += chunk.toString();
-    });
-    child.on("error", reject);
-    child.on("close", (code) => {
-      if (code === 0) {
-        resolve(JSON.parse(stdout));
-      } else {
-        reject(new Error(stderr || `ask_twin.py exited with code ${code}`));
-      }
-    });
-  });
+  const catalog = loadProductCatalog(productsData, rufusProductsData);
+  const ranked = rankProducts(query, catalog, rufusAnalysisData);
+  return {
+    query,
+    answer: buildTwinAnswer(query, ranked, limit),
+    ranked_products: ranked.slice(0, limit),
+  };
 }
 
 function normalize(text: string) {
@@ -59,12 +44,8 @@ function jaccard(left: Set<string>, right: Set<string>) {
 }
 
 export async function findClosestRufus(query: string) {
-  const [answersRaw, evalsRaw] = await Promise.all([
-    fs.readFile(path.join(PROJECT_ROOT, "data", "rufus_answers.json"), "utf-8"),
-    fs.readFile(path.join(PROJECT_ROOT, "data", "evals.json"), "utf-8"),
-  ]);
-  const answers = JSON.parse(answersRaw) as Array<Record<string, string>>;
-  const evals = JSON.parse(evalsRaw).evals as Array<Record<string, unknown>>;
+  const answers = rufusAnswersData as Array<{ query_id: string; question: string; rufus_answer: string }>;
+  const evals = (evalsData as { evals: Array<Record<string, unknown>> }).evals;
   const queryTokens = tokenSet(query);
   const match = answers
     .map((answer) => ({

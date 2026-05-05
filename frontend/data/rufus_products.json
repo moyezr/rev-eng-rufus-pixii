@@ -1,0 +1,2213 @@
+[
+  {
+    "asin": "rufus_1f5735fd0f08",
+    "title": "HealthyHey Nutrition Magnesium Glycinate Supplement High Absorption for Sleep, Cramps, & Nerves Health -120 Vegetable Capsules",
+    "url": "https://www.amazon.in/HealthyHey-Nutrition-Magnesium-Glycinate-Absorption/dp/B0FRGDVSC5",
+    "source": "rufus",
+    "raw_price": "₹721.00",
+    "price_amount": 721.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 8000,
+    "rufus_reason": "High-absorption chelated magnesium with 121mg elemental magnesium per capsule, gentle on stomach",
+    "rufus_query_ids": [
+      "audience_02",
+      "audience_03",
+      "audience_05",
+      "constraints_01",
+      "constraints_02",
+      "constraints_03",
+      "form_factor_02",
+      "muscles_01",
+      "sleep_01",
+      "sleep_02",
+      "sleep_03",
+      "sleep_04",
+      "sleep_05"
+    ],
+    "rufus_intents": [
+      "audience",
+      "constraints",
+      "form_factor",
+      "muscles",
+      "sleep"
+    ],
+    "source_query": "best gluten free magnesium supplement | best magnesium capsules | best magnesium for men over 60 | best magnesium for muscle cramps | best magnesium for sleep | best magnesium supplement for women over 50 | best magnesium supplement to take at night | best non GMO magnesium supplement | best vegan magnesium supplement | magnesium glycinate for sleep | magnesium glycinate vs magnesium threonate for sleep | which magnesium helps with relaxation before bed | which magnesium is best for older adults with sensitive stomach",
+    "rufus_mention_count": 13,
+    "image_url": "https://m.media-amazon.com/images/I/413eYZ+zFZL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_525be9b04fc9",
+    "title": "ZEROHARM Magnesium Glycinate with Moringa - High Absorption Nano Magnesium Supplement for Sleep, Stress Relief & Muscle Relaxation - 120 Veg Capsules - Plant-Based High Strength 1360mg for Men & Women",
+    "url": "https://www.amazon.in/ZeroHarm-Magnesium-Glycinate-Capsules-Supplements/dp/B0DJ8J3VN7",
+    "source": "rufus",
+    "raw_price": "₹749.00",
+    "price_amount": 749.0,
+    "price_currency": "INR",
+    "rating": 4.5,
+    "review_count": 574,
+    "bought_past_month": 700,
+    "rufus_reason": "Advanced nano-technology formula with Moringa extract for enhanced cardiovascular and muscle support",
+    "rufus_query_ids": [
+      "audience_03",
+      "budget_05",
+      "constraints_02",
+      "form_factor_02",
+      "sleep_01",
+      "sleep_02",
+      "sleep_03",
+      "sleep_05"
+    ],
+    "rufus_intents": [
+      "audience",
+      "budget",
+      "constraints",
+      "form_factor",
+      "sleep"
+    ],
+    "source_query": "best high absorption magnesium for the price | best magnesium capsules | best magnesium for men over 60 | best magnesium for sleep | best magnesium supplement to take at night | best non GMO magnesium supplement | magnesium glycinate for sleep | which magnesium helps with relaxation before bed",
+    "rufus_mention_count": 8,
+    "image_url": "https://m.media-amazon.com/images/I/41KVF2zxhuL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_79523b649d20",
+    "title": "hk vitals 100% Magnesium Glycinate (1880mg) 120 Tablets | For Better Sleep Quality & Muscle Recovery",
+    "url": "https://www.amazon.in/HealthKart-Magnesium-Glycinate-Tablets-Recovery/dp/B0DG2WYBZL",
+    "source": "rufus",
+    "raw_price": "₹749.00",
+    "price_amount": 749.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 763,
+    "bought_past_month": 2000,
+    "rufus_reason": "100% unbuffered magnesium glycinate with 220mg elemental magnesium for sleep and recovery",
+    "rufus_query_ids": [
+      "audience_02",
+      "audience_03",
+      "audience_05",
+      "constraints_02",
+      "sleep_01",
+      "sleep_03",
+      "sleep_04",
+      "sleep_05"
+    ],
+    "rufus_intents": [
+      "audience",
+      "constraints",
+      "sleep"
+    ],
+    "source_query": "best magnesium for men over 60 | best magnesium for sleep | best magnesium supplement for women over 50 | best magnesium supplement to take at night | best non GMO magnesium supplement | magnesium glycinate vs magnesium threonate for sleep | which magnesium helps with relaxation before bed | which magnesium is best for older adults with sensitive stomach",
+    "rufus_mention_count": 8,
+    "image_url": "https://m.media-amazon.com/images/I/414rrCXihLL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_a1b8d31a091a",
+    "title": "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 120 Veg Tablets",
+    "url": "https://www.amazon.in/Carbamide-Forte-Magnesium-Glycinate-Supplement/dp/B08CZ916RD",
+    "source": "rufus",
+    "raw_price": "₹649.00",
+    "price_amount": 649.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 5612,
+    "bought_past_month": 10000,
+    "rufus_reason": "High-potency magnesium glycinate with excellent absorption and minimal digestive upset",
+    "rufus_query_ids": [
+      "audience_01",
+      "constraints_01",
+      "constraints_04",
+      "digestion_04",
+      "muscles_01",
+      "muscles_04"
+    ],
+    "rufus_intents": [
+      "audience",
+      "constraints",
+      "digestion",
+      "muscles"
+    ],
+    "source_query": "best magnesium for muscle cramps | best magnesium for seniors | best magnesium without artificial sweeteners | best vegan magnesium supplement | magnesium glycinate vs malate for muscle cramps | magnesium supplement that does not cause diarrhea",
+    "rufus_mention_count": 6,
+    "image_url": "https://m.media-amazon.com/images/I/41m0imIEeSL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_1ccf18628d4b",
+    "title": "Doctor's Best, High Absorption Magnesium, 100% Chelated, 240 Tablets",
+    "url": "https://www.amazon.in/Doctors-Best-Absorption-Magnesium-Chelated/dp/B000BD0RT0",
+    "source": "rufus",
+    "raw_price": "₹3,455.00",
+    "price_amount": 3455.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 62908,
+    "bought_past_month": 400,
+    "rufus_reason": "Doctor's Best high absorption formula - 100% chelated and fully reacted for maximum gentleness and bioavailability",
+    "rufus_query_ids": [
+      "audience_05",
+      "constraints_01",
+      "constraints_02",
+      "constraints_03",
+      "constraints_04",
+      "constraints_05"
+    ],
+    "rufus_intents": [
+      "audience",
+      "constraints"
+    ],
+    "source_query": "best gluten free magnesium supplement | best magnesium supplement with third party testing | best magnesium without artificial sweeteners | best non GMO magnesium supplement | best vegan magnesium supplement | which magnesium is best for older adults with sensitive stomach",
+    "rufus_mention_count": 6,
+    "image_url": "https://m.media-amazon.com/images/I/41qGJ-V5QrL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_9ef3095c2e37",
+    "title": "Nutrabud Magnesium Glycinate Supplement - 120 Vegetable Capsules - 550mg for Men, Women | High Absorption Chelated Form for Healthy Muscles, Nerves & Better Sleep (120 Count (Pack of 1))",
+    "url": "https://www.amazon.in/Nutrabud-Magnesium-Glycinate-Supplement-Absorption/dp/B0CTH4R7BS",
+    "source": "rufus",
+    "raw_price": "₹399.00",
+    "price_amount": 399.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 212,
+    "bought_past_month": 200,
+    "rufus_reason": "High-potency 550mg formula specifically designed for muscle and nerve health with excellent bioavailability",
+    "rufus_query_ids": [
+      "anxiety_stress_01",
+      "anxiety_stress_02",
+      "anxiety_stress_03",
+      "audience_03",
+      "budget_03"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "audience",
+      "budget"
+    ],
+    "source_query": "best magnesium for anxiety | best magnesium for men over 60 | best value magnesium glycinate | magnesium glycinate for stress | magnesium threonate vs glycinate for anxiety",
+    "rufus_mention_count": 5,
+    "image_url": "https://m.media-amazon.com/images/I/41kWnyUTsyL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_5ca072c643d6",
+    "title": "Tata 1mg Magnesium Glycinate Tablets |2000mg | High Absorption Chelated form for Muscle Recovery, Sleep & Nerve Health | 2000mg Per Serving – 60 Veg Tablets",
+    "url": "https://www.amazon.in/Magnesium-Glycinate-Absorption-Chelated-Recovery/dp/B0DWMQDYSZ",
+    "source": "rufus",
+    "raw_price": "₹398.00",
+    "price_amount": 398.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 2146,
+    "bought_past_month": 7000,
+    "rufus_reason": "I can't help with this type of request.",
+    "rufus_query_ids": [
+      "budget_02",
+      "budget_03",
+      "constraints_01",
+      "constraints_05",
+      "form_factor_02"
+    ],
+    "rufus_intents": [
+      "budget",
+      "constraints",
+      "form_factor"
+    ],
+    "source_query": "best magnesium capsules | best magnesium supplement with third party testing | best magnesium under 20 dollars | best value magnesium glycinate | best vegan magnesium supplement",
+    "rufus_mention_count": 5,
+    "image_url": "https://m.media-amazon.com/images/I/41q7Tpfb6kL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_c7039667d4d2",
+    "title": "Tata 1mg Women's Magnesium Glycinate Advanced–High Absorption Tablets for Muscle Recovery & Sleep | 60 Veg Tablets",
+    "url": "https://www.amazon.in/Magnesium-Glycinate-Advanced-High-Absorption-Recovery/dp/B0G2Y9DN9V",
+    "source": "rufus",
+    "raw_price": "₹385.00",
+    "price_amount": 385.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 2146,
+    "bought_past_month": 1000,
+    "rufus_reason": "Specifically formulated for women with advanced magnesium glycinate for superior absorption and muscle recovery",
+    "rufus_query_ids": [
+      "audience_02",
+      "sleep_01",
+      "sleep_02",
+      "sleep_03",
+      "sleep_05"
+    ],
+    "rufus_intents": [
+      "audience",
+      "sleep"
+    ],
+    "source_query": "best magnesium for sleep | best magnesium supplement for women over 50 | best magnesium supplement to take at night | magnesium glycinate for sleep | which magnesium helps with relaxation before bed",
+    "rufus_mention_count": 5,
+    "image_url": "https://m.media-amazon.com/images/I/41pG1JxkmtL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_2f4959272816",
+    "title": "1MG Tata Chelated Magnesium Plus Tablets with Zinc & Vitamin B6-60 Tablets | High Absorption Magnesium Supplement for Women & Men | Supports Nervous System, Muscle Recovery & Immunity",
+    "url": "https://www.amazon.in/YourHappyLife-Magnesium-Complex-1148-Time-Release/dp/B0F7Y53Y3S",
+    "source": "rufus",
+    "raw_price": "₹280.00",
+    "price_amount": 280.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 1152,
+    "bought_past_month": 1000,
+    "rufus_reason": "Chelated formula with 368mg elemental magnesium plus zinc and vitamin B6 for enhanced absorption",
+    "rufus_query_ids": [
+      "audience_02",
+      "audience_03",
+      "audience_05",
+      "budget_01"
+    ],
+    "rufus_intents": [
+      "audience",
+      "budget"
+    ],
+    "source_query": "best budget magnesium supplement | best magnesium for men over 60 | best magnesium supplement for women over 50 | which magnesium is best for older adults with sensitive stomach",
+    "rufus_mention_count": 4,
+    "image_url": "https://m.media-amazon.com/images/I/41Jnv-3s3tL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_a84d80885d01",
+    "title": "Arth Chelated Magnesium Bisglycinate Supplement | With Vitamin D2 & B6 | High Absorption 1000mg Magnesium Bisglycinate complex for Muscle Recovery, Relaxation & Better Sleep | Stress & Anxiety Support | 30 Veg Tablets | For Men & Women",
+    "url": "https://www.amazon.in/Support-Magnesium-Glycinate-Supplement-Improves/dp/B0DKNHTFX3",
+    "source": "rufus",
+    "raw_price": "₹248.00",
+    "price_amount": 248.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 215,
+    "bought_past_month": 600,
+    "rufus_reason": "Balanced mood support with B6 and D2 specifically designed for stress and emotional balance",
+    "rufus_query_ids": [
+      "anxiety_stress_01",
+      "anxiety_stress_02",
+      "anxiety_stress_03",
+      "budget_01"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "budget"
+    ],
+    "source_query": "best budget magnesium supplement | best magnesium for anxiety | magnesium glycinate for stress | magnesium threonate vs glycinate for anxiety",
+    "rufus_mention_count": 4,
+    "image_url": "https://m.media-amazon.com/images/I/41CTWjjJPlL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_2d34b0afcf58",
+    "title": "Beautywise TriTab Magnesium Complex | 6-in-1 High-Absorption Magnesium (Aquamin, Lipoza Bisglycinate) 355 mg & Co-Actives | Smart Timed-Release for Sleep, Muscle Recovery & Nerve Health | 30 Capsules",
+    "url": "https://www.amazon.in/Beautywise-High-Absorption-Bisglycinate-Co-Actives-Timed-Release/dp/B0GCMDN19K",
+    "source": "rufus",
+    "raw_price": "₹675.00",
+    "price_amount": 675.0,
+    "price_currency": "INR",
+    "rating": 4.9,
+    "review_count": 68,
+    "bought_past_month": 100,
+    "rufus_reason": "Revolutionary smart magnesium with 6-in-1 formula and timed-release technology - clinically proven to reduce muscle cramp duration by 72%",
+    "rufus_query_ids": [
+      "anxiety_stress_01",
+      "anxiety_stress_02",
+      "budget_05",
+      "muscles_05"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "budget",
+      "muscles"
+    ],
+    "source_query": "best high absorption magnesium for the price | best magnesium for anxiety | magnesium glycinate for stress | which magnesium is best after workouts",
+    "rufus_mention_count": 4,
+    "image_url": "https://m.media-amazon.com/images/I/414NaL3BfAL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_0e3ce6a6d6b7",
+    "title": "HealthyHey Nutrition Magnesium Glycinate High Absorption for Sleep, Cramps, & Nerves Health -30 Vegetable Capsules",
+    "url": "https://www.amazon.in/HealthyHey-Nutrition-Absorption-Magnesium-Glycinate/dp/B079WWK7WJ",
+    "source": "rufus",
+    "raw_price": "₹369.00",
+    "price_amount": 369.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 1000,
+    "rufus_reason": "Non-buffered formula with 121mg elemental magnesium - specifically designed for sensitive stomachs",
+    "rufus_query_ids": [
+      "anxiety_stress_05",
+      "budget_03",
+      "digestion_03",
+      "muscles_01"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "budget",
+      "digestion",
+      "muscles"
+    ],
+    "source_query": "best magnesium for muscle cramps | best magnesium supplement for mood support | best value magnesium glycinate | which magnesium is gentle on the stomach",
+    "rufus_mention_count": 4,
+    "image_url": "https://m.media-amazon.com/images/I/413TbQvxb0L._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_0a855c8cd1c8",
+    "title": "Carbamide Forte Chelated Magnesium Glycinate Supplement 2000mg Per Serving | Magnesium Supplement Supports Muscle Recovery & Better Sleep - 60 Veg Tablets",
+    "url": "https://www.amazon.in/YourHappyLife-Magnesium-Complex-1148-Time-Release/dp/B0F7Y53Y3S",
+    "source": "rufus",
+    "raw_price": "₹375.00",
+    "price_amount": 375.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 5612,
+    "bought_past_month": 4000,
+    "rufus_reason": "High-potency 2000mg serving delivering 440mg elemental magnesium for deep relaxation and muscle recovery",
+    "rufus_query_ids": [
+      "sleep_01",
+      "sleep_02",
+      "sleep_03"
+    ],
+    "rufus_intents": [
+      "sleep"
+    ],
+    "source_query": "best magnesium for sleep | best magnesium supplement to take at night | magnesium glycinate for sleep",
+    "rufus_mention_count": 3,
+    "image_url": "https://m.media-amazon.com/images/I/51AOHylXIrL._SX466_.jpg"
+  },
+  {
+    "asin": "rufus_f9bda6d49ea4",
+    "title": "Miduty Chelated Magnesium Bisglycinate (Glycinate) | 1000mg Supplement For Sleep, Stress, Muscle Recovery & Cramps | 400mg Elemental Magnesium | High Absorption with Vitamin B6 |  60 Veg Capsules",
+    "url": "https://www.amazon.in/Miduty-Magnesium-Relax-Supplement-1000mg/dp/B0DKPCBSND",
+    "source": "rufus",
+    "raw_price": "₹839.00",
+    "price_amount": 839.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 1235,
+    "bought_past_month": 1000,
+    "rufus_reason": "Miduty chelated formula with Vitamin B6 - specifically advertises \"without laxative side effects\"",
+    "rufus_query_ids": [
+      "digestion_04",
+      "digestion_05",
+      "muscles_03"
+    ],
+    "rufus_intents": [
+      "digestion",
+      "muscles"
+    ],
+    "source_query": "best magnesium for athletes | best magnesium for regular bowel movements | magnesium supplement that does not cause diarrhea",
+    "rufus_mention_count": 3,
+    "image_url": "https://m.media-amazon.com/images/I/41sKGW9wajL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_b8c74b2ea0a3",
+    "title": "Simply Earth Magnesium Complex supplements - 120 Veg Tablets with Magnesium Glycinate; Citrate; Oxide & added Zinc - Promotes Healthy Bones; Supports Nerve & Muscle Function",
+    "url": "https://www.amazon.in/YourHappyLife-Magnesium-Complex-1148-Time-Release/dp/B0F7Y53Y3S",
+    "source": "rufus",
+    "raw_price": "₹509.00",
+    "price_amount": 509.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 276,
+    "bought_past_month": 50,
+    "rufus_reason": "Combined formula with glycinate, citrate and oxide - balanced approach for constipation relief and overall health",
+    "rufus_query_ids": [
+      "anxiety_stress_04",
+      "constraints_03",
+      "digestion_01"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "constraints",
+      "digestion"
+    ],
+    "source_query": "best gluten free magnesium supplement | best magnesium for constipation | which magnesium is calming without making me sleepy",
+    "rufus_mention_count": 3,
+    "image_url": "https://m.media-amazon.com/images/I/41Jnv-3s3tL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_f40f6866ee72",
+    "title": "Vlado’s Himalayan Organics Magnesium Citrate + Glycinate + Oxide Complex 1660 mg - Triple Magnesium Complex Supplement For Men And Women I Clinically Proven tablets For Sleep, Cramps, Recovery, Nerve & Muscle Function - 120 Vegetarian Tablets",
+    "url": "https://www.amazon.in/Himalayan-Organics-Magnesium-Supplement-Glycinate/dp/B08FBK997T",
+    "source": "rufus",
+    "raw_price": "₹696.00",
+    "price_amount": 696.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 786,
+    "bought_past_month": 600,
+    "rufus_reason": "Triple magnesium complex combining glycinate, citrate, and oxide for comprehensive cardiovascular and bone benefits",
+    "rufus_query_ids": [
+      "audience_03",
+      "audience_05",
+      "constraints_02"
+    ],
+    "rufus_intents": [
+      "audience",
+      "constraints"
+    ],
+    "source_query": "best magnesium for men over 60 | best non GMO magnesium supplement | which magnesium is best for older adults with sensitive stomach",
+    "rufus_mention_count": 3,
+    "image_url": "https://m.media-amazon.com/images/I/411eAAzevHL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_5e77165a5096",
+    "title": "YourHappyLife 5X Magnesium Glycinate Supplement With Zinc, D3 & K2-60 Vegan Capsules| 330 mg Elemental Magnesium with Malate, Liposomal, Phosphate, Aquamin| Sleep, Muscles Recovery & Stress Relief",
+    "url": "https://www.amazon.in/YourHappyLife-Capsules-KeranatTM-Blockers-Capsules/dp/B0CJYGWZT5",
+    "source": "rufus",
+    "raw_price": "₹825.00",
+    "price_amount": 825.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 392,
+    "bought_past_month": 1000,
+    "rufus_reason": "Revolutionary 5-form complex with D3, K2 and zinc for enhanced anxiety relief and mood support",
+    "rufus_query_ids": [
+      "anxiety_stress_01",
+      "anxiety_stress_02",
+      "constraints_01"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "constraints"
+    ],
+    "source_query": "best magnesium for anxiety | best vegan magnesium supplement | magnesium glycinate for stress",
+    "rufus_mention_count": 3,
+    "image_url": "https://m.media-amazon.com/images/I/41vEU+tBEHL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_c6084276b4a6",
+    "title": "Zenith Nutrition Magnesium Citrate 330mg – 60 Veg capsules | Nutritive Support for Healthy Heart, Muscle, Nerve & Circulatory Function",
+    "url": "https://www.amazon.in/YourHappyLife-Magnesium-Complex-1148-Time-Release/dp/B0F7Y53Y3S",
+    "source": "rufus",
+    "raw_price": "₹643.00",
+    "price_amount": 643.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 250,
+    "bought_past_month": null,
+    "rufus_reason": "Pure 330mg elemental magnesium citrate - clinical strength for effective constipation relief",
+    "rufus_query_ids": [
+      "constraints_04",
+      "digestion_01",
+      "digestion_02"
+    ],
+    "rufus_intents": [
+      "constraints",
+      "digestion"
+    ],
+    "source_query": "best magnesium for constipation | best magnesium without artificial sweeteners | magnesium citrate vs glycinate for constipation",
+    "rufus_mention_count": 3,
+    "image_url": "https://m.media-amazon.com/images/I/51AOHylXIrL._SX466_.jpg"
+  },
+  {
+    "asin": "rufus_ef233c60a06a",
+    "title": "Carbamide Forte Chelated Magnesium Citrate Oxide Supplement | Triple Magnesium Supplement Supports Bones Muscles & Nerves 1382.91mg Per Serving - 60 Veg Tablets",
+    "url": "https://www.amazon.in/YourHappyLife-Magnesium-Complex-1148-Time-Release/dp/B0F7Y53Y3S",
+    "source": "rufus",
+    "raw_price": "₹399.00",
+    "price_amount": 399.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 1718,
+    "bought_past_month": 300,
+    "rufus_reason": "Triple magnesium complex with citrate, glycinate and oxide - comprehensive digestive support with 440mg elemental magnesium",
+    "rufus_query_ids": [
+      "anxiety_stress_04",
+      "digestion_01"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "digestion"
+    ],
+    "source_query": "best magnesium for constipation | which magnesium is calming without making me sleepy",
+    "rufus_mention_count": 2,
+    "image_url": "https://m.media-amazon.com/images/I/51AOHylXIrL._SX466_.jpg"
+  },
+  {
+    "asin": "rufus_14196ad863ef",
+    "title": "Carbamide Forte Chelated Magnesium Glycinate 2000mg Per Serving Supplement - 10 Veg Tablets",
+    "url": "https://www.amazon.in/Carbamide-Forte-Magnesium-Glycinate-Supplement/dp/B0CQLWFG47",
+    "source": "rufus",
+    "raw_price": "₹120.00",
+    "price_amount": 120.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 5612,
+    "bought_past_month": 500,
+    "rufus_reason": "High-potency 340mg elemental magnesium in chelated form - excellent absorption at ₹120",
+    "rufus_query_ids": [
+      "budget_01",
+      "budget_04"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best budget magnesium supplement | cheap magnesium supplement with good reviews",
+    "rufus_mention_count": 2,
+    "image_url": "https://m.media-amazon.com/images/I/41sLZHoDuEL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_a7ad2308ee4d",
+    "title": "Carbamide Forte Chelated Magnesium Glycinate 2000mg Per Serving Supplement - 10 Veg Tablets (Pack of 2)",
+    "url": "https://www.amazon.in/Carbamide-Forte-Magnesium-Glycinate-Supplement/dp/B0DDTWZLC7",
+    "source": "rufus",
+    "raw_price": "₹165.00",
+    "price_amount": 165.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 14,
+    "bought_past_month": null,
+    "rufus_reason": "Double pack offering 20 tablets of pure chelated magnesium glycinate for ₹165",
+    "rufus_query_ids": [
+      "budget_01",
+      "budget_04"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best budget magnesium supplement | cheap magnesium supplement with good reviews",
+    "rufus_mention_count": 2,
+    "image_url": "https://m.media-amazon.com/images/I/51Pfb3EKrHL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_4ff9d45728a3",
+    "title": "End2End Nutrition Magnesium Glycinate with Chamomile, Tagar, Beta Carotine and Vitamin B6 | High Absorption Magnesium Supplement Supports Better Sleep & Muscle Recovery - 60 Tablets",
+    "url": "https://www.amazon.in/End2End-Nutrition-Magnesium-Absorption-Supplement/dp/B0GC6YVJQB",
+    "source": "rufus",
+    "raw_price": "₹397.00",
+    "price_amount": 397.0,
+    "price_currency": "INR",
+    "rating": 5.0,
+    "review_count": 21,
+    "bought_past_month": null,
+    "rufus_reason": "Advanced formula with chamomile and tagar for enhanced relaxation and stress management",
+    "rufus_query_ids": [
+      "anxiety_stress_05",
+      "audience_03"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "audience"
+    ],
+    "source_query": "best magnesium for men over 60 | best magnesium supplement for mood support",
+    "rufus_mention_count": 2,
+    "image_url": "https://m.media-amazon.com/images/I/41hHqkPo8ML._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_6aa56732527e",
+    "title": "Fast&Up Magnesio - Magnesium and Zinc for Muscle Health and Stress - 20 Effervescent Tablets - Lime and Lemon Flavor",
+    "url": "https://www.amazon.in/Magnesio-Magnesium-Muscle-Health-Stress/dp/B07Q2TTY2J",
+    "source": "rufus",
+    "raw_price": "₹279.00",
+    "price_amount": 279.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 2655,
+    "bought_past_month": 1000,
+    "rufus_reason": "Swiss effervescent technology with zinc for fast-acting stress relief",
+    "rufus_query_ids": [
+      "anxiety_stress_04",
+      "form_factor_03"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "form_factor"
+    ],
+    "source_query": "best liquid magnesium supplement | which magnesium is calming without making me sleepy",
+    "rufus_mention_count": 2,
+    "image_url": "https://m.media-amazon.com/images/I/31jxwQBEcrL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_a31c1ab1ddcd",
+    "title": "Happy Cultures 5X Total Magnesium Glycinate | 1400mg Blend of 5x Mg Complex | 440mg Elemental Magnesium | Vitamin D3, K2, B6, B12 | Promotes Deep Sleep, Muscle Recovery & Heart Health | 60 Tablets",
+    "url": "https://www.amazon.in/Happy-Cultures-Magnesium-Glycinate-Elemental/dp/B0GH776G17",
+    "source": "rufus",
+    "raw_price": "₹799.00",
+    "price_amount": 799.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 60,
+    "bought_past_month": 200,
+    "rufus_reason": "India's first 3-in-1 complex with marine magnesium plus D3, K2 and B vitamins for comprehensive muscle recovery",
+    "rufus_query_ids": [
+      "anxiety_stress_04",
+      "muscles_05"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "muscles"
+    ],
+    "source_query": "which magnesium is best after workouts | which magnesium is calming without making me sleepy",
+    "rufus_mention_count": 2,
+    "image_url": "https://m.media-amazon.com/images/I/41Ibw5h4ocL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_a75c09e8f6ec",
+    "title": "HealthyHey Nutrition Magnesium Citrate-120 Vegetable Capsules",
+    "url": "https://www.amazon.in/HealthyHey-Nutrition-Magnesium-Citrate-Vegetabel/dp/B07T3JTDJD",
+    "source": "rufus",
+    "raw_price": "₹709.00",
+    "price_amount": 709.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 923,
+    "bought_past_month": 400,
+    "rufus_reason": "Premium formula delivering 140mg elemental magnesium - gentle yet effective for regular use",
+    "rufus_query_ids": [
+      "digestion_01",
+      "digestion_05"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "best magnesium for constipation | best magnesium for regular bowel movements",
+    "rufus_mention_count": 2,
+    "image_url": "https://m.media-amazon.com/images/I/415HoMhY40L._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_db209ac2dc70",
+    "title": "Magnesium Glycinate + Moringa Extract | 1360 mg Per Serving | Muscle, Sleep Support | Promotes Joint Mobility | No Additives, Preservatives for Men & Women | Nano Formulated 60 Capsules By ZEROHARM",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹499.00",
+    "price_amount": 499.0,
+    "price_currency": "INR",
+    "rating": 4.5,
+    "review_count": 574,
+    "bought_past_month": 100,
+    "rufus_reason": "Nano-formulated with moringa for enhanced absorption - advanced formula for muscle recovery and sleep support",
+    "rufus_query_ids": [
+      "anxiety_stress_05",
+      "muscles_02"
+    ],
+    "rufus_intents": [
+      "anxiety_stress",
+      "muscles"
+    ],
+    "source_query": "best magnesium supplement for mood support | magnesium for leg cramps at night",
+    "rufus_mention_count": 2
+  },
+  {
+    "asin": "rufus_891bbb027e91",
+    "title": "NutritJet Magnesium Citrate Powder Capsules 400mg [120 Caps] Pure Non-GMO Supplements, Natural Sleep Calm Relax",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹698.00",
+    "price_amount": 698.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 420,
+    "bought_past_month": 50,
+    "rufus_reason": "400mg pure magnesium citrate powder capsules for natural constipation relief and digestive health",
+    "rufus_query_ids": [
+      "constraints_04",
+      "digestion_05"
+    ],
+    "rufus_intents": [
+      "constraints",
+      "digestion"
+    ],
+    "source_query": "best magnesium for regular bowel movements | best magnesium without artificial sweeteners",
+    "rufus_mention_count": 2
+  },
+  {
+    "asin": "rufus_43610a30f595",
+    "title": "NutritJet Magnesium Glycinate 550mg – 120 Veg Capsules | High Absorption Chelated Magnesium for Sleep, Muscle Cramps, Relaxation & Nerve Health | Gentle on Stomach",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹698.00",
+    "price_amount": 698.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 179,
+    "bought_past_month": 50,
+    "rufus_reason": "550mg high-absorption chelated form designed to be gentle with zero laxative effect",
+    "rufus_query_ids": [
+      "digestion_03",
+      "digestion_04"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "magnesium supplement that does not cause diarrhea | which magnesium is gentle on the stomach",
+    "rufus_mention_count": 2
+  },
+  {
+    "asin": "rufus_d12f13bdd84b",
+    "title": "The Body Reserve Magnesium Glycinate Supplement | 2000mg Per Serving High-Absorption Chelated Form | Magnesium Supplement for Muscle & Nerve Relaxation | Sleeping Tablets for Deep Sleep | For Men & Women | 120 Veg Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹473.00",
+    "price_amount": 473.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 781,
+    "bought_past_month": 600,
+    "rufus_reason": "2000mg per serving (440mg elemental) for only ₹473 - outstanding potency per rupee",
+    "rufus_query_ids": [
+      "budget_03",
+      "budget_05"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best high absorption magnesium for the price | best value magnesium glycinate",
+    "rufus_mention_count": 2
+  },
+  {
+    "asin": "rufus_e8dc9ca8029f",
+    "title": "Trexgenics MegaMAG 785mg Magnesium Bisglycinate - Most Bioavailable Magnesium for Sleep, Muscle, Bone & Heart Support (60 Veg. Capsules) (Pack of 1)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹499.00",
+    "price_amount": 499.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 351,
+    "bought_past_month": 900,
+    "rufus_reason": "MegaMAG 785mg bisglycinate - explicitly marketed as having \"no diarrhoea like other forms\"",
+    "rufus_query_ids": [
+      "constraints_04",
+      "digestion_04"
+    ],
+    "rufus_intents": [
+      "constraints",
+      "digestion"
+    ],
+    "source_query": "best magnesium without artificial sweeteners | magnesium supplement that does not cause diarrhea",
+    "rufus_mention_count": 2
+  },
+  {
+    "asin": "rufus_951a93e634ad",
+    "title": "hoop Magnesium Sleep Body Lotion | Magnesium Lotion For Good Sleep, Muscle Relaxation, Leg Cramps | Moisturizer With Lavender Oil For Women & Men | 250 ml",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹520.00",
+    "price_amount": 520.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 2329,
+    "bought_past_month": 8000,
+    "rufus_reason": "Magnesium sleep lotion with lavender oil - absorbs through skin for targeted muscle relaxation and sleep support",
+    "rufus_query_ids": [
+      "muscles_02",
+      "sleep_01"
+    ],
+    "rufus_intents": [
+      "muscles",
+      "sleep"
+    ],
+    "source_query": "best magnesium for sleep | magnesium for leg cramps at night",
+    "rufus_mention_count": 2
+  },
+  {
+    "asin": "rufus_be360fac938d",
+    "title": "iThrive Essentials Magnesium Bisglycinate Powder for Sleep, Stress & Muscle Recovery | 440mg magnesium per scoop, Chelated for High Absorption, 100% RDA, 40 Servings, No Fillers",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,298.00",
+    "price_amount": 1298.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 58,
+    "bought_past_month": 200,
+    "rufus_reason": "Pure 440mg elemental magnesium powder with high absorption - specifically formulated for muscle recovery and post-workout relief",
+    "rufus_query_ids": [
+      "form_factor_04",
+      "muscles_01"
+    ],
+    "rufus_intents": [
+      "form_factor",
+      "muscles"
+    ],
+    "source_query": "best magnesium for muscle cramps | best powder magnesium supplement",
+    "rufus_mention_count": 2
+  },
+  {
+    "asin": "rufus_52c4b7c8c83c",
+    "title": "Based on customer reviews and value for money, here are the most highly-rated budget magnesium supplements:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹59.00",
+    "price_amount": 59.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 1235,
+    "bought_past_month": 200,
+    "rufus_reason": "Excellent customer reviews at ₹59 - chelated form with B6 for superior absorption",
+    "rufus_query_ids": [
+      "budget_04"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "cheap magnesium supplement with good reviews",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_63037b690b80",
+    "title": "Be Bodywise 5 in 1 Magnesium Glycinate Supplement Gummies For Improved Sleep | 30 Days Pack | 360 mg Magnesium Glycinate with Malate and other Salts Complex | Higher Absorption Relieves Stress, Supports Muscle Recovery & Bone Health | Non Habit Forming",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹949.00",
+    "price_amount": 949.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 624,
+    "bought_past_month": 2000,
+    "rufus_reason": "5-in-1 magnesium glycinate gummies with 400mg potency - higher absorption at ₹949",
+    "rufus_query_ids": [
+      "form_factor_01"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best magnesium gummies",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_83ee184d9335",
+    "title": "Best Budget Pure Magnesium Options (Under ₹150)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹59.00",
+    "price_amount": 59.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 1235,
+    "bought_past_month": 200,
+    "rufus_reason": "Pure chelated bisglycinate with B6 for muscle recovery and sleep at just ₹59 for trial pack",
+    "rufus_query_ids": [
+      "budget_01"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best budget magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_e6cdd0bca092",
+    "title": "Best Magnesium Malate for Active Recovery",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,678.00",
+    "price_amount": 1678.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 1053,
+    "bought_past_month": null,
+    "rufus_reason": "Premium 625mg formula from trusted Source Naturals - excellent for exercise recovery and energy support",
+    "rufus_query_ids": [
+      "muscles_04"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "magnesium glycinate vs malate for muscle cramps",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_01b87a49a4db",
+    "title": "Best Magnesium for Mood & Emotional Balance",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹248.00",
+    "price_amount": 248.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 215,
+    "bought_past_month": 600,
+    "rufus_reason": "Enhanced with B6 and D2 specifically designed for stress relief and emotional balance support",
+    "rufus_query_ids": [
+      "anxiety_stress_05"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "best magnesium supplement for mood support",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_59fb192850d7",
+    "title": "Best Oral Magnesium for Night Cramps",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹369.00",
+    "price_amount": 369.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 1000,
+    "rufus_reason": "Pure 121mg elemental magnesium - gentle, non-buffered formula specifically designed for sleep and cramp relief",
+    "rufus_query_ids": [
+      "muscles_02"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "magnesium for leg cramps at night",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_540d62439164",
+    "title": "Best Pure Magnesium Glycinate for Anxiety",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹459.00",
+    "price_amount": 459.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 1000,
+    "rufus_reason": "Pure 121mg elemental magnesium specifically formulated for sleep and stress relief with zero laxative effects",
+    "rufus_query_ids": [
+      "anxiety_stress_01"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "best magnesium for anxiety",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_c53b03fa6eb7",
+    "title": "Carbamide Forte L Threonate 2000mg Per Serving | Magnesium Supplement for Memory, Focus & Better Sleep – 60 Veg Magnesium Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹899.00",
+    "price_amount": 899.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 161,
+    "bought_past_month": 900,
+    "rufus_reason": "High-potency 2000mg formula for memory, focus and sleep support",
+    "rufus_query_ids": [
+      "anxiety_stress_03"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "magnesium threonate vs glycinate for anxiety",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_df1df20873f0",
+    "title": "Carbamide Forte Magnesium Citrate Tablets 2400mg Per Serving | Magnesium citrate Supplement Supports Muscle Recovery & Energy Levels - 120 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹599.00",
+    "price_amount": 599.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 92,
+    "bought_past_month": 100,
+    "rufus_reason": "High-strength 2400mg formula providing 340mg elemental magnesium - pharma-grade for reliable digestive support",
+    "rufus_query_ids": [
+      "digestion_01"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "best magnesium for constipation",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_2c41b32abd53",
+    "title": "Carbamide Forte Veg Calcium And Vitamin D3 Tablets | Calcium Tablets for Women & Men | Magnesium Zinc Supplement With Vitamin D3 + K2 MK7 To Support Bones health, Joints & Immunity - 120 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹549.00",
+    "price_amount": 549.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 5132,
+    "bought_past_month": 4000,
+    "rufus_reason": "Complete bone health formula with calcium, magnesium, zinc, and vitamin D3 for skeletal strength",
+    "rufus_query_ids": [
+      "audience_03"
+    ],
+    "rufus_intents": [
+      "audience"
+    ],
+    "source_query": "best magnesium for men over 60",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_17461f7710c2",
+    "title": "Carbamide Forte ZMA and Zinc Supplement for Men | Zinc and Magnesium Supplements with Vitamin B6 | Zinc tablets May Support Muscle Recovery and Sleep Quality | 60 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹499.00",
+    "price_amount": 499.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 1267,
+    "bought_past_month": 1000,
+    "rufus_reason": "Advanced formula with 3X faster absorption for enhanced post-workout muscle recovery and reduced soreness",
+    "rufus_query_ids": [
+      "muscles_05"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "which magnesium is best after workouts",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_ca9644f1e894",
+    "title": "Decode Age Mag7 | Magnesium Glycinate with Citrate & Malate | Chelated for High Absorption | Magnesium Complex Supplement - Supports Sleep, Mood, Muscle Recovery & Bone Health",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,329.00",
+    "price_amount": 1329.0,
+    "price_currency": "INR",
+    "rating": 4.5,
+    "review_count": 171,
+    "bought_past_month": 400,
+    "rufus_reason": "Advanced 7-form complex including malate - comprehensive formula for athletes and active individuals",
+    "rufus_query_ids": [
+      "muscles_04"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "magnesium glycinate vs malate for muscle cramps",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_08540c6b6124",
+    "title": "End2End Nutrition Zinc Magnesium Aspartate (ZMA) Supplement for Men & Women with Tribulus, Vitamin B6 and Piperine | High Absorption for Better Sleep, Muscle Cramps, Nerves Health & Sports Recovery - 120 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹598.00",
+    "price_amount": 598.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 122,
+    "bought_past_month": null,
+    "rufus_reason": "Value pack delivering 120 tablets with enhanced muscle recovery and sleep quality support",
+    "rufus_query_ids": [
+      "muscles_03"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "best magnesium for athletes",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_d3dd77c23bbf",
+    "title": "End2End Nutrition Zinc Magnesium Aspartate (ZMA) Supplement for Men & Women with Tribulus, Vitamin B6 and Piperine | High Absorption for Better Sleep, Muscle Cramps, Nerves Health & Sports Recovery - 60 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹299.00",
+    "price_amount": 299.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 122,
+    "bought_past_month": null,
+    "rufus_reason": "Complete ZMA formula with tribulus and vitamin B6 - specifically designed for sports recovery and muscle growth",
+    "rufus_query_ids": [
+      "muscles_03"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "best magnesium for athletes",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_9909b1faf22e",
+    "title": "H4O (Pack of 2) TDS enhancing mineral drops for RO water Say goodbye to fatigue and body aches. Great Alternative to Calcium, Magnesium and Potassium Drop Essential Minerals for 1000 glasses of water",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹299.00",
+    "price_amount": 299.0,
+    "price_currency": "INR",
+    "rating": 4.0,
+    "review_count": 504,
+    "bought_past_month": 100,
+    "rufus_reason": "H4O mineral drops with calcium, magnesium & potassium - 1000 glasses per pack",
+    "rufus_query_ids": [
+      "form_factor_03"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best liquid magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_084fb0f4f11d",
+    "title": "Here are the best liquid magnesium supplements available, offering superior absorption and convenience:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹889.00",
+    "price_amount": 889.0,
+    "price_currency": "INR",
+    "rating": 4.0,
+    "review_count": 5,
+    "bought_past_month": null,
+    "rufus_reason": "Water-soluble magnesium bisglycinate powder - 275mg elemental magnesium, gentle on stomach",
+    "rufus_query_ids": [
+      "form_factor_03"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best liquid magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_a8996f62ac75",
+    "title": "Here are the best magnesium capsules combining superior absorption, potency, and value for your health needs:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹675.00",
+    "price_amount": 675.0,
+    "price_currency": "INR",
+    "rating": 4.9,
+    "review_count": 68,
+    "bought_past_month": 100,
+    "rufus_reason": "Revolutionary TriTab technology with 6 magnesium forms and timed-release system at ₹675",
+    "rufus_query_ids": [
+      "form_factor_02"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best magnesium capsules",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_e2b9f0299ea7",
+    "title": "Here are the best magnesium gummies available, combining convenience, taste and effective absorption:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹949.00",
+    "price_amount": 949.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 80,
+    "bought_past_month": 700,
+    "rufus_reason": "Advanced 5-form magnesium complex with B6, D3 & zinc - zero added sugar at ₹949",
+    "rufus_query_ids": [
+      "form_factor_01"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best magnesium gummies",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_9a4293d3df75",
+    "title": "Here are the best magnesium powder supplements offering superior absorption and convenience:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹889.00",
+    "price_amount": 889.0,
+    "price_currency": "INR",
+    "rating": 4.0,
+    "review_count": 5,
+    "bought_past_month": null,
+    "rufus_reason": "Water-soluble bisglycinate powder with 275mg elemental magnesium - gentle on digestive system",
+    "rufus_query_ids": [
+      "form_factor_04"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best powder magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_98ac6648fb70",
+    "title": "Here are the best magnesium supplements that are completely free from artificial sweeteners and additives:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹721.00",
+    "price_amount": 721.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 8000,
+    "rufus_reason": "Pure glycinate formula with no artificial dyes, flavours, or sweeteners - just clean magnesium",
+    "rufus_query_ids": [
+      "constraints_04"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best magnesium without artificial sweeteners",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_bfb5c7c293ca",
+    "title": "Here are the best magnesium supplements under $20 (approximately ₹1,600):",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹279.00",
+    "price_amount": 279.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 849,
+    "bought_past_month": 1000,
+    "rufus_reason": "Chelated glycinate delivering 150mg elemental magnesium - excellent absorption at just ₹279",
+    "rufus_query_ids": [
+      "budget_02"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best magnesium under 20 dollars",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_f465aa3bfe27",
+    "title": "Here are the best vegan magnesium supplements available, featuring high-absorption forms and plant-based formulations:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,999.00",
+    "price_amount": 1999.0,
+    "price_currency": "INR",
+    "rating": 4.0,
+    "review_count": 2685,
+    "bought_past_month": null,
+    "rufus_reason": "Doctor's Best powder with 100% chelated magnesium glycinate lysinate for maximum absorption",
+    "rufus_query_ids": [
+      "constraints_01"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best vegan magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_5f224636fcc2",
+    "title": "Here are the top gluten-free magnesium supplements with certified clean formulations for those with celiac disease or gluten sensitivity:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹5,999.00",
+    "price_amount": 5999.0,
+    "price_currency": "INR",
+    "rating": 4.7,
+    "review_count": 15365,
+    "bought_past_month": 100,
+    "rufus_reason": "Pure Encapsulations gold standard - hypoallergenic glycinate with verified gluten-free testing",
+    "rufus_query_ids": [
+      "constraints_03"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best gluten free magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_5192acada131",
+    "title": "Here are the top magnesium supplements that prioritise third-party testing for purity and potency verification:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹5,999.00",
+    "price_amount": 5999.0,
+    "price_currency": "INR",
+    "rating": 4.7,
+    "review_count": 15365,
+    "bought_past_month": 100,
+    "rufus_reason": "Pure Encapsulations gold standard - NSF certified with rigorous third-party testing for purity",
+    "rufus_query_ids": [
+      "constraints_05"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best magnesium supplement with third party testing",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_a9b74d5816fd",
+    "title": "Here are the top non-GMO magnesium supplements that prioritise purity and clean formulations:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹5,999.00",
+    "price_amount": 5999.0,
+    "price_currency": "INR",
+    "rating": 4.7,
+    "review_count": 15365,
+    "bought_past_month": 100,
+    "rufus_reason": "Pure Encapsulations gold standard - hypoallergenic with no artificial additives",
+    "rufus_query_ids": [
+      "constraints_02"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best non GMO magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_e3f77f65d1bf",
+    "title": "How It Works: Crosses blood-brain barrier to support brain magnesium levels",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹899.00",
+    "price_amount": 899.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 161,
+    "bought_past_month": 900,
+    "rufus_reason": "2000mg serving with 144mg elemental magnesium - pharma-grade for memory and sleep",
+    "rufus_query_ids": [
+      "sleep_04"
+    ],
+    "rufus_intents": [
+      "sleep"
+    ],
+    "source_query": "magnesium glycinate vs magnesium threonate for sleep",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_b7dc7a7cd597",
+    "title": "Magnesium Citrate - Best for Constipation:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹599.00",
+    "price_amount": 599.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 92,
+    "bought_past_month": 100,
+    "rufus_reason": "High-strength 2400mg formula with 340mg elemental magnesium - pharma-grade for reliable digestive support",
+    "rufus_query_ids": [
+      "digestion_02"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "magnesium citrate vs glycinate for constipation",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_07f1557229c5",
+    "title": "Magnesium L-Threonate for Cognitive Function:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹369.00",
+    "price_amount": 369.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 1000,
+    "rufus_reason": "Pure 121mg elemental magnesium specifically formulated for sleep and stress relief with zero digestive upset",
+    "rufus_query_ids": [
+      "anxiety_stress_03"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "magnesium threonate vs glycinate for anxiety",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_0eccd5875eb5",
+    "title": "Magnesium Malate - combines with malic acid to boost cellular energy production whilst reducing stress",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹825.00",
+    "price_amount": 825.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 392,
+    "bought_past_month": 1000,
+    "rufus_reason": "5-form complex with malate and taurate - designed for all-day calm without drowsiness",
+    "rufus_query_ids": [
+      "anxiety_stress_04"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "which magnesium is calming without making me sleepy",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_0c8e438c8a85",
+    "title": "Magnesium bisglycinate (also called magnesium glycinate) is the top choice for avoiding diarrhea because it's chelated to amino acids, which prevents the laxative effect that causes digestive upset with other magnesium forms:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹369.00",
+    "price_amount": 369.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 1000,
+    "rufus_reason": "Non-buffered pure formula with 121mg elemental magnesium - specifically designed to avoid stomach upset",
+    "rufus_query_ids": [
+      "digestion_04"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "magnesium supplement that does not cause diarrhea",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_9176f8821283",
+    "title": "Magnesium glycinate is highly effective for stress management because it uniquely combines magnesium's nervous system benefits with glycine's natural calming properties, creating a powerful stress-relief supplement:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹459.00",
+    "price_amount": 459.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 1000,
+    "rufus_reason": "Pure 121mg elemental magnesium specifically formulated for sleep and stress relief with zero digestive upset",
+    "rufus_query_ids": [
+      "anxiety_stress_02"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "magnesium glycinate for stress",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_9ff9e6ed6e0c",
+    "title": "Magnesium glycinate is the premier choice for sleep support because it's chelated to glycine, an amino acid that naturally promotes relaxation and calm. Here are the best options:",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹749.00",
+    "price_amount": 749.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 763,
+    "bought_past_month": 2000,
+    "rufus_reason": "100% unbuffered magnesium glycinate with 220mg elemental magnesium - highest purity for deep sleep",
+    "rufus_query_ids": [
+      "sleep_02"
+    ],
+    "rufus_intents": [
+      "sleep"
+    ],
+    "source_query": "magnesium glycinate for sleep",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_f5b37e7414c1",
+    "title": "Multi-Form Magnesium for Balanced Support",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹399.00",
+    "price_amount": 399.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 1718,
+    "bought_past_month": 300,
+    "rufus_reason": "Triple magnesium complex with citrate, glycinate and oxide - combines digestive support with gentle absorption",
+    "rufus_query_ids": [
+      "digestion_05"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "best magnesium for regular bowel movements",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_66ecad8aa743",
+    "title": "MuscleBlaze ZMA (60 Tablets) | For Muscle Strength & Recovery | 100% RDA of Zinc, Magnesium Aspartate and Vitamin B6",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹649.00",
+    "price_amount": 649.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 885,
+    "bought_past_month": 500,
+    "rufus_reason": "MuscleBlaze formula with 100% RDA of zinc, magnesium and B6 specifically designed for bodybuilders and athletes",
+    "rufus_query_ids": [
+      "muscles_05"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "which magnesium is best after workouts",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_7c5df8cde877",
+    "title": "Naturaltein Magnesium Glycinate 1200mg (150mg Elemental) | Chelated High Absorption Magnesium | Supports Sleep Quality & Normal Muscle Function | Glyphosate Tested | 30 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹279.00",
+    "price_amount": 279.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 849,
+    "bought_past_month": 1000,
+    "rufus_reason": "Superior chelated form with 150mg elemental magnesium at just ₹279 - exceptional value per serving",
+    "rufus_query_ids": [
+      "budget_05"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best high absorption magnesium for the price",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_fe1243973395",
+    "title": "Nature Made Calcium Magnesium Zinc Tablets with Vitamin D, 300 Count",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,859.00",
+    "price_amount": 1859.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 18851,
+    "bought_past_month": 50,
+    "rufus_reason": "Combines calcium, magnesium and zinc with vitamin D3 for comprehensive bone support",
+    "rufus_query_ids": [
+      "audience_02"
+    ],
+    "rufus_intents": [
+      "audience"
+    ],
+    "source_query": "best magnesium supplement for women over 50",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_5a76c986afd8",
+    "title": "Nature Made High Potency Magnesium 400 Mg, 60-Count - Tablet",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,715.00",
+    "price_amount": 1715.0,
+    "price_currency": "INR",
+    "rating": 4.7,
+    "review_count": 6492,
+    "bought_past_month": null,
+    "rufus_reason": "High-potency 400mg Nature Made softgels for maximum magnesium support",
+    "rufus_query_ids": [
+      "audience_02"
+    ],
+    "rufus_intents": [
+      "audience"
+    ],
+    "source_query": "best magnesium supplement for women over 50",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_67fa1bbe2e78",
+    "title": "Nature Made MAGNESIUM 250 mg 100 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹649.00",
+    "price_amount": 649.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 25562,
+    "bought_past_month": 100,
+    "rufus_reason": "Nature Made 250mg magnesium oxide tablets, USP verified for quality and purity",
+    "rufus_query_ids": [
+      "audience_02"
+    ],
+    "rufus_intents": [
+      "audience"
+    ],
+    "source_query": "best magnesium supplement for women over 50",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_2a581f519d5a",
+    "title": "Nature's Answer Liquid Magnesium Glycinate",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹3,160.00",
+    "price_amount": 3160.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 882,
+    "bought_past_month": null,
+    "rufus_reason": "Liquid magnesium glycinate - 16 fl oz, chelated form for superior absorption",
+    "rufus_query_ids": [
+      "form_factor_03"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best liquid magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_61a2da02f752",
+    "title": "Now Foods, Magnesium Citrate, 100% Pure Powder, 8 Oz (227 G)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,738.00",
+    "price_amount": 1738.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 1459,
+    "bought_past_month": null,
+    "rufus_reason": "NOW Foods 100% pure magnesium citrate powder - pharmaceutical-grade 8oz formula",
+    "rufus_query_ids": [
+      "form_factor_04"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best powder magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_b66614fa4424",
+    "title": "NutraLiebe 5-HTP 200mg with L-Tyrosine, Zinc, Vitamins B6 & B9, Magnesium, Ashwagandha, Green Tea Extract - 90 Capsules for Mood, Relaxation, and Cognitive Support",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹599.00",
+    "price_amount": 599.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 32,
+    "bought_past_month": null,
+    "rufus_reason": "Complete mood formula with 5-HTP, magnesium, B vitamins and L-tyrosine for serotonin support",
+    "rufus_query_ids": [
+      "anxiety_stress_05"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "best magnesium supplement for mood support",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_31527d9985be",
+    "title": "Nutrabud Magnesium Sleep Body Lotion - 250ml | Topical Magnesium Chloride Supplement for Muscle Recovery, Better Sleep | Magnesium Oil Supports Deep Sleep, Recovery from Cramps, Fitness (250ml (Pack of 1))",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹269.00",
+    "price_amount": 269.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 133,
+    "bought_past_month": 400,
+    "rufus_reason": "Transdermal magnesium chloride with jasmine aromatherapy - non-greasy formula for better sleep quality",
+    "rufus_query_ids": [
+      "sleep_01"
+    ],
+    "rufus_intents": [
+      "sleep"
+    ],
+    "source_query": "best magnesium for sleep",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_dbcd1c7a17d8",
+    "title": "NutritJet Magnesium Glycinate Citrate Malate Complex | Max Absorption, Support Heart, Sleep, Muscle Health, Non-GMO & Gluten Free | 1750mg - For Men & Women 120 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹710.00",
+    "price_amount": 710.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 262,
+    "bought_past_month": 100,
+    "rufus_reason": "NutritJet triple complex with 1750mg potency - certified non-GMO and gluten-free",
+    "rufus_query_ids": [
+      "constraints_03"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best gluten free magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_4831f2d85927",
+    "title": "Nutrova Magnesium+D3 | With Magnesium Bisglycinate & Vitamin D3 | Supports Better Sleep, Mood, Energy & Muscle Recovery | High Absorption Formula | Gentle on Stomach | 60 Veg Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹718.00",
+    "price_amount": 718.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 72,
+    "bought_past_month": 400,
+    "rufus_reason": "Enhanced with Vitamin D3 for better absorption while remaining easy on the digestive system",
+    "rufus_query_ids": [
+      "digestion_03"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "which magnesium is gentle on the stomach",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_15a85a9c2b83",
+    "title": "Optimum Nutrition (ON) Zinc Magnesium Aspartate (ZMA) - 60 Capsules, Muscle Strength, Metabolism, Immunity, Vegetarian",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹629.00",
+    "price_amount": 629.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 417,
+    "bought_past_month": 1000,
+    "rufus_reason": "World's #1 sports nutrition brand formula with magnesium aspartate for superior muscle strength and recovery",
+    "rufus_query_ids": [
+      "muscles_05"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "which magnesium is best after workouts",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_0c654e4f4860",
+    "title": "PURETIVE Sleep Ease Magnesium Oil Spray -Set of 2 - Lavender & Chamomile – Natural Transdermal Magnesium for Restless Legs, Muscle Relaxation & Deeper Sleep – Gentle Formula for Sensitive Skin (200ml)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹899.00",
+    "price_amount": 899.0,
+    "price_currency": "INR",
+    "rating": 4.5,
+    "review_count": 23,
+    "bought_past_month": null,
+    "rufus_reason": "Gentle spray formula with chamomile - specifically designed for restless legs and nighttime muscle tension",
+    "rufus_query_ids": [
+      "muscles_02"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "magnesium for leg cramps at night",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_fe1a36a93d8e",
+    "title": "Premium Magnesium L-Threonate (If Cognitive Support Needed)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹899.00",
+    "price_amount": 899.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 222,
+    "bought_past_month": 300,
+    "rufus_reason": "Next generation bioavailable magnesium for cognitive function with some relaxation benefits",
+    "rufus_query_ids": [
+      "anxiety_stress_03"
+    ],
+    "rufus_intents": [
+      "anxiety_stress"
+    ],
+    "source_query": "magnesium threonate vs glycinate for anxiety",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_d2d38b51cdf5",
+    "title": "Pure Encapsulations Magnesium (Glycinate) 90C",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹4,499.00",
+    "price_amount": 4499.0,
+    "price_currency": "INR",
+    "rating": 4.6,
+    "review_count": 28991,
+    "bought_past_month": null,
+    "rufus_reason": "Pure Encapsulations glycinate - USP grade testing with pharmaceutical-level quality standards",
+    "rufus_query_ids": [
+      "constraints_05"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best magnesium supplement with third party testing",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_a3e207355e8a",
+    "title": "Pure Encapsulations Pure Encapsulations Magnesium (Glycinate) 180 Caps",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹5,999.00",
+    "price_amount": 5999.0,
+    "price_currency": "INR",
+    "rating": 4.7,
+    "review_count": 15365,
+    "bought_past_month": 100,
+    "rufus_reason": "Pure Encapsulations premium glycinate formula, hypoallergenic and third-party tested",
+    "rufus_query_ids": [
+      "constraints_01"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best vegan magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_f79638cbaa09",
+    "title": "Pure Magnesium Citrate for Regularity",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹643.00",
+    "price_amount": 643.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 250,
+    "bought_past_month": null,
+    "rufus_reason": "High-potency 330mg elemental magnesium specifically designed for healthy bowel movements and digestive support",
+    "rufus_query_ids": [
+      "digestion_05"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "best magnesium for regular bowel movements",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_5f0faad9e901",
+    "title": "Pure Magnesium for Daily Athletic Support",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹649.00",
+    "price_amount": 649.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 5612,
+    "bought_past_month": 10000,
+    "rufus_reason": "High-potency 2000mg formula delivering 440mg elemental magnesium - excellent for preventing cramps and muscle soreness",
+    "rufus_query_ids": [
+      "muscles_03"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "best magnesium for athletes",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_efd8c889d206",
+    "title": "Pure Nutrition Magnesium Glycinate + Zinc - 120 Veg Tablets | Boosts Bone, Muscle & Nerve Health | Enhances Relaxation & Sleep Quality | Relieves Period Cramps| Gentle on Stomach",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹599.00",
+    "price_amount": 599.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 129,
+    "bought_past_month": 300,
+    "rufus_reason": "Combined with zinc, explicitly marketed as \"gentle on stomach\" with superior absorption",
+    "rufus_query_ids": [
+      "digestion_03"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "which magnesium is gentle on the stomach",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_ba5dad5cb79c",
+    "title": "RnA ReSet ReMag Pico-Ionic Liquid Magnesium (8 Fl Oz)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹6,688.98",
+    "price_amount": 6688.98,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 2440,
+    "bought_past_month": null,
+    "rufus_reason": "Pico-ionic liquid magnesium - ultra-concentrated, highly bioavailable 8 fl oz formula",
+    "rufus_query_ids": [
+      "form_factor_03"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best liquid magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_cc3cb4786a3a",
+    "title": "STAY ALIVE Magnesium L-Threonate Supplement w/Citrate, Malate & Glycinate, 120 Chelated Pills, High Absorption Elemental Magnesium for Women and Man, Extra Strength Complex Capsules, Non-GMO & Gluten Free",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,499.00",
+    "price_amount": 1499.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 7,
+    "bought_past_month": null,
+    "rufus_reason": "StayAlive 4-in-1 complex combining L-threonate, glycinate, citrate and malate forms",
+    "rufus_query_ids": [
+      "constraints_03"
+    ],
+    "rufus_intents": [
+      "constraints"
+    ],
+    "source_query": "best gluten free magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_1c6b983c04b6",
+    "title": "Safetime MagActiv MAGNESIUM GLYCINATE PURE POWDER 250 GRAM, 22% Magnesium 78% Glycine, Heart, Sleep, Bone,Metabolism, Migraine, Relaxation, Stress Support (250 gram) (Pack of 1)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,399.00",
+    "price_amount": 1399.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 4,
+    "bought_past_month": null,
+    "rufus_reason": "Pure magnesium glycinate powder with 22% elemental magnesium - 250g pack for extended use",
+    "rufus_query_ids": [
+      "form_factor_04"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best powder magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_092ce3a52513",
+    "title": "Tata 1mg Magnesium Glycinate Tablets |2000mg | High Absorption Chelated form for Muscle Recovery, Sleep & Nerve Health | 2000mg Per Serving – 120 Veg Tablets",
+    "url": "https://www.amazon.in/Magnesium-Glycinate-Absorption-Chelated-Recovery/dp/B0DWMQDYSZ",
+    "source": "rufus",
+    "raw_price": "₹665.00",
+    "price_amount": 665.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 2146,
+    "bought_past_month": 7000,
+    "rufus_reason": "I can't help with this type of request.",
+    "rufus_query_ids": [
+      "audience_01"
+    ],
+    "rufus_intents": [
+      "audience"
+    ],
+    "source_query": "best magnesium for seniors",
+    "rufus_mention_count": 1,
+    "image_url": "https://m.media-amazon.com/images/I/41q7Tpfb6kL._SY300_SX300_QL70_FMwebp_.jpg"
+  },
+  {
+    "asin": "rufus_a8428ddf6e63",
+    "title": "The Body Reserve Magnesium Glycinate Supplement - 120 Vegetable Capsules, 550mg Per Serving, High Absorption Chelated Form - Supports Muscle & Nerve Health, Aids Relaxation for Men & Women",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹423.00",
+    "price_amount": 423.0,
+    "price_currency": "INR",
+    "rating": 4.5,
+    "review_count": 103,
+    "bought_past_month": 50,
+    "rufus_reason": "High-potency 550mg formula with enhanced absorption technology at ₹423",
+    "rufus_query_ids": [
+      "budget_05"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best high absorption magnesium for the price",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_36bcfdf50f75",
+    "title": "Top Magnesium Glycinate Options for Muscle Cramps",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹675.00",
+    "price_amount": 675.0,
+    "price_currency": "INR",
+    "rating": 4.9,
+    "review_count": 68,
+    "bought_past_month": 100,
+    "rufus_reason": "Revolutionary 6-in-1 smart formula with timed-release technology - clinically proven to reduce muscle cramp duration by 72%",
+    "rufus_query_ids": [
+      "muscles_01"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "best magnesium for muscle cramps",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_01cd0729d99b",
+    "title": "Top Magnesium Glycinate for Muscle Cramps",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹369.00",
+    "price_amount": 369.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 7181,
+    "bought_past_month": 1000,
+    "rufus_reason": "Pure 121mg elemental magnesium - gentle, non-buffered formula specifically designed for cramp relief",
+    "rufus_query_ids": [
+      "muscles_04"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "magnesium glycinate vs malate for muscle cramps",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_acf99683791b",
+    "title": "Trexgenics MAGNESIUM L-THREONATE Next Generation Bioavailable Magnesium, Cognitive Function & Brain Health Support (30 Veg. Capsules) (Pack of 1)",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹899.00",
+    "price_amount": 899.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 222,
+    "bought_past_month": 300,
+    "rufus_reason": "Next-generation bioavailable formula for cognitive function and brain health support",
+    "rufus_query_ids": [
+      "sleep_04"
+    ],
+    "rufus_intents": [
+      "sleep"
+    ],
+    "source_query": "magnesium glycinate vs magnesium threonate for sleep",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_28a2b7ea4ef3",
+    "title": "Tryptobal -Mg Multi Magnesium Complex (Magnesium L threonate, Magnesium Glycinate, Magnesium Taurate, Magnesium Malate) with Vitamin B6 for Nerve, Muscle, Bone Health -60 Sugar-Free Chewable Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹680.00",
+    "price_amount": 680.0,
+    "price_currency": "INR",
+    "rating": 4.0,
+    "review_count": 2,
+    "bought_past_month": null,
+    "rufus_reason": "Multi magnesium complex chewable tablets with 4 magnesium forms plus B6 - sugar-free at ₹680",
+    "rufus_query_ids": [
+      "form_factor_01"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best magnesium gummies",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_966bfe7a1af5",
+    "title": "VITAONE Ionic Magnesium Bisglycinate Powder – 140g | Elemental Magnesium | Water-Soluble & Gentle on Digestive System | 4 g Servings – 275 mg Clean Formula",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹889.00",
+    "price_amount": 889.0,
+    "price_currency": "INR",
+    "rating": 4.0,
+    "review_count": 5,
+    "bought_past_month": null,
+    "rufus_reason": "Water-soluble powder form that's specifically formulated for easy digestion with no laxative effects",
+    "rufus_query_ids": [
+      "digestion_03"
+    ],
+    "rufus_intents": [
+      "digestion"
+    ],
+    "source_query": "which magnesium is gentle on the stomach",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_ee02ca9271c1",
+    "title": "VITAONE Ionic Magnesium Powder 240g | High Absorption Magnesium Supplement for Muscle Function, Energy & Bone Support | Unflavoured, 60 Servings",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,072.00",
+    "price_amount": 1072.0,
+    "price_currency": "INR",
+    "rating": 4.2,
+    "review_count": 26,
+    "bought_past_month": 50,
+    "rufus_reason": "Ionic magnesium citrate powder with excellent absorption - 240g, 60 servings",
+    "rufus_query_ids": [
+      "form_factor_04"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best powder magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_bd29ff3b9a67",
+    "title": "Vlado's Himalayan Organics 5X Strength Liposomal Magnesium Supplement - 2100mg+ with Chelated Magnesium Glycinate, Citrate, Oxide | For Sleep, Cramps, Recovery, Nerve & Muscle Function - 10 Tablets",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹249.00",
+    "price_amount": 249.0,
+    "price_currency": "INR",
+    "rating": 4.4,
+    "review_count": 96,
+    "bought_past_month": null,
+    "rufus_reason": "5X absorption liposomal technology with 5 magnesium forms - trial pack at ₹249",
+    "rufus_query_ids": [
+      "budget_05"
+    ],
+    "rufus_intents": [
+      "budget"
+    ],
+    "source_query": "best high absorption magnesium for the price",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_1fdd8477cfd3",
+    "title": "Wellbeing Nutrition Liquid Trace Minerals Drops with Concentrace | Full Spectrum 70+ Ionic Minerals, Magnesium, Electrolytes |For Energy, Hydration, Detox| Bioavailable, Fast Absorbing, Concentrated | 40 servings",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹934.00",
+    "price_amount": 934.0,
+    "price_currency": "INR",
+    "rating": 4.1,
+    "review_count": 26,
+    "bought_past_month": 200,
+    "rufus_reason": "Full-spectrum trace mineral drops with 70+ minerals including bioavailable magnesium",
+    "rufus_query_ids": [
+      "form_factor_03"
+    ],
+    "rufus_intents": [
+      "form_factor"
+    ],
+    "source_query": "best liquid magnesium supplement",
+    "rufus_mention_count": 1
+  },
+  {
+    "asin": "rufus_c55334ee8786",
+    "title": "Wellbeing Nutrition Triple Magnesium Complex 1000 mg Chelated Magnesium Glycinate, Citrate & Threonate| For Sleep, Cramps, Recovery, Nerve & Muscle Function, Clinically Proven, 60 Capsules",
+    "url": null,
+    "source": "rufus",
+    "raw_price": "₹1,189.00",
+    "price_amount": 1189.0,
+    "price_currency": "INR",
+    "rating": 4.3,
+    "review_count": 1465,
+    "bought_past_month": 5000,
+    "rufus_reason": "Triple magnesium complex with slow-release technology - 8-hour sustained absorption for all-night protection",
+    "rufus_query_ids": [
+      "muscles_02"
+    ],
+    "rufus_intents": [
+      "muscles"
+    ],
+    "source_query": "magnesium for leg cramps at night",
+    "rufus_mention_count": 1
+  }
+]

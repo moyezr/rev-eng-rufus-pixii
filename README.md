@@ -1,32 +1,101 @@
 # Rufus Reverse Engineer
 
-Narrow Rufus-like shopping answer twin for magnesium supplements.
+A mini product that reverse-engineers how Amazon Rufus answers magnesium supplement questions, then turns those patterns into a seller-facing listing audit tool.
 
-## Current scope
+The core product insight: sellers do not just need another shopping chatbot. They need to understand why Rufus recommends competitors and what listing metadata they should improve to appear in Rufus-style answers.
 
-- Generate a fixed benchmark set of magnesium shopper questions.
-- Collect Amazon magnesium product data.
-- Collect Rufus reference answers against the same questions.
-- Build and evaluate a product-grounded answer twin.
+## What This Does
 
-## Layout
+- Scrapes Amazon magnesium supplement search results.
+- Collects Rufus answers for 50 magnesium shopper queries.
+- Analyzes repeated Rufus patterns: forms, brands, phrases, safety language, and product signals.
+- Builds a deterministic Rufus-style ranking model.
+- Ships a Next.js demo with two surfaces:
+  - shopper chat demo
+  - seller listing audit page
+
+## Monorepo Layout
 
 ```txt
-data/
-  queries.json
-  products.json
-  rufus_answers.json
-  evals.json
-scripts/
-  generate_queries.py
-  scrape_amazon.py
-  collect_rufus.py
-  ask_twin.py
-src/rufus_twin/
-  schemas.py
+.
+├── data/                 # Offline pipeline outputs
+├── frontend/             # Production-ready Next.js app
+├── scripts/              # Python scraping, enrichment, analysis, eval pipeline
+├── src/rufus_twin/       # Shared Python schema helpers
+├── REPORT.md             # Interview/project deep dive
+└── requirements.txt      # Python pipeline dependencies
 ```
 
-## Setup
+## Best Demo Path
+
+For the application video, focus on:
+
+```txt
+frontend/audit
+```
+
+The audit page is the highest-value user-facing product. It lets an Amazon seller paste a listing and target Rufus query, then returns:
+
+- Rufus SEO score
+- missing high-signal phrases
+- marketplace signal gaps
+- color-coded listing suggestions
+- competitor products Rufus-style ranking favors
+
+## Run The Production Demo Locally
+
+```bash
+cd frontend
+npm install
+cp .env.example .env
+npm run dev
+```
+
+Open:
+
+```txt
+http://localhost:3000
+```
+
+Set `OPENAI_API_KEY` in `frontend/.env` for the chat route. The audit page works from bundled JSON data and does not need Python at request time.
+
+## Production Architecture
+
+```txt
+Offline Python pipeline
+Amazon/Rufus scraping -> analysis -> JSON artifacts
+
+Production Next.js app
+bundled JSON -> TypeScript ranking engine -> API routes -> UI
+```
+
+Python is intentionally offline-only. The deployed app does not scrape Amazon live and does not spawn Python scripts.
+
+## Deploy To Vercel
+
+Use `frontend/` as the Vercel project root.
+
+Required env var:
+
+```txt
+OPENAI_API_KEY=...
+```
+
+Optional env var:
+
+```txt
+OPENAI_MODEL=gpt-4o-mini
+```
+
+Build command:
+
+```bash
+npm run build
+```
+
+## Offline Pipeline
+
+Set up Python:
 
 ```bash
 python3 -m venv .venv
@@ -35,93 +104,35 @@ pip install -r requirements.txt
 python -m playwright install chromium
 ```
 
-## Generate benchmark questions
+Typical flow:
 
 ```bash
 python3 scripts/generate_queries.py
-```
-
-## Scrape Amazon search results
-
-```bash
 python3 scripts/scrape_amazon.py --headful
-```
-
-Use a specific query:
-
-```bash
-python3 scripts/scrape_amazon.py --headful --query "magnesium glycinate for seniors"
-```
-
-Headful mode is currently more reliable for Amazon. If headless mode fails, the
-script writes debug HTML and screenshots under `data/debug/`.
-
-## Scrape Rufus answers
-
-Put Amazon India cookies in `scripts/auth.json`, then run:
-
-```bash
-python3 scripts/rufus_scraper.py --limit 3
-```
-
-For the full benchmark, use a cooldown between queries:
-
-```bash
 python3 scripts/rufus_scraper.py --limit 50 --cooldown-seconds 20
-```
-
-Output is written incrementally to `data/rufus_answers.json`:
-
-```json
-{
-  "query_id": "audience_01",
-  "question": "best magnesium for seniors",
-  "intent": "audience",
-  "rufus_answer": "...",
-  "mentioned_products": [],
-  "status": "ok",
-  "captured_at": "..."
-}
-```
-
-## Analyze Rufus answers
-
-```bash
 python3 scripts/analyze_rufus.py
-```
-
-This writes `data/rufus_analysis.json` with answer structure, repeated brands,
-magnesium forms, shopping signals, safety mentions, and catalog overlap.
-
-## Extract Rufus-observed products
-
-```bash
 python3 scripts/extract_rufus_products.py
-```
-
-This writes `data/rufus_products.json`, a product catalog parsed from Rufus
-answers. The twin uses it together with `data/products.json`.
-
-## Ask the twin
-
-```bash
-python3 scripts/ask_twin.py "best magnesium for seniors"
-```
-
-Inspect rankings and score components:
-
-```bash
-python3 scripts/ask_twin.py "best magnesium for sleep" --json
-```
-
-The current ranker is deterministic: intent/form match, query text match,
-rating, review count, price/value, and Rufus brand priors from the analysis.
-
-## Evaluate the twin
-
-```bash
 python3 scripts/evaluate_twin.py
 ```
 
-This writes `data/evals.json` with product-token overlap, form overlap, brand
-overlap, safety match, signal match, structure match, and an overall score.
+To refresh frontend data after regenerating artifacts:
+
+```bash
+cp data/products.json data/rufus_products.json data/rufus_answers.json data/rufus_analysis.json data/evals.json frontend/data/
+```
+
+## Tools And APIs Used
+
+- Playwright for Amazon and Rufus browser automation.
+- Python for scraping, analysis, ranking experiments, and evaluation.
+- Next.js API routes for production backend endpoints.
+- TypeScript ranking engine for Vercel-compatible inference.
+- Vercel AI SDK and OpenAI for the natural-language chat response.
+- Tailwind and shadcn-style components for the UI.
+
+## Important Notes
+
+- `scripts/auth.json` contains Amazon cookies and is gitignored.
+- `data/debug/` contains scraper debug artifacts and is gitignored.
+- Do not run Rufus scraping in production request handlers.
+- The deployed app should rely on precomputed JSON artifacts in `frontend/data`.

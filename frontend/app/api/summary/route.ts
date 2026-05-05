@@ -1,19 +1,9 @@
-import fs from "node:fs/promises";
-import path from "node:path";
-
 import { NextResponse } from "next/server";
 
-const PROJECT_ROOT = path.resolve(process.cwd(), "..");
+import evals from "@/data/evals.json";
+import analysis from "@/data/rufus_analysis.json";
 
 export async function GET() {
-  const [evalsRaw, analysisRaw] = await Promise.all([
-    fs.readFile(path.join(PROJECT_ROOT, "data", "evals.json"), "utf-8"),
-    fs.readFile(path.join(PROJECT_ROOT, "data", "rufus_analysis.json"), "utf-8"),
-  ]);
-
-  const evals = JSON.parse(evalsRaw);
-  const analysis = JSON.parse(analysisRaw);
-
   return NextResponse.json({
     evals: evals.summary.average_scores,
     rufus: {
